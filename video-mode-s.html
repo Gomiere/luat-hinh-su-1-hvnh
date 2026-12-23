@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video 20 Phút Chế độ S: Giải Bài tập Cấu thành Tội phạm, Loại tội và Các Giai đoạn Phạm tội</title>
+  <meta name="description" content="Video bài giảng Full HD 1080p Chế độ S dài 20 phút hướng dẫn kỹ thuật giải bài tập Cấu thành tội phạm, Phân loại tội phạm (Điều 9) và Các giai đoạn thực hiện tội phạm (Điều 14, Điều 15, Điều 16) theo BLHS năm 2015 hợp nhất năm 2025." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    :root {
+      --mode-s-crimson: #b91c1c;
+      --mode-s-crimson-dark: #991b1b;
+      --mode-s-crimson-soft: #fef2f2;
+    }
+    .site-header.mode-s-header {
+      border-bottom: 4px solid var(--mode-s-crimson);
+    }
+    .mode-s-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(185, 28, 28, 0.25);
+      border: 1px solid #f87171;
+      color: #fecaca;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .btn-crimson {
+      background: var(--mode-s-crimson);
+      color: #ffffff;
+      border: 1px solid var(--mode-s-crimson-dark);
+    }
+    .btn-crimson:hover {
+      background: var(--mode-s-crimson-dark);
+    }
+    .mode-banner.mode-s-banner {
+      border-left: 4px solid var(--mode-s-crimson);
+      background: var(--mode-s-crimson-soft);
+    }
+    [data-theme="dark"] .mode-banner.mode-s-banner {
+      background: rgba(185, 28, 28, 0.16);
+      border-left-color: #f87171;
+    }
+    .chapter-item.active {
+      border-left-color: var(--mode-s-crimson) !important;
+    }
+    .slide-part-tag {
+      color: var(--mode-s-crimson);
+    }
+    [data-theme="dark"] .slide-part-tag {
+      color: #fca5a5;
+    }
+    .quick-nav-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header mode-s-header">
+    <div class="header-inner">
+      <div>
+        <div class="mode-s-badge">Chế độ S: Ôn thi Cấp tốc, Giải Bài tập và Tranh biện IRAC</div>
+        <h1 class="site-title">Video 20 Phút: Cách Giải Bài tập Cấu thành Tội phạm, Loại tội và Các Giai đoạn Phạm tội</h1>
+        <p class="site-subtitle">Áp dụng Bộ luật Hình sự năm 2015 (hợp nhất tại VBHN 135/VBHN-VPQH năm 2025) và Luật Tư pháp người chưa thành niên số 59/2024/QH15</p>
+      </div>
+      <div class="header-controls">
+        <a id="btn-download-mode-s" class="btn btn-crimson" href="video_mode_s.mp4" download="Video_20_Phut_ModeS_CTTP_LoaiToi_GiaiDoan.mp4">Tải Video MP4 (Full HD)</a>
+        <a class="btn btn-ghost-dark" href="index.html">Video 01 Giờ (Chế độ B)</a>
+        <a class="btn btn-ghost-dark" href="https://gomiere.github.io/trac-nghiem-hinh-su-1-hvnh/" target="_blank" rel="noopener noreferrer">300 Câu Trắc nghiệm</a>
+        <button type="button" id="btn-toggle-theme" class="btn btn-ghost-dark">Giao diện Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="mode-banner mode-s-banner">
+      <div><strong>Đã chuyển sang chế độ S.</strong> Bài giảng 12 slide đi thẳng vào công thức chấm thi: Phân loại tội phạm (Điều 9), 04 yếu tố Cấu thành tội phạm, Phân biệt Cấu thành vật chất với Cấu thành hình thức và Chốt chuẩn 04 giai đoạn (Chuẩn bị phạm tội, Phạm tội chưa đạt, Tội phạm hoàn thành, Tự ý nửa chừng chấm dứt việc phạm tội).</div>
+      <div id="watched-progress-readout" class="progress-summary">Đã học 0 / 12 slide</div>
+    </div>
+
+    <div class="cinema-grid">
+      <div>
+        <div class="player-panel">
+          <div class="video-stage">
+            <video id="lecture-video" controls preload="metadata" poster="slides_s/slide_s_01.png">
+              <source src="video_mode_s.mp4" type="video/mp4" />
+              Trình duyệt của bạn không hỗ trợ phát video HTML5.
+            </video>
+          </div>
+          <div class="player-toolbar">
+            <div class="transport-group">
+              <button type="button" id="btn-prev-slide" class="btn">Slide trước</button>
+              <button type="button" id="btn-back-10s" class="btn">Lùi 10 giây</button>
+              <button type="button" id="btn-fwd-10s" class="btn">Tiến 10 giây</button>
+              <button type="button" id="btn-next-slide" class="btn">Slide tiếp</button>
+            </div>
+            <div class="speed-group">
+              <span class="speed-label">Tốc độ giảng:</span>
+              <button type="button" class="speed-btn" data-rate="0.85">0.85x</button>
+              <button type="button" class="speed-btn active" data-rate="1">1.0x</button>
+              <button type="button" class="speed-btn" data-rate="1.25">1.25x</button>
+              <button type="button" class="speed-btn" data-rate="1.5">1.5x</button>
+            </div>
+          </div>
+        </div>
+
+        <article id="active-slide-card" class="active-slide-card" aria-live="polite">
+          <div class="slide-meta-row">
+            <span id="active-slide-part" class="slide-part-tag">Slide 01 / 12</span>
+            <span id="active-slide-time" class="slide-time-tag">Mốc phát: 00:00</span>
+          </div>
+          <h2 id="active-slide-title" class="active-slide-title">Công thức 04 Bước Giải Bài tập Cấu thành, Loại tội và Giai đoạn Phạm tội</h2>
+          <div id="active-slide-citation" class="legal-citation-bar">Căn cứ pháp lý</div>
+          <ul id="active-slide-bullets" class="slide-points-list"></ul>
+          <div class="practical-box">
+            <div id="active-box-title" class="practical-box-title">Phản biện Chế độ S</div>
+            <div id="active-box-body" class="practical-box-body"></div>
+          </div>
+          <details class="transcript-details" open>
+            <summary>Toàn văn lời giảng Chế độ S ở Slide này</summary>
+            <p id="active-slide-transcript" class="transcript-text"></p>
+          </details>
+        </article>
+      </div>
+
+      <aside class="playlist-sidebar" aria-label="Mục lục 12 Slide Chế độ S">
+        <div class="playlist-header">
+          <h2>Mục lục 12 Slide (Nhấn để tua ngay)</h2>
+          <input type="search" id="slide-search-input" class="search-input" placeholder="Tìm Điều 9, Điều 14, Điều 15, Điều 16, cướp, trộm..." />
+        </div>
+        <div id="chapter-list" class="playlist-items"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="lecture_mode_s_data.js?v=1"></script>
+  <script>
+    (function () {
+      const data = window.MODE_S_LECTURE;
+      if (!data || !Array.isArray(data.chapters)) return;
+      const chapters = data.chapters;
+      const video = document.getElementById("lecture-video");
+      const listEl = document.getElementById("chapter-list");
+      const searchEl = document.getElementById("slide-search-input");
+      const progEl = document.getElementById("watched-progress-readout");
+      const dlBtn = document.getElementById("btn-download-mode-s");
+      if (dlBtn && data.size_mb) {
+        dlBtn.textContent = "Tải Video MP4 (" + data.size_mb.toFixed(1) + " MB)";
+      }
+
+      const STORAGE_KEY = "lhs1_mode_s_watched_v1";
+      let watched = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+      let activeIdx = 0;
+
+      function updateProgress() {
+        progEl.textContent = "Đã học " + watched.size + " / " + chapters.length + " slide";
+      }
+
+      function renderActive(idx) {
+        activeIdx = Math.max(0, Math.min(chapters.length - 1, idx));
+        const ch = chapters[activeIdx];
+        watched.add(ch.num);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(watched)));
+        updateProgress();
+
+        document.getElementById("active-slide-part").textContent =
+          "Slide " + String(ch.num).padStart(2, "0") + " / " + chapters.length + "  |  " + ch.part;
+        document.getElementById("active-slide-time").textContent = "Mốc phát: " + ch.timestamp;
+        document.getElementById("active-slide-title").textContent = ch.title;
+        document.getElementById("active-slide-citation").textContent = ch.citation;
+
+        const ul = document.getElementById("active-slide-bullets");
+        ul.innerHTML = "";
+        ch.bullets.forEach(function (b) {
+          const li = document.createElement("li");
+          const colonIdx = b.indexOf(":");
+          if (colonIdx > 0 && colonIdx < 80) {
+            const strong = document.createElement("strong");
+            strong.textContent = b.slice(0, colonIdx + 1) + " ";
+            li.appendChild(strong);
+            li.appendChild(document.createTextNode(b.slice(colonIdx + 1).trim()));
+          } else {
+            li.textContent = b;
+          }
+          ul.appendChild(li);
+        });
+
+        document.getElementById("active-box-title").textContent = ch.box_title;
+        document.getElementById("active-box-body").textContent = ch.box_text;
+        document.getElementById("active-slide-transcript").textContent = ch.narration;
+
+        document.querySelectorAll(".chapter-item").forEach(function (el) {
+          const i = Number(el.dataset.idx);
+          el.classList.toggle("active", i === activeIdx);
+          if (watched.has(chapters[i].num)) el.classList.add("watched");
+        });
+      }
+
+      function renderList(filterText) {
+        const q = (filterText || "").trim().toLowerCase();
+        listEl.innerHTML = "";
+        chapters.forEach(function (ch, idx) {
+          const hay = (ch.title + " " + ch.part + " " + ch.citation + " " + ch.bullets.join(" ")).toLowerCase();
+          if (q && !hay.includes(q)) return;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chapter-item" + (idx === activeIdx ? " active" : "") + (watched.has(ch.num) ? " watched" : "");
+          btn.dataset.idx = idx;
+          btn.innerHTML =
+            '<div class="chapter-top"><span class="chapter-num">Slide ' +
+            String(ch.num).padStart(2, "0") +
+            '</span><span class="chapter-time">' +
+            ch.timestamp +
+            '</span></div><div class="chapter-title"></div>';
+          btn.querySelector(".chapter-title").textContent = ch.title;
+          btn.addEventListener("click", function () {
+            video.currentTime = ch.start;
+            video.play().catch(function () {});
+            renderActive(idx);
+          });
+          listEl.appendChild(btn);
+        });
+      }
+
+      video.addEventListener("timeupdate", function () {
+        const t = video.currentTime;
+        let found = 0;
+        for (let i = 0; i < chapters.length; i++) {
+          if (t >= chapters[i].start - 0.15) found = i;
+        }
+        if (found !== activeIdx) renderActive(found);
+      });
+
+      document.getElementById("btn-prev-slide").addEventListener("click", function () {
+        const target = Math.max(0, activeIdx - 1);
+        video.currentTime = chapters[target].start;
+        renderActive(target);
+      });
+      document.getElementById("btn-next-slide").addEventListener("click", function () {
+        const target = Math.min(chapters.length - 1, activeIdx + 1);
+        video.currentTime = chapters[target].start;
+        renderActive(target);
+      });
+      document.getElementById("btn-back-10s").addEventListener("click", function () {
+        video.currentTime = Math.max(0, video.currentTime - 10);
+      });
+      document.getElementById("btn-fwd-10s").addEventListener("click", function () {
+        video.currentTime = Math.min(video.duration || data.duration, video.currentTime + 10);
+      });
+
+      document.querySelectorAll(".speed-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          video.playbackRate = Number(btn.dataset.rate);
+          document.querySelectorAll(".speed-btn").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+
+      searchEl.addEventListener("input", function () {
+        renderList(searchEl.value);
+      });
+
+      const themeBtn = document.getElementById("btn-toggle-theme");
+      if (localStorage.getItem("lhs1_theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "Giao diện Sáng";
+      }
+      themeBtn.addEventListener("click", function () {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.setItem("lhs1_theme", "light");
+          themeBtn.textContent = "Giao diện Tối";
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("lhs1_theme", "dark");
+          themeBtn.textContent = "Giao diện Sáng";
+        }
+      });
+
+      renderList("");
+      renderActive(0);
+    })();
+  </script>
+</body>
+</html>
