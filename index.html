@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài giảng Luật Hình sự 1 (Chế độ B): Tội phạm, Cấu thành tội phạm, Hậu quả và Lỗi</title>
+  <meta name="description" content="Hệ thống bài giảng video 01 giờ Full HD 1080p, cẩm nang lý thuyết Chế độ B, bảng phân biệt, bài tập IRAC một đường thẳng và phá bẫy nhận định Đúng hoặc Sai môn Luật Hình sự 1 theo Bộ luật Hình sự năm 2015 sửa đổi, bổ sung đến năm 2025." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <p class="brand-meta">Học phần Luật Hình sự 1 (Phần chung)  |  Chế độ B: Nghiên cứu Lý thuyết Chuyên sâu</p>
+        <h1 class="site-title">Bài giảng Chuyên sâu: Tội phạm, Phân loại, Cấu thành tội phạm, Hậu quả và Lỗi</h1>
+        <p class="site-subtitle">Áp dụng Bộ luật Hình sự năm 2015 (Luật số 100/2015/QH13, sửa đổi, bổ sung năm 2017, năm 2024 và năm 2025) và Luật Tư pháp người chưa thành niên số 59/2024/QH15</p>
+      </div>
+      <div class="header-controls">
+        <a id="btn-download-video-top" class="btn btn-primary" href="video.mp4" download="Bai_Giang_LHS1_Toi_Pham_CTTP_Loi_ModeB.mp4">Tải Video Full HD (43 MB)</a>
+        <button type="button" id="btn-toggle-theme" class="btn btn-ghost-dark">Giao diện Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="primary-nav" aria-label="Điều hướng học phần">
+    <div class="nav-inner">
+      <div class="tab-list" role="tablist">
+        <button type="button" id="tab-btn-video" class="nav-tab active" role="tab" aria-selected="true" data-target="panel-video">Video Bài giảng (01 Giờ 01 Phút)</button>
+        <button type="button" id="tab-btn-theory" class="nav-tab" role="tab" aria-selected="false" data-target="panel-theory">Cẩm nang Lý thuyết Chế độ B</button>
+        <button type="button" id="tab-btn-practice" class="nav-tab" role="tab" aria-selected="false" data-target="panel-practice">Thực chiến IRAC và Đúng hoặc Sai</button>
+        <button type="button" id="tab-btn-summary" class="nav-tab" role="tab" aria-selected="false" data-target="panel-summary">Trang Tổng kết Chế độ B</button>
+      </div>
+      <div id="watched-progress-readout" class="progress-summary">Đã học 0 / 30 slide</div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <div class="mode-banner">
+      <div><strong>Đã chuyển sang chế độ B.</strong> Toàn bộ bài giảng tuân thủ tư duy một đường thẳng, trích dẫn chuẩn điều luật hiện hành năm 2026 và tích hợp đối chiếu tài liệu Google Docs cùng vở ghi trên lớp.</div>
+      <div class="doc-links">
+        <a id="link-doc-hhs1" href="https://docs.google.com/document/d/13AJhvP6R3nd_K_zwtA3tys2-8ha16YZxHjJw3heibP8/edit" target="_blank" rel="noopener noreferrer">Tài liệu HỌC HÌNH SỰ 1</a>
+        <a id="link-doc-skill" href="https://docs.google.com/document/d/1Qzg8fIvlPjuqF4kO85l9He2CtAzydXDi01WDuCnFnpA/edit" target="_blank" rel="noopener noreferrer">Hệ thống Skill IRAC</a>
+      </div>
+    </div>
+
+    <!-- TAB 1: VIDEO LECTURE -->
+    <section id="panel-video" class="view-panel active" role="tabpanel" aria-labelledby="tab-btn-video">
+      <div class="cinema-grid">
+        <div>
+          <div class="player-panel">
+            <div class="video-stage">
+              <video id="lecture-video" controls preload="metadata" poster="slides/slide_01.png">
+                <source src="video.mp4" type="video/mp4" />
+                Trình duyệt của bạn không hỗ trợ phát video HTML5.
+              </video>
+            </div>
+            <div class="player-toolbar">
+              <div class="transport-group">
+                <button type="button" id="btn-prev-slide" class="btn">Slide trước</button>
+                <button type="button" id="btn-back-10s" class="btn">Lùi 10 giây</button>
+                <button type="button" id="btn-fwd-10s" class="btn">Tiến 10 giây</button>
+                <button type="button" id="btn-next-slide" class="btn">Slide tiếp</button>
+              </div>
+              <div class="speed-group">
+                <span class="speed-label">Tốc độ giảng:</span>
+                <button type="button" id="btn-speed-085" class="speed-btn" data-rate="0.85">0.85x</button>
+                <button type="button" id="btn-speed-100" class="speed-btn active" data-rate="1">1.0x</button>
+                <button type="button" id="btn-speed-125" class="speed-btn" data-rate="1.25">1.25x</button>
+                <button type="button" id="btn-speed-150" class="speed-btn" data-rate="1.5">1.5x</button>
+              </div>
+            </div>
+          </div>
+
+          <article id="active-slide-card" class="active-slide-card" aria-live="polite">
+            <div class="slide-meta-row">
+              <span id="active-slide-part" class="slide-part-tag">Slide 01 / 30</span>
+              <span id="active-slide-time" class="slide-time-tag">Mốc phát: 00:00</span>
+            </div>
+            <h2 id="active-slide-title" class="active-slide-title">Định vị Chuyên đề Tội phạm, Cấu thành tội phạm và Lỗi</h2>
+            <div id="active-slide-citation" class="legal-citation-bar">Căn cứ pháp lý</div>
+            <ul id="active-slide-bullets" class="slide-points-list"></ul>
+            <div class="practical-box">
+              <div id="active-box-title" class="practical-box-title">Ví dụ thực tế</div>
+              <div id="active-box-body" class="practical-box-body"></div>
+            </div>
+            <details class="transcript-details" open>
+              <summary id="summary-toggle-transcript">Toàn văn lời giảng học thuật của Giảng viên ở Slide này</summary>
+              <p id="active-slide-transcript" class="transcript-text"></p>
+            </details>
+          </article>
+        </div>
+
+        <aside class="playlist-sidebar" aria-label="Danh sách 30 Slide bài giảng">
+          <div class="playlist-header">
+            <h2>Mục lục 30 Slide (Nhấn để tua ngay)</h2>
+            <input type="search" id="slide-search-input" class="search-input" placeholder="Tìm Điều 8, Điều 9, hỗn hợp lỗi, cẩu thả..." />
+          </div>
+          <div id="chapter-list" class="playlist-items"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: MODE B THEORY HANDBOOK -->
+    <section id="panel-theory" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-theory">
+      <div class="theory-layout">
+        <nav class="toc-card" aria-label="Mục lục cẩm nang">
+          <div class="toc-title">Mục lục Chuyên đề</div>
+          <ul class="toc-links">
+            <li><a id="toc-link-1" href="#sec-docs-review">I. Chuẩn hóa file HỌC HÌNH SỰ 1</a></li>
+            <li><a id="toc-link-2" href="#sec-toi-pham">II. Tội phạm chi tiết (Điều 8)</a></li>
+            <li><a id="toc-link-3" href="#sec-phan-loai">III. Phân loại tội phạm (Điều 9)</a></li>
+            <li><a id="toc-link-4" href="#sec-cttp">IV. Cấu thành tội phạm chi tiết</a></li>
+            <li><a id="toc-link-5" href="#sec-hau-qua">V. Hậu quả và Quan hệ nhân quả</a></li>
+            <li><a id="toc-link-6" href="#sec-loi">VI. Lỗi, Hỗn hợp lỗi, Mục đích, Sai lầm</a></li>
+          </ul>
+        </nav>
+
+        <div class="prose-sheet">
+          <article id="sec-docs-review" class="theory-section">
+            <h2>I. Đánh giá và Chuẩn hóa Nội dung Tài liệu Google Docs HỌC HÌNH SỰ 1</h2>
+            <p>Căn cứ tài liệu <strong>HỌC HÌNH SỰ 1</strong> (bao gồm Thẻ 1 và Thẻ 2) đối chiếu trực tiếp với vở ghi bài giảng trên lớp của TS. Đỗ Thị Minh Phương và <strong>Bộ luật Hình sự năm 2015 (Luật số 100/2015/QH13, được sửa đổi, bổ sung năm 2017, năm 2024 và năm 2025)</strong>, nội dung Chương 1, Chương 2 và Chương 4 trong tài liệu đã bám sát khung lý luận chuẩn, đặc biệt sáng rõ ở phần đối tượng điều chỉnh, phương pháp quyền uy, bốn đặc điểm của tội phạm, phân loại tội phạm tại Điều 9, năm nguồn phát sinh nghĩa vụ trong không hành động phạm tội và các bảng phân biệt từ Câu 42 đến Câu 47. Để sử dụng làm chuẩn ôn thi học thuật đạt điểm tối đa, hệ thống đã rà soát và chuẩn hóa ba điểm ghi nháp sau đây:</p>
+            <ul class="theory-list">
+              <li><strong>Chuẩn hóa Mục 3.5 về Trường hợp hỗn hợp lỗi:</strong> Bản ghi nhanh trong tài liệu đang ghi sơ đồ tốc ký hai lỗi trực tiếp, gián tiếp và dòng cuối ghi lỗi đối với hậu quả là tội vô ý. Bản chất khoa học pháp lý chính xác là trong cùng một <strong>cấu thành tội phạm tăng nặng</strong> của một tội phạm cố ý tồn tại đồng thời <strong>lỗi cố ý</strong> đối với hành vi phạm tội ở cấu thành cơ bản và <strong>lỗi vô ý</strong> đối với hậu quả nghiêm trọng hơn làm tình tiết định khung tăng nặng; xét về tổng thể toàn bộ tội danh đó <strong>vẫn là tội phạm cố ý</strong> chứ tuyệt đối không biến thành tội phạm vô ý.</li>
+              <li><strong>Hoàn thiện Mục 3.2 về Hậu quả của tội phạm và Quan hệ nhân quả:</strong> Phần ghi chép về thiệt hại vật chất, thiệt hại phi vật chất, sự biến dạng xử sự và mối quan hệ nhân quả kép trực tiếp đang bỏ dở giữa câu trong tài liệu đã được bổ sung đầy đủ kèm ví dụ thực tế tại Mục V dưới đây.</li>
+              <li><strong>Loại bỏ ba đoạn văn bản dán nhầm ngoài phạm vi môn học:</strong> Đoạn mô tả mạng không dây thư viện ở đầu Chương 1, trích dẫn dự thảo Luật Văn bản quy phạm pháp luật ở mục nguyên tắc bình đẳng và dòng bảo vệ dữ liệu sinh trắc học ở cuối Chương 4 đã được lọc bỏ hoàn toàn để giữ mạch tư duy một đường thẳng.</li>
+            </ul>
+          </article>
+
+          <article id="sec-toi-pham" class="theory-section">
+            <h2>II. Lý luận Chi tiết về Tội phạm (Điều 8 Bộ luật Hình sự năm 2015)</h2>
+            <p>Căn cứ <strong>khoản 1 Điều 8 Bộ luật Hình sự năm 2015 (Luật số 100/2015/QH13, được sửa đổi, bổ sung năm 2017, năm 2024 và năm 2025)</strong>, <strong>tội phạm</strong> là <strong>hành vi nguy hiểm cho xã hội</strong> được quy định trong Bộ luật Hình sự, do <strong>người có năng lực trách nhiệm hình sự</strong> hoặc <strong>pháp nhân thương mại</strong> thực hiện một cách <strong>cố ý</strong> hoặc <strong>vô ý</strong>, xâm phạm độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ Tổ quốc, xâm phạm chế độ chính trị, chế độ kinh tế, nền văn hóa, quốc phòng, an ninh, trật tự, an toàn xã hội, quyền, lợi ích hợp pháp của tổ chức, xâm phạm quyền con người, quyền, lợi ích hợp pháp của công dân, xâm phạm những lĩnh vực khác của trật tự pháp luật xã hội chủ nghĩa mà theo quy định của Bộ luật này <strong>phải bị xử lý hình sự</strong>.</p>
+            <p>Tội phạm trước hết bắt buộc phải là một <strong>hành vi</strong> của con người biểu hiện ra thế giới khách quan; mọi suy nghĩ, tư tưởng, ý định phạm tội chưa biểu hiện thành hành vi bên ngoài đều không phải là tội phạm. Xét về bản chất xã hội và giai cấp, tội phạm là hiện tượng lịch sử chỉ xuất hiện khi xã hội phân chia giai cấp và có Nhà nước.</p>
+            <h3>1. Bốn đặc điểm pháp lý bắt buộc của tội phạm</h3>
+            <ul class="theory-list">
+              <li><strong>Tính nguy hiểm cho xã hội:</strong> Là dấu hiệu <strong>cơ bản và quan trọng nhất</strong> về mặt nội dung vì nó quyết định các dấu hiệu pháp lý khác. Hành vi nguy hiểm cho xã hội là hành vi gây ra thiệt hại thực tế hoặc đe dọa gây ra thiệt hại đáng kể cho các quan hệ xã hội được luật hình sự bảo vệ. Sáu căn cứ đánh giá mức độ nguy hiểm gồm: tính chất của quan hệ xã hội bị xâm hại; tính chất hành vi khách quan cùng phương pháp, thủ đoạn, công cụ; mức độ thiệt hại gây ra hoặc đe dọa gây ra; hình thức và mức độ lỗi; động cơ và mục đích phạm tội; nhân thân người phạm tội cùng hoàn cảnh chính trị xã hội.</li>
+              <li><strong>Tính có lỗi:</strong> Hành vi nguy hiểm chỉ là tội phạm khi chủ thể thực hiện một cách <strong>cố ý</strong> hoặc <strong>vô ý</strong>. Luật Hình sự Việt Nam tuyệt đối nghiêm cấm <strong>quy tội khách quan</strong> (chỉ nhìn vào hậu quả thiệt hại mà buộc tội khi chủ thể không có lỗi), xuất phát từ mục đích giáo dục và cải tạo của hình phạt.</li>
+              <li><strong>Tính trái pháp luật hình sự:</strong> Là biểu hiện hình thức pháp lý bắt buộc của tính nguy hiểm cho xã hội, cụ thể hóa nguyên tắc pháp chế tại <strong>Điều 2 Bộ luật Hình sự năm 2015</strong>. Không một hành vi nào bị coi là tội phạm nếu chưa được quy định rõ trong Bộ luật Hình sự.</li>
+              <li><strong>Tính phải chịu hình phạt:</strong> Do tính nguy hiểm đáng kể nên bất kỳ tội phạm nào cũng bị đạo luật hình sự đe dọa áp dụng biện pháp cưỡng chế nghiêm khắc nhất là <strong>hình phạt</strong>. Trường hợp người phạm tội được miễn trách nhiệm hình sự theo <strong>Điều 29</strong> hoặc miễn hình phạt theo <strong>Điều 59</strong> là sự khoan hồng trong áp dụng pháp luật, không làm mất đi tính phải chịu hình phạt của tội phạm nói chung.</li>
+            </ul>
+            <h3>2. Giới hạn loại trừ tội phạm tại khoản 2 Điều 8</h3>
+            <p>Căn cứ <strong>khoản 2 Điều 8 Bộ luật Hình sự năm 2015</strong>, những hành vi tuy có dấu hiệu của tội phạm nhưng <strong>tính chất nguy hiểm cho xã hội không đáng kể</strong> thì <strong>không phải là tội phạm</strong> và được xử lý bằng các biện pháp khác. Ví dụ thực tế: Hành vi lần đầu lén lút lấy cắp tài sản trị giá 150 nghìn đồng của người chưa từng có tiền án, tiền sự về hành vi chiếm đoạt có tính nguy hiểm không đáng kể nên chỉ xử phạt vi phạm hành chính.</p>
+          </article>
+
+          <article id="sec-phan-loai" class="theory-section">
+            <h2>III. Phân loại Tội phạm Chuẩn xác (Điều 9 Bộ luật Hình sự năm 2015)</h2>
+            <p>Căn cứ <strong>khoản 1 và khoản 2 Điều 9 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017)</strong>, tội phạm do cá nhân và pháp nhân thương mại thực hiện được phân thành <strong>bốn loại</strong> dựa trên một thước đo định lượng duy nhất là <strong>mức cao nhất của khung hình phạt do Bộ luật quy định</strong> đối với tội ấy (nhớ ba mốc ranh giới <strong>03 năm, 07 năm và 15 năm</strong>):</p>
+            <div class="table-scroll">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>Tội phạm ít nghiêm trọng</th>
+                    <th>Tội phạm nghiêm trọng</th>
+                    <th>Tội phạm rất nghiêm trọng</th>
+                    <th>Tội phạm đặc biệt nghiêm trọng</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Căn cứ pháp lý</strong></td>
+                    <td>Điểm a khoản 1 Điều 9 Bộ luật Hình sự năm 2015</td>
+                    <td>Điểm b khoản 1 Điều 9 Bộ luật Hình sự năm 2015</td>
+                    <td>Điểm c khoản 1 Điều 9 Bộ luật Hình sự năm 2015</td>
+                    <td>Điểm d khoản 1 Điều 9 Bộ luật Hình sự năm 2015</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tính chất, mức độ nguy hiểm</strong></td>
+                    <td>Không lớn</td>
+                    <td>Lớn</td>
+                    <td>Rất lớn</td>
+                    <td>Đặc biệt lớn</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Mức cao nhất của khung hình phạt</strong></td>
+                    <td>Phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù <strong>đến 03 năm</strong></td>
+                    <td>Từ <strong>trên 03 năm tù đến 07 năm tù</strong></td>
+                    <td>Từ <strong>trên 07 năm tù đến 15 năm tù</strong></td>
+                    <td>Từ <strong>trên 15 năm tù đến 20 năm tù, tù chung thân hoặc tử hình</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Thời hiệu truy cứu tương ứng (Điều 27)</strong></td>
+                    <td>05 năm</td>
+                    <td>10 năm</td>
+                    <td>15 năm</td>
+                    <td>20 năm (trừ các tội không áp dụng thời hiệu tại Điều 28)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ví dụ minh họa</strong></td>
+                    <td>Khoản 1 Điều 173 Tội trộm cắp tài sản (đỉnh khung 03 năm tù)</td>
+                    <td>Khoản 2 Điều 173 Tội trộm cắp tài sản (đỉnh khung 07 năm tù)</td>
+                    <td>Khoản 1 Điều 168 Tội cướp tài sản (khung từ 03 năm đến 10 năm tù)</td>
+                    <td>Khoản 1 Điều 123 Tội giết người (đến tử hình)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Ba quy tắc phá bẫy bắt buộc khắc sâu:</strong> Thứ nhất, tuyệt đối <strong>không căn cứ vào mức án thực tế do Tòa án tuyên</strong> để phân loại tội phạm. Thứ hai, phân loại theo <strong>từng khung hình phạt cụ thể</strong> mà hành vi thuộc vào nên trong cùng một điều luật có nhiều khoản có thể tồn tại nhiều loại tội phạm khác nhau. Thứ ba, luôn tra cứu <strong>Điều 9</strong> trước khi giải bài tập về người từ đủ 14 tuổi đến dưới 16 tuổi tại <strong>khoản 2 Điều 12</strong>, chuẩn bị phạm tội tại <strong>Điều 14</strong> và thời hiệu tại <strong>Điều 27</strong>.</p>
+          </article>
+
+          <article id="sec-cttp" class="theory-section">
+            <h2>IV. Cấu thành Tội phạm Chi tiết và Bốn Yếu tố Bắt buộc</h2>
+            <p>Căn cứ <strong>Điều 2 và Điều 8 Bộ luật Hình sự năm 2015</strong>, <strong>cấu thành tội phạm</strong> là tổng hợp những <strong>dấu hiệu pháp lý chung có tính đặc trưng</strong> cho một loại tội phạm cụ thể được quy định trong Bộ luật Hình sự. Tội phạm là hiện tượng thực tế sinh động ngoài đời sống, còn cấu thành tội phạm là khuôn mẫu pháp lý trừu tượng do nhà làm luật xây dựng làm cơ sở pháp lý duy nhất của trách nhiệm hình sự, cơ sở định tội danh và định khung hình phạt.</p>
+            <h3>1. Phân loại Cấu thành tội phạm</h3>
+            <p>Theo mức độ nguy hiểm, cấu thành tội phạm chia thành <strong>cấu thành cơ bản</strong> (chỉ chứa dấu hiệu định tội; đa số ở khoản 1, riêng Tội giết người tại <strong>Điều 123</strong> thì cấu thành cơ bản nằm ở <strong>khoản 2</strong> còn khoản 1 là cấu thành tăng nặng), <strong>cấu thành tăng nặng</strong> và <strong>cấu thành giảm nhẹ</strong> (như khoản 2 Điều 108). Theo đặc điểm cấu trúc của mặt khách quan ở cấu thành cơ bản, chia thành ba loại:</p>
+            <div class="table-scroll">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>Cấu thành tội phạm vật chất</th>
+                    <th>Cấu thành tội phạm hình thức</th>
+                    <th>Cấu thành tội phạm cắt xén</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Dấu hiệu bắt buộc ở mặt khách quan</strong></td>
+                    <td>Bắt buộc đủ 03 dấu hiệu: <strong>Hành vi khách quan, Hậu quả thiệt hại và Mối quan hệ nhân quả</strong></td>
+                    <td>Chỉ bắt buộc dấu hiệu <strong>Hành vi khách quan nguy hiểm</strong> (không bắt buộc hậu quả để định tội)</td>
+                    <td>Chỉ cần thực hiện <strong>một phần hành vi hoặc hoạt động tạo tiền đề</strong> nhằm đạt mục đích</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Thời điểm tội phạm hoàn thành</strong></td>
+                    <td>Khi <strong>hậu quả luật định đã xảy ra</strong> trên thực tế</td>
+                    <td>Ngay khi <strong>thực hiện hành vi nguy hiểm</strong> mô tả trong điều luật, dù hậu quả chưa xảy ra</td>
+                    <td>Ngay từ khi có hành vi hoạt động nhằm mục đích phạm tội</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ví dụ minh họa</strong></td>
+                    <td>Tội giết người (<strong>Điều 123</strong>) chỉ hoàn thành khi nạn nhân tử vong; nếu nạn nhân được cứu sống là phạm tội chưa đạt</td>
+                    <td>Tội cướp tài sản (<strong>khoản 1 Điều 168</strong>) hoàn thành ngay khi rút dao đe dọa ngay tức khắc nhằm lấy tiền dù chưa lấy được tiền</td>
+                    <td>Tội hoạt động nhằm lật đổ chính quyền nhân dân (<strong>Điều 109</strong>) hoàn thành ngay khi có hoạt động lật đổ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>2. Khách thể của tội phạm và Đối tượng tác động của tội phạm</h3>
+            <p><strong>Khách thể của tội phạm</strong> là những quan hệ xã hội được luật hình sự bảo vệ và bị tội phạm xâm hại (chia thành <strong>khách thể chung</strong> tại Điều 1 và Điều 8; <strong>khách thể loại</strong> làm cơ sở chia 14 chương Phần các tội phạm; và <strong>khách thể trực tiếp</strong>). Khách thể luôn là quan hệ xã hội, nhưng không phải mọi quan hệ xã hội đều là khách thể của tội phạm. Cần phân biệt chặt chẽ khách thể với <strong>đối tượng tác động</strong> (gồm con người, đối tượng vật chất, hoạt động bình thường của chủ thể) và với <strong>công cụ, phương tiện phạm tội</strong>:</p>
+            <div class="table-scroll">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>Khách thể của tội phạm</th>
+                    <th>Đối tượng tác động của tội phạm</th>
+                    <th>Công cụ, phương tiện phạm tội</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Bản chất pháp lý</strong></td>
+                    <td>Quan hệ xã hội trừu tượng được luật hình sự bảo vệ</td>
+                    <td>Bộ phận cụ thể của khách thể bị hành vi tác động trực tiếp</td>
+                    <td>Vật được người phạm tội sử dụng để tác động vào đối tượng tác động</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Biến đổi sau tội phạm</strong></td>
+                    <td><strong>Luôn bị xâm hại</strong> hoặc bị đe dọa xâm hại</td>
+                    <td>Có thể bị tổn hại hoặc <strong>vẫn còn nguyên vẹn, không xấu đi</strong></td>
+                    <td>Hỗ trợ thực hiện hành vi phạm tội</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cơ chế xử lý vật chứng</strong></td>
+                    <td>Khôi phục trật tự pháp luật</td>
+                    <td>Tài sản hợp pháp được <strong>trả lại cho chủ sở hữu</strong></td>
+                    <td>Bị <strong>tịch thu</strong> theo <strong>Điều 47 Bộ luật Hình sự năm 2015</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ví dụ minh họa</strong></td>
+                    <td>Quyền nhân thân của cháu bé và quyền sở hữu của người cha trong vụ bắt cóc tống tiền (Điều 169)</td>
+                    <td>Cháu bé bị bắt giữ và khoản tiền chuộc của người cha</td>
+                    <td>Chiếc xe máy cá nhân mà kẻ bắt cóc dùng để chở cháu bé đi giấu</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>3. Hành vi khách quan và Chủ thể của tội phạm (Cá nhân và Pháp nhân thương mại)</h3>
+            <ul class="theory-list">
+              <li><strong>Điều kiện ý thức, ý chí và cưỡng bức:</strong> Hành vi khách quan phải được kiểm soát bởi ý thức và điều khiển bởi ý chí. Người bị <strong>cưỡng bức thân thể tuyệt đối</strong> (bị trói chặt, đánh bất tỉnh) không phải chịu trách nhiệm hình sự; người bị <strong>cưỡng bức tinh thần</strong> vẫn còn khả năng lựa chọn nên chỉ được miễn trừ nếu thỏa mãn <strong>tình thế cấp thiết tại Điều 23</strong>.</li>
+              <li><strong>Hành động và Không hành động phạm tội:</strong> Hành động là làm việc luật cấm; không hành động là không làm việc luật buộc phải làm dù có đủ điều kiện thực hiện (ví dụ <strong>Điều 132</strong>), với nghĩa vụ phát sinh từ <strong>05 nguồn</strong>: do luật định, do quyết định của cơ quan có thẩm quyền, do nghề nghiệp, do hợp đồng hoặc do xử sự trước đó của chủ thể. Ba cấu trúc đặc biệt gồm <strong>tội ghép</strong>, <strong>tội kéo dài</strong> (thời hiệu tính từ ngày hành vi chấm dứt) và <strong>tội liên tục</strong> (thời hiệu tính từ ngày thực hiện hành vi thành phần cuối cùng).</li>
+              <li><strong>Năng lực và Tuổi chịu trách nhiệm hình sự của cá nhân:</strong> Mắc bệnh tâm thần hoặc bệnh khác làm <strong>mất</strong> khả năng nhận thức hoặc điều khiển hành vi tại thời điểm gây án thì được loại trừ theo <strong>Điều 21</strong>; tự dùng rượu, bia hoặc chất kích thích mạnh gây mất nhận thức <strong>vẫn phải chịu trách nhiệm hình sự theo Điều 13</strong>. Người <strong>từ đủ 16 tuổi trở lên</strong> chịu trách nhiệm về mọi tội phạm trừ trường hợp Bộ luật có quy định khác; người <strong>từ đủ 14 tuổi đến dưới 16 tuổi</strong> chỉ chịu trách nhiệm khi thỏa mãn kép hai điều kiện là thuộc <strong>tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng</strong> và nằm trong đúng <strong>28 điều luật tại khoản 2 Điều 12</strong> (kể từ ngày 01 tháng 01 năm 2026, áp dụng đường lối xử lý theo <strong>Luật Tư pháp người chưa thành niên số 59/2024/QH15</strong> thay thế Chương XII đã bãi bỏ).</li>
+              <li><strong>Pháp nhân thương mại phạm tội:</strong> Chỉ chịu trách nhiệm hình sự trong phạm vi <strong>33 điều luật tại Điều 76</strong> khi đủ <strong>04 điều kiện tại khoản 1 Điều 75</strong> (nhân danh pháp nhân; vì lợi ích pháp nhân; có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân; còn thời hiệu) và <strong>không loại trừ trách nhiệm hình sự của cá nhân</strong> (<strong>khoản 2 Điều 75</strong>).</li>
+            </ul>
+          </article>
+
+          <article id="sec-hau-qua" class="theory-section">
+            <h2>V. Giải thích Chuyên sâu về Hậu quả của Tội phạm và Mối quan hệ Nhân quả</h2>
+            <p>Căn cứ <strong>Điều 8, Điều 50, Điều 123, Điều 134 và Điều 173 Bộ luật Hình sự năm 2015</strong>, <strong>hậu quả của tội phạm</strong> là thiệt hại do hành vi phạm tội gây ra cho các quan hệ xã hội (khách thể), được nhận diện và đo lường thông qua <strong>sự biến đổi tình trạng bình thường của đối tượng tác động</strong>.</p>
+            <ul class="theory-list">
+              <li><strong>Bốn dạng hậu quả cụ thể:</strong> Một là <strong>thiệt hại về thể chất</strong> (sự biến đổi thực thể tự nhiên của con người gồm tử vong hoặc tỷ lệ phần trăm tổn thương cơ thể từ 11% trở lên tại Điều 134). Hai là <strong>thiệt hại về vật chất</strong> (sự mất mát, hủy hoại tài sản định lượng bằng tiền như từ 02 triệu đồng trở lên tại khoản 1 Điều 173, từ 10 triệu đồng trở lên tại khoản 1 Điều 176). Ba là <strong>thiệt hại về tinh thần</strong> (xâm phạm nhân phẩm, danh dự, uy tín hoặc gây rối loạn tâm thần và hành vi của nạn nhân). Bốn là <strong>sự biến dạng xử sự của con người và thiệt hại phi vật chất</strong> (làm sai lệch hoạt động công vụ đúng đắn, xâm phạm an ninh quốc gia, trật tự an toàn công cộng).</li>
+              <li><strong>Ba tầng ý nghĩa pháp lý của hậu quả:</strong> Là dấu hiệu bắt buộc để <strong>định tội và xác định tội phạm hoàn thành</strong> trong mọi cấu thành tội phạm vật chất; là dấu hiệu <strong>định khung tăng nặng</strong> (kể cả ở các tội có cấu thành hình thức); và là căn cứ để Tòa án <strong>quyết định hình phạt tại Điều 50</strong> cũng như xem xét tình tiết giảm nhẹ khắc phục hậu quả tại điểm b khoản 1 Điều 51.</li>
+              <li><strong>Ba điều kiện bắt buộc của Mối quan hệ nhân quả:</strong> Thứ nhất, hành vi trái pháp luật phải <strong>xảy ra trước</strong> hậu quả về mặt thời gian. Thứ hai, bản thân hành vi đặt trong hoàn cảnh thực tế lúc đó phải <strong>chứa đựng khả năng thực tế nội tại</strong> làm phát sinh hậu quả. Thứ ba, hậu quả đã xảy ra trên thực tế phải đúng là <strong>sự hiện thực hóa khả năng thực tế</strong> của hành vi ấy chứ không phải do một nguyên nhân độc lập mới cắt đứt chuỗi nhân quả. Nhân quả trực tiếp chia thành dạng <strong>đơn trực tiếp</strong> (một hành vi) và dạng <strong>kép trực tiếp</strong> (nhiều hành vi vi phạm của nhiều chủ thể kết hợp trực tiếp gây ra một hậu quả chung).</li>
+            </ul>
+          </article>
+
+          <article id="sec-loi" class="theory-section">
+            <h2>VI. Giải thích Kỹ về Lỗi, Trường hợp Hỗn hợp Lỗi, Mục đích và Sai lầm</h2>
+            <p>Căn cứ <strong>Điều 10 và Điều 11 Bộ luật Hình sự năm 2015</strong>, <strong>lỗi</strong> là thái độ tâm lý chủ quan của con người đối với hành vi nguy hiểm cho xã hội của mình và đối với hậu quả do hành vi đó gây ra, biểu hiện dưới dạng <strong>cố ý</strong> hoặc <strong>vô ý</strong>. Bản chất của lỗi bắt nguồn từ tự do ý chí: khi có nhiều phương án xử sự và đủ điều kiện chọn xử sự hợp pháp, chủ thể lại lựa chọn xử sự trái pháp luật. Lỗi luôn là dấu hiệu bắt buộc ở mọi tội phạm và được phân tích qua hai mặt <strong>Lý trí</strong> và <strong>Ý chí</strong>:</p>
+            <div class="table-scroll">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>Lỗi cố ý trực tiếp</th>
+                    <th>Lỗi cố ý gián tiếp</th>
+                    <th>Lỗi vô ý vì quá tự tin</th>
+                    <th>Lỗi vô ý do cẩu thả</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Căn cứ pháp lý</strong></td>
+                    <td>Khoản 1 Điều 10 Bộ luật Hình sự năm 2015</td>
+                    <td>Khoản 2 Điều 10 Bộ luật Hình sự năm 2015</td>
+                    <td>Khoản 1 Điều 11 Bộ luật Hình sự năm 2015</td>
+                    <td>Khoản 2 Điều 11 Bộ luật Hình sự năm 2015</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lý trí đối với hành vi</strong></td>
+                    <td>Nhận thức <strong>rõ</strong> hành vi là nguy hiểm cho xã hội</td>
+                    <td>Nhận thức <strong>rõ</strong> hành vi là nguy hiểm cho xã hội</td>
+                    <td>Nhận thức tính nguy hiểm tiềm ẩn của hành vi</td>
+                    <td>Không nhận thức tính nguy hiểm hoặc thiếu cẩn trọng trước quy tắc an toàn</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lý trí đối với hậu quả</strong></td>
+                    <td>Thấy trước hậu quả <strong>tất yếu</strong> hoặc <strong>có thể</strong> xảy ra</td>
+                    <td>Chỉ thấy trước hậu quả <strong>có thể</strong> xảy ra</td>
+                    <td>Thấy trước hậu quả <strong>có thể</strong> xảy ra</td>
+                    <td><strong>Không thấy trước</strong> hậu quả, mặc dù <strong>phải thấy trước và có thể thấy trước</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ý chí đối với hậu quả</strong></td>
+                    <td><strong>Mong muốn</strong> hậu quả xảy ra (ở cấu thành hình thức là mong muốn thực hiện chính hành vi nguy hiểm)</td>
+                    <td>Không mong muốn nhưng có ý thức <strong>chấp nhận, để mặc</strong> cho hậu quả xảy ra</td>
+                    <td>Không chấp nhận hậu quả; <strong>tin rằng hậu quả sẽ không xảy ra hoặc ngăn ngừa được</strong> dựa trên căn cứ có thật</td>
+                    <td>Không dự tính hậu quả do lơ đễnh (nếu không thể hoặc không buộc phải thấy trước là <strong>Sự kiện bất ngờ Điều 20</strong>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Giai đoạn phạm tội</strong></td>
+                    <td>Có thể có chuẩn bị phạm tội và phạm tội chưa đạt</td>
+                    <td>Không có chuẩn bị phạm tội và phạm tội chưa đạt</td>
+                    <td>Không có chuẩn bị phạm tội và phạm tội chưa đạt</td>
+                    <td>Không có chuẩn bị phạm tội và phạm tội chưa đạt</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ví dụ minh họa</strong></td>
+                    <td>A dùng dao nhọn đâm thẳng vào vùng tim của B nhằm tước đoạt sinh mạng B</td>
+                    <td>Ông V giăng dây điện trần 220V quanh bờ ao ban đêm không canh gác rồi đi ngủ làm người đi qua bị giật chết</td>
+                    <td>Tài xế thấy đèo sương mù nhưng quá tin vào 08 năm tay lái và phanh mới nên chạy nhanh gây tai nạn dù đã đạp phanh hết cỡ</td>
+                    <td>Y tá không đối chiếu nhãn thuốc theo quy trình trước khi tiêm làm bệnh nhân sốc phản vệ tử vong</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>1. Giải mã chuyên sâu Trường hợp Hỗn hợp lỗi</h3>
+            <p><strong>Trường hợp hỗn hợp lỗi</strong> là cấu trúc tâm lý đặc thù chỉ xuất hiện trong <strong>cấu thành tội phạm tăng nặng (khung hình phạt tăng nặng) của một tội phạm cố ý</strong>, khi trong cùng một cấu thành tồn tại đồng thời hai loại lỗi khác nhau đối với các tình tiết khách quan khác nhau:</p>
+            <ul class="theory-list">
+              <li><strong>Đối với hành vi phạm tội ở cấu thành cơ bản:</strong> Chủ thể thực hiện với <strong>lỗi cố ý</strong> (ví dụ cố ý gây thương tích cho sức khỏe tại Điều 134, cố ý hiếp dâm tại Điều 141, cố ý dùng vũ lực cướp tài sản tại Điều 168).</li>
+              <li><strong>Đối với hậu quả nghiêm trọng hơn ở khung tăng nặng:</strong> Đối với hậu quả chết người phát sinh thêm (như <strong>điểm a khoản 4 Điều 134</strong> cố ý gây thương tích làm chết người, <strong>điểm c khoản 3 Điều 141</strong> hiếp dâm làm nạn nhân chết, <strong>điểm c khoản 4 Điều 168</strong> cướp tài sản làm người khác chết), chủ thể hoàn toàn không mong muốn và không bỏ mặc, mà chỉ có <strong>lỗi vô ý</strong> (vô ý vì quá tự tin hoặc vô ý do cẩu thả).</li>
+              <li><strong>Hai nguyên lý sống còn khi làm bài thi:</strong> Một là xét trên tổng thể, tội phạm có hỗn hợp lỗi <strong>vẫn là tội phạm cố ý</strong> (không biến thành tội vô ý). Hai là nếu đối với hậu quả chết người mà chủ thể cũng có lỗi cố ý trực tiếp hoặc cố ý gián tiếp (ví dụ dùng hung khí nguy hiểm đánh mạnh vào đầu, cổ, ngực là vùng trọng yếu sinh mạng rồi bỏ mặc nạn nhân chết) thì <strong>không còn là hỗn hợp lỗi</strong> nữa mà phải định <strong>Tội giết người theo Điều 123</strong>.</li>
+            </ul>
+
+            <h3>2. Động cơ, Mục đích phạm tội và Phân biệt Mục đích với Hậu quả</h3>
+            <p><strong>Động cơ phạm tội</strong> là động lực nội tâm thúc đẩy hành vi phạm tội (chỉ có ở tội cố ý). <strong>Mục đích phạm tội</strong> là kết quả trong ý thức chủ quan mà người phạm tội mong muốn đạt tới (chỉ có ở tội phạm với <strong>lỗi cố ý trực tiếp</strong>). Bảng năm tiêu chí phân biệt theo chuẩn vở ghi bài giảng trang 12:</p>
+            <div class="table-scroll">
+              <table class="legal-table">
+                <thead>
+                  <tr>
+                    <th>Tiêu chí</th>
+                    <th>Hậu quả của tội phạm</th>
+                    <th>Mục đích phạm tội</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Yếu tố cấu thành</strong></td>
+                    <td>Thuộc <strong>Mặt khách quan</strong> của tội phạm</td>
+                    <td>Thuộc <strong>Mặt chủ quan</strong> của tội phạm</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Dạng tồn tại</strong></td>
+                    <td>Tồn tại trên <strong>thực tế khách quan</strong> bên ngoài</td>
+                    <td>Tồn tại trong <strong>ý thức chủ quan</strong> của người phạm tội</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Thời điểm xuất hiện</strong></td>
+                    <td>Xuất hiện <strong>sau</strong> khi thực hiện hành vi phạm tội</td>
+                    <td>Hình thành <strong>trước</strong> khi thực hiện hành vi phạm tội</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Khả năng hiện hữu</strong></td>
+                    <td>Có thể <strong>không phát sinh</strong> trên thực tế</td>
+                    <td><strong>Luôn luôn tồn tại</strong> trong ý thức chủ thể phạm tội cố ý trực tiếp</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Phạm vi tội phạm</strong></td>
+                    <td>Có thể có trong <strong>mọi tội phạm</strong> (cố ý và vô ý)</td>
+                    <td>Chỉ có trong các tội phạm với <strong>lỗi cố ý trực tiếp</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ví dụ minh họa</strong></td>
+                    <td>Số tiền 20 triệu đồng thực tế bị chiếm đoạt xong</td>
+                    <td>Ý định nhằm chiếm đoạt tài sản có trước khi kẻ cướp rút dao đe dọa</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>3. Sai lầm về pháp luật và Sai lầm về sự việc</h3>
+            <ul class="theory-list">
+              <li><strong>Sai lầm về pháp luật:</strong> Tưởng hành vi là tội phạm nhưng luật không quy định là tội phạm thì <strong>không chịu trách nhiệm hình sự</strong> theo Điều 2; tưởng không phạm tội do không biết luật nhưng luật quy định là tội phạm và chủ thể có lỗi thì <strong>vẫn phải chịu trách nhiệm hình sự</strong>.</li>
+              <li><strong>Sai lầm về sự việc:</strong> Sai lầm về <strong>khách thể</strong> thì chịu trách nhiệm về tội định phạm ở giai đoạn phạm tội chưa đạt (Điều 15) cộng tội vô ý nếu có; sai lầm về <strong>đối tượng tác động trong cùng một khách thể</strong> (định bắn B nhưng bắn nhầm C làm C tử vong) <strong>không làm thay đổi tội danh</strong> hoàn thành; sai lầm về <strong>công cụ vô hại</strong> (tưởng bột đường là thạch tín) vẫn chịu trách nhiệm ở giai đoạn <strong>phạm tội chưa đạt</strong> (trừ mê tín dị đoan phi khoa học).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: PRACTICE IRAC & TRUE/FALSE -->
+    <section id="panel-practice" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-practice">
+      <div class="practice-header-bar">
+        <div class="sub-toggle-group" role="group" aria-label="Chọn dạng bài luyện tập">
+          <button type="button" id="btn-sub-quiz" class="sub-toggle-btn active">Phá 12 Bẫy Nhận định Đúng hoặc Sai</button>
+          <button type="button" id="btn-sub-irac" class="sub-toggle-btn">05 Bài tập Tình huống IRAC Một Đường Thẳng</button>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap;">
+          <span id="quiz-score-readout" class="score-pill">Điểm nhận định: 0 / 12</span>
+          <button type="button" id="btn-reset-quiz" class="btn">Làm lại bộ câu hỏi</button>
+        </div>
+      </div>
+
+      <div id="practice-quiz-container" class="quiz-stack"></div>
+      <div id="practice-irac-container" class="irac-stack" style="display: none;"></div>
+    </section>
+
+    <!-- TAB 4: MODE B SUMMARY PAGE -->
+    <section id="panel-summary" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-summary">
+      <div class="summary-grid">
+        <article class="summary-box">
+          <h2>1. Hệ thống Ý chính Cốt lõi</h2>
+          <ul class="theory-list">
+            <li><strong>Tội phạm (Điều 8):</strong> Bắt buộc là hành vi bên ngoài hội tụ đủ 04 đặc điểm (tính nguy hiểm đáng kể là gốc nội dung, tính có lỗi, tính trái pháp luật hình sự, tính phải chịu hình phạt); loại trừ hành vi nguy hiểm không đáng kể tại <strong>khoản 2 Điều 8</strong>.</li>
+            <li><strong>Phân loại tội phạm (Điều 9):</strong> Chia 04 loại dựa duy nhất vào <strong>mức cao nhất của khung hình phạt trong luật</strong> theo ba mốc cắt <strong>03 năm, 07 năm và 15 năm</strong>.</li>
+            <li><strong>Cấu thành tội phạm:</strong> Mô hình pháp lý gồm đủ 04 yếu tố (<strong>Khách thể, Mặt khách quan, Chủ thể, Mặt chủ quan</strong>); phân biệt sắc bén cấu thành vật chất (cần hậu quả để hoàn thành) với cấu thành hình thức (chỉ cần hành vi để hoàn thành).</li>
+            <li><strong>Hậu quả và Lỗi:</strong> Hậu quả biến đổi đối tượng tác động gắn với 03 điều kiện nhân quả; bốn loại lỗi phân định qua hệ trục <strong>Lý trí và Ý chí</strong>; <strong>Hỗn hợp lỗi</strong> là cố ý với hành vi cơ bản kết hợp vô ý với hậu quả định khung tăng nặng, tổng thể vẫn là tội cố ý.</li>
+          </ul>
+        </article>
+
+        <article class="summary-box">
+          <h2>2. Danh mục Điều luật Trụ cột Hiện hành (Năm 2026)</h2>
+          <ul class="theory-list">
+            <li><strong>Điều 2 và Điều 8 Bộ luật Hình sự năm 2015:</strong> Cơ sở trách nhiệm hình sự, định nghĩa tội phạm và giới hạn loại trừ tính nguy hiểm không đáng kể.</li>
+            <li><strong>Điều 9 Bộ luật Hình sự năm 2015 (sửa đổi năm 2017):</strong> Bốn loại tội phạm đối với cá nhân và pháp nhân thương mại.</li>
+            <li><strong>Điều 10 và Điều 11 Bộ luật Hình sự năm 2015:</strong> Hai loại lỗi cố ý (trực tiếp, gián tiếp) và hai loại lỗi vô ý (quá tự tin, cẩu thả), đối chiếu với <strong>Điều 20</strong> (Sự kiện bất ngờ).</li>
+            <li><strong>Điều 12, Điều 13, Điều 21 Bộ luật Hình sự năm 2015 và Luật số 59/2024/QH15:</strong> Tuổi chịu trách nhiệm hình sự, say chất kích thích, mất năng lực trách nhiệm hình sự và tư pháp người chưa thành niên (thay thế Chương XII đã bãi bỏ).</li>
+            <li><strong>Điều 75 và Điều 76 Bộ luật Hình sự năm 2015:</strong> Bốn điều kiện và danh mục 33 tội danh chịu trách nhiệm hình sự của pháp nhân thương mại.</li>
+          </ul>
+        </article>
+
+        <article class="summary-box">
+          <h2>3. Các Bẫy Thi Trọng Tâm Cần Tránh Tuyệt Đối</h2>
+          <ul class="theory-list">
+            <li>Lấy mức án thực tế Tòa án tuyên thay vì mức cao nhất của khung hình phạt để phân loại tội phạm tại <strong>Điều 9</strong>.</li>
+            <li>Quên kiểm tra đồng thời cả <strong>danh mục 28 điều luật</strong> lẫn điều kiện <strong>tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng</strong> khi xét chủ thể từ đủ 14 tuổi đến dưới 16 tuổi tại <strong>khoản 2 Điều 12</strong>.</li>
+            <li>Nhầm lẫn con người nạn nhân hoặc tài sản bị chiếm đoạt là khách thể trực tiếp thay vì <strong>đối tượng tác động của tội phạm</strong>.</li>
+            <li>Đánh đồng mất nhận thức do tự uống rượu say (<strong>Điều 13</strong>, vẫn chịu trách nhiệm) với mất nhận thức do bệnh tâm thần (<strong>Điều 21</strong>, được loại trừ).</li>
+            <li>Nhầm ranh giới giữa <strong>cố ý gián tiếp</strong> (bỏ mặc không có căn cứ ngăn ngừa) với <strong>vô ý vì quá tự tin</strong> (tin tưởng loại trừ hậu quả dựa trên căn cứ thực tế có thật), và tưởng lầm tội có <strong>hỗn hợp lỗi</strong> là tội vô ý.</li>
+          </ul>
+        </article>
+
+        <article class="summary-box">
+          <h2>4. Hai Câu hỏi Tự kiểm tra Cuối bài (Chế độ B)</h2>
+          <ul class="theory-list">
+            <li><strong>Câu hỏi tự kiểm tra số 1 (Phân biệt lý thuyết):</strong> Lập bảng phân biệt <strong>Lỗi cố ý gián tiếp</strong> (<strong>khoản 2 Điều 10 Bộ luật Hình sự năm 2015</strong>) với <strong>Lỗi vô ý vì quá tự tin</strong> (<strong>khoản 1 Điều 11 Bộ luật Hình sự năm 2015</strong>) trên hai tiêu chí Lý trí, Ý chí và nêu ví dụ thực tế cho từng loại lỗi. <em>(Đối chiếu bảng chuẩn tại Mục VI Cẩm nang Lý thuyết).</em></li>
+            <li><strong>Câu hỏi tự kiểm tra số 2 (Giải theo IRAC một đường thẳng):</strong> Tháng 11 năm 2026, A (15 tuổi 06 tháng, nhận thức bình thường) dùng dao bấm kề cổ đe dọa ngay tức khắc buộc anh B đưa chiếc điện thoại trị giá 01 triệu đồng; anh B hô hoán lớn nên A hoảng sợ bỏ chạy chưa lấy được điện thoại. Biết <strong>khoản 1 Điều 168 Bộ luật Hình sự năm 2015</strong> quy định khung hình phạt tù từ 03 năm đến 10 năm. Xác định A có phải chịu trách nhiệm hình sự không và hành vi phạm tội của A ở giai đoạn nào. <em>(Đối chiếu đáp án mẫu tại Tình huống số 05 mục Thực chiến IRAC).</em></li>
+          </ul>
+        </article>
+
+        <div class="summary-box full-span">
+          <div class="verify-footer-tag">Chưa xác minh: Không có (Toàn bộ Điểm, Khoản, Điều đã được đối chiếu chính xác với Văn bản hợp nhất Bộ luật Hình sự số 135/VBHN VPQH cập nhật đến Luật số 59/2024/QH15 và Luật số 86/2025/QH15).</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Học phần Luật Hình sự 1 (Phần chung)  |  Xây dựng theo chuẩn học thuật Chế độ B và Mô hình IRAC Một Đường Thẳng
+  </footer>
+
+  <script src="lecture_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
