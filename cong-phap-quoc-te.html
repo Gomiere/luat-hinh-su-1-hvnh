@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Bài Giảng Chi Tiết Công Pháp Quốc Tế (LAW28A — HVNH) · 35 Slide Full HD</title>
+  <meta name="description" content="Video bài giảng chuyên sâu trên 1 tiếng 20 phút (35 slide Full HD 1080p) môn Công pháp quốc tế (LAW28A — Học viện Ngân hàng): đầy đủ lý thuyết 10 chương, cập nhật Luật Quốc tịch 2025, 24 câu Đúng/Sai, 4 Đề Lý thuyết, So sánh Nội thủy–Lãnh hải & Ngoại giao–Lãnh sự, và 5 Bài tập Tình huống IRAC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    :root {
+      --cpqt-burgundy: #7c2d12;
+      --cpqt-burgundy-dark: #5c1d0a;
+      --cpqt-gold: #d97706;
+      --cpqt-crimson: #dc2626;
+      --cpqt-red-bg: #fef2f2;
+      --cpqt-red-border: #fca5a5;
+      --cpqt-amber-bg: #fffbeb;
+      --cpqt-amber-border: #f59e0b;
+      --cpqt-blue-bg: #eef6ff;
+      --cpqt-blue-border: #bfdbfe;
+    }
+    [data-theme="dark"] {
+      --cpqt-red-bg: rgba(220, 38, 38, 0.14);
+      --cpqt-red-border: rgba(248, 113, 113, 0.45);
+      --cpqt-amber-bg: rgba(217, 119, 6, 0.14);
+      --cpqt-amber-border: rgba(251, 191, 36, 0.45);
+      --cpqt-blue-bg: rgba(37, 99, 235, 0.14);
+      --cpqt-blue-border: rgba(96, 165, 250, 0.35);
+    }
+    .site-header.cpqt-header {
+      border-bottom: 4px solid var(--cpqt-gold);
+    }
+    .cpqt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(217, 119, 6, 0.22);
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .btn-cpqt-gold {
+      background: #d97706;
+      color: #ffffff;
+      border: 1px solid #b45309;
+    }
+    .btn-cpqt-gold:hover {
+      background: #b45309;
+    }
+    /* Quick Part Jump Grid (inspired by quan-tri-hoc-hvnh/video.html) */
+    .part-jumps-section {
+      margin-bottom: 1.35rem;
+    }
+    .part-jumps-heading {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.65rem;
+    }
+    .part-jumps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 0.65rem;
+    }
+    .part-jump-btn {
+      text-align: left;
+      padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+      transition: border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+    }
+    .part-jump-btn:hover {
+      border-color: var(--cpqt-gold);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-1px);
+    }
+    .part-jump-time {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #0f172a;
+      color: #fbbf24;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .part-jump-title {
+      font-weight: 700;
+      font-size: 0.86rem;
+      line-height: 1.32;
+      margin-bottom: 2px;
+    }
+    .part-jump-desc {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      line-height: 1.38;
+    }
+    /* Structured 3-Box Slide Mirror inside Active Card */
+    .cpqt-citation {
+      background: var(--cpqt-blue-bg);
+      border: 1px solid var(--cpqt-blue-border);
+      border-left: 5px solid var(--cpqt-burgundy);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 1rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.95rem;
+      color: var(--text-primary);
+    }
+    .cpqt-box {
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1.1rem;
+      margin-bottom: 0.9rem;
+    }
+    .cpqt-box-main {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .cpqt-box-special {
+      background: var(--cpqt-amber-bg);
+      border: 1px solid var(--cpqt-amber-border);
+      border-left: 5px solid #d97706;
+    }
+    .cpqt-box-alert {
+      background: var(--cpqt-red-bg);
+      border: 1.5px solid var(--cpqt-red-border);
+      border-left: 6px solid var(--cpqt-crimson);
+    }
+    .cpqt-box-title {
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-bottom: 0.55rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cpqt-box-main .cpqt-box-title { color: var(--accent-navy); }
+    .cpqt-box-special .cpqt-box-title { color: #b45309; }
+    [data-theme="dark"] .cpqt-box-special .cpqt-box-title { color: #fbbf24; }
+    .cpqt-box-alert .cpqt-box-title { color: #b91c1c; }
+    [data-theme="dark"] .cpqt-box-alert .cpqt-box-title { color: #fca5a5; }
+    .cpqt-alert-pill {
+      background: #dc2626;
+      color: #ffffff;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 800;
+    }
+    .cpqt-bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.48rem;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+    .cpqt-bullet-list li {
+      position: relative;
+      padding-left: 1rem;
+    }
+    .cpqt-bullet-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      font-weight: 900;
+      color: var(--cpqt-gold);
+    }
+    .cpqt-box-main .cpqt-bullet-list li::before { color: #2563eb; }
+    .cpqt-alert-body {
+      font-size: 0.9rem;
+      line-height: 1.56;
+      font-weight: 600;
+      color: #7f1d1d;
+    }
+    [data-theme="dark"] .cpqt-alert-body {
+      color: #fecaca;
+    }
+    .cpqt-table-wrap {
+      overflow-x: auto;
+    }
+    .cpqt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      line-height: 1.48;
+    }
+    .cpqt-table th {
+      background: #1e3a8a;
+      color: #ffffff;
+      text-align: left;
+      padding: 0.55rem 0.75rem;
+      border: 1px solid #1e3a8a;
+    }
+    .cpqt-table td {
+      padding: 0.55rem 0.75rem;
+      border: 1px solid var(--border-hairline);
+      vertical-align: top;
+    }
+    .cpqt-table tbody tr:nth-child(even) {
+      background: var(--bg-subtle);
+    }
+    .slide-thumb-preview {
+      margin-bottom: 0.95rem;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+    }
+    .slide-thumb-preview img {
+      width: 100%;
+      display: block;
+    }
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .filter-chip {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .filter-chip.active {
+      background: #7c2d12;
+      color: #ffffff;
+      border-color: #7c2d12;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header cpqt-header">
+    <div class="header-inner">
+      <div>
+        <div class="cpqt-badge">Học viện Ngân hàng · LAW28A · Video Giảng bài Chi tiết (35 Slide Full HD)</div>
+        <h1 class="site-title">Video Bài giảng Chi tiết Môn Công pháp Quốc tế (LAW28A)</h1>
+        <p class="site-subtitle">Đầy đủ 10 chương lý thuyết, cập nhật Luật Quốc tịch 2008 (sửa đổi, bổ sung năm 2025), Luật ĐƯQT 2016, UNCLOS 1982, CƯV 1961–1963–1969, ICJ Đ34/Đ96 &amp; thực chiến 04 dạng bài (24 câu Đúng/Sai, Lý thuyết, So sánh và 05 Tình huống IRAC)</p>
+      </div>
+      <div class="header-controls">
+        <a id="btn-download-cpqt" class="btn btn-cpqt-gold" href="video_cpqt.mp4" download="Bai_Giang_Cong_Phap_Quoc_Te_HVNH_35_Slide.mp4">⬇ Tải Video MP4 (Full HD)</a>
+        <a class="btn btn-ghost-dark" href="index.html">← Luật Hình sự 1 (Chế độ B)</a>
+        <a class="btn btn-ghost-dark" href="video-mode-s.html">LHS 1 (Chế độ S)</a>
+        <button type="button" id="btn-toggle-theme" class="btn btn-ghost-dark">Giao diện Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="mode-banner" style="border-left: 4px solid #d97706;">
+      <div id="lecture-overview-text">
+        <strong>Định dạng Slide 03 Khung Chuẩn Ôn Thi:</strong> Khung trắng (<strong>Nội dung chính</strong>) · Khung vàng hổ phách (<strong>Nội dung đặc biệt / Ngoại lệ / Ví dụ</strong>) · Khung Đỏ (<strong>Đáng chú ý / Bẫy thi HVNH</strong>). Bấm vào bất kỳ phần hoặc slide nào để tua thẳng đến đúng giây giảng!
+      </div>
+      <div id="watched-progress-readout" class="progress-summary">Đã học 0 / 35 slide</div>
+    </div>
+
+    <!-- Quick Part Jump Grid (like quan-tri-hoc-hvnh/video.html) -->
+    <section class="part-jumps-section" aria-label="Nhảy nhanh theo 8 Phần bài giảng">
+      <div class="part-jumps-heading">Nhảy nhanh theo 08 Phần bài giảng (Bấm để phát ngay)</div>
+      <div id="part-jumps-grid" class="part-jumps-grid"></div>
+    </section>
+
+    <div class="cinema-grid">
+      <div>
+        <div class="player-panel">
+          <div class="video-stage">
+            <video id="lecture-video" controls preload="metadata" playsinline poster="slides_cpqt/slide_01.png">
+              <source src="video_cpqt.mp4" type="video/mp4" />
+              Trình duyệt của bạn không hỗ trợ phát video HTML5.
+            </video>
+          </div>
+          <div class="player-toolbar">
+            <div class="transport-group">
+              <button type="button" id="btn-prev-slide" class="btn">← Slide trước</button>
+              <button type="button" id="btn-back-10s" class="btn">-10 giây</button>
+              <button type="button" id="btn-fwd-10s" class="btn">+10 giây</button>
+              <button type="button" id="btn-next-slide" class="btn">Slide tiếp →</button>
+            </div>
+            <div class="speed-group">
+              <span class="speed-label">Tốc độ giảng:</span>
+              <button type="button" class="speed-btn" data-rate="0.85">0.85x</button>
+              <button type="button" class="speed-btn active" data-rate="1">1.0x</button>
+              <button type="button" class="speed-btn" data-rate="1.25">1.25x</button>
+              <button type="button" class="speed-btn" data-rate="1.5">1.5x</button>
+              <button type="button" class="speed-btn" data-rate="1.75">1.75x</button>
+            </div>
+          </div>
+        </div>
+
+        <article id="active-slide-card" class="active-slide-card" aria-live="polite">
+          <div class="slide-meta-row">
+            <span id="active-slide-part" class="slide-part-tag">Slide 01 / 35</span>
+            <span id="active-slide-time" class="slide-time-tag">Mốc phát: 00:00</span>
+          </div>
+          <h2 id="active-slide-title" class="active-slide-title">Đang tải dữ liệu bài giảng...</h2>
+
+          <div id="active-slide-citation" class="cpqt-citation">Căn cứ pháp lý</div>
+
+          <div class="cpqt-box cpqt-box-main">
+            <div id="active-main-title" class="cpqt-box-title">NỘI DUNG CHÍNH</div>
+            <div id="active-main-body"></div>
+          </div>
+
+          <div class="cpqt-box cpqt-box-special">
+            <div id="active-special-title" class="cpqt-box-title">NỘI DUNG ĐẶC BIỆT</div>
+            <ul id="active-special-bullets" class="cpqt-bullet-list"></ul>
+          </div>
+
+          <div class="cpqt-box cpqt-box-alert">
+            <div class="cpqt-box-title">
+              <span class="cpqt-alert-pill">ĐÁNG CHÚ Ý</span>
+              <span id="active-alert-title">Bẫy thi trọng tâm</span>
+            </div>
+            <div id="active-alert-body" class="cpqt-alert-body"></div>
+          </div>
+
+          <details class="transcript-details">
+            <summary>Xem hình ảnh Slide Full HD (mở rộng để ghi chép nhanh)</summary>
+            <div class="slide-thumb-preview" style="margin-top:0.7rem;">
+              <img id="active-slide-img" src="slides_cpqt/slide_01.png" alt="Slide bài giảng Công pháp quốc tế" loading="lazy" />
+            </div>
+          </details>
+
+          <details class="transcript-details" open>
+            <summary>Toàn văn lời giảng chi tiết ở Slide này</summary>
+            <p id="active-slide-transcript" class="transcript-text"></p>
+          </details>
+        </article>
+      </div>
+
+      <aside class="playlist-sidebar" aria-label="Mục lục 35 Slide Công pháp Quốc tế">
+        <div class="playlist-header">
+          <h2>Mục lục 35 Slide (Nhấn để tua ngay)</h2>
+          <input type="search" id="slide-search-input" class="search-input" placeholder="Tìm Đ34 ICJ, UNCLOS, Đ33, Đ27, CƯV 1961, 1963, Quốc tịch 2025..." />
+          <div class="filter-chips" id="filter-chips">
+            <button type="button" class="filter-chip active" data-filter="all">Tất cả (35)</button>
+            <button type="button" class="filter-chip" data-filter="theory">Lý thuyết (1–24)</button>
+            <button type="button" class="filter-chip" data-filter="tf">Đúng/Sai (25–27)</button>
+            <button type="button" class="filter-chip" data-filter="cmp">Lý thuyết &amp; So sánh (28–30)</button>
+            <button type="button" class="filter-chip" data-filter="case">5 Tình huống IRAC (31–35)</button>
+          </div>
+        </div>
+        <div id="chapter-list" class="playlist-items"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="lecture_cpqt_data.js?v=1"></script>
+  <script>
+    (function () {
+      const data = window.CPQT_LECTURE;
+      if (!data || !Array.isArray(data.slides)) return;
+
+      const slides = data.slides;
+      const video = document.getElementById("lecture-video");
+      const listEl = document.getElementById("chapter-list");
+      const jumpsEl = document.getElementById("part-jumps-grid");
+      const searchEl = document.getElementById("slide-search-input");
+      const progEl = document.getElementById("watched-progress-readout");
+      const dlBtn = document.getElementById("btn-download-cpqt");
+
+      if (dlBtn && data.size_mb) {
+        const mins = Math.round((data.duration_sec || 0) / 60);
+        dlBtn.textContent = "⬇ Tải Video MP4 (" + mins + " phút · " + data.size_mb.toFixed(1) + " MB)";
+      }
+
+      const STORAGE_WATCHED = "cpqt_watched_slides_v1";
+      const STORAGE_TIME = "cpqt_video_time_v1";
+      let watched = new Set(JSON.parse(localStorage.getItem(STORAGE_WATCHED) || "[]"));
+      let activeIdx = 0;
+      let activeFilter = "all";
+      let suppressTimeSyncUntil = 0;
+
+      function seekToSlide(idx) {
+        const target = Math.max(0, Math.min(slides.length - 1, idx));
+        suppressTimeSyncUntil = Date.now() + 800;
+        renderActive(target);
+        try {
+          video.currentTime = slides[target].start_sec;
+          video.play().catch(function () {});
+        } catch (e) {}
+      }
+
+      function escapeHTML(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function formatBulletHTML(text) {
+        const esc = escapeHTML(text);
+        const idx = esc.indexOf(":");
+        if (idx > 0 && idx < 110) {
+          return "<strong>" + esc.slice(0, idx + 1) + "</strong>" + esc.slice(idx + 1);
+        }
+        return esc;
+      }
+
+      function updateProgress() {
+        progEl.textContent = "Đã học " + watched.size + " / " + slides.length + " slide";
+      }
+
+      function renderPartJumps() {
+        if (!jumpsEl || !Array.isArray(data.part_jumps)) return;
+        jumpsEl.innerHTML = "";
+        data.part_jumps.forEach(function (pj) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "part-jump-btn";
+          btn.innerHTML =
+            '<span class="part-jump-time">' + escapeHTML(pj.timestamp) + '</span>' +
+            '<div><div class="part-jump-title">' + escapeHTML(pj.label) + '</div>' +
+            '<div class="part-jump-desc">' + escapeHTML(pj.desc) + '</div></div>';
+          btn.addEventListener("click", function () {
+            const idx = Math.max(0, (pj.slide || 1) - 1);
+            seekToSlide(idx);
+          });
+          jumpsEl.appendChild(btn);
+        });
+      }
+
+      function renderActive(idx) {
+        activeIdx = Math.max(0, Math.min(slides.length - 1, idx));
+        const s = slides[activeIdx];
+        watched.add(s.num);
+        localStorage.setItem(STORAGE_WATCHED, JSON.stringify(Array.from(watched)));
+        updateProgress();
+
+        document.getElementById("active-slide-part").textContent =
+          "Slide " + String(s.num).padStart(2, "0") + " / " + slides.length + "  |  " + s.part;
+        document.getElementById("active-slide-time").textContent = "Mốc phát: " + s.timestamp;
+        document.getElementById("active-slide-title").textContent = s.title;
+        document.getElementById("active-slide-citation").textContent = s.citation;
+        document.getElementById("active-main-title").textContent = s.main_title;
+
+        const mainBodyEl = document.getElementById("active-main-body");
+        if (s.main_table && s.main_table.headers) {
+          let html = '<div class="cpqt-table-wrap"><table class="cpqt-table"><thead><tr>';
+          s.main_table.headers.forEach(function (h) {
+            html += "<th>" + escapeHTML(h) + "</th>";
+          });
+          html += "</tr></thead><tbody>";
+          s.main_table.rows.forEach(function (row) {
+            html += "<tr>";
+            row.forEach(function (cell, ci) {
+              const txt = escapeHTML(cell).replace(/\n/g, "<br>");
+              html += ci === 0 ? "<td><strong>" + txt + "</strong></td>" : "<td>" + txt + "</td>";
+            });
+            html += "</tr>";
+          });
+          html += "</tbody></table></div>";
+          mainBodyEl.innerHTML = html;
+        } else {
+          let html = '<ul class="cpqt-bullet-list">';
+          (s.main_bullets || []).forEach(function (b) {
+            html += "<li>" + formatBulletHTML(b) + "</li>";
+          });
+          html += "</ul>";
+          mainBodyEl.innerHTML = html;
+        }
+
+        document.getElementById("active-special-title").textContent = s.special_title;
+        const specUl = document.getElementById("active-special-bullets");
+        specUl.innerHTML = (s.special_bullets || [])
+          .map(function (b) { return "<li>" + formatBulletHTML(b) + "</li>"; })
+          .join("");
+
+        document.getElementById("active-alert-title").textContent = s.alert_title;
+        document.getElementById("active-alert-body").textContent = s.alert_text;
+        document.getElementById("active-slide-transcript").textContent = s.narration;
+
+        const imgEl = document.getElementById("active-slide-img");
+        if (imgEl && s.image) imgEl.src = s.image;
+
+        document.querySelectorAll(".chapter-item").forEach(function (el) {
+          const i = Number(el.dataset.idx);
+          el.classList.toggle("active", i === activeIdx);
+          if (watched.has(slides[i].num)) el.classList.add("watched");
+        });
+      }
+
+      function matchesFilter(s) {
+        if (activeFilter === "theory") return s.num <= 24;
+        if (activeFilter === "tf") return s.num >= 25 && s.num <= 27;
+        if (activeFilter === "cmp") return s.num >= 28 && s.num <= 30;
+        if (activeFilter === "case") return s.num >= 31;
+        return true;
+      }
+
+      function renderList(filterText) {
+        const q = (filterText || "").trim().toLowerCase();
+        listEl.innerHTML = "";
+        slides.forEach(function (s, idx) {
+          if (!matchesFilter(s)) return;
+          const hay = (
+            s.title + " " + s.part + " " + s.citation + " " +
+            (s.main_bullets || []).join(" ") + " " +
+            (s.special_bullets || []).join(" ") + " " +
+            s.alert_text
+          ).toLowerCase();
+          if (q && hay.indexOf(q) === -1) return;
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chapter-item" + (idx === activeIdx ? " active" : "") + (watched.has(s.num) ? " watched" : "");
+          btn.dataset.idx = idx;
+          btn.innerHTML =
+            '<div class="chapter-item-top"><span>SLIDE ' +
+            String(s.num).padStart(2, "0") + " (" + escapeHTML(s.timestamp) + ")</span>" +
+            (watched.has(s.num) ? '<span class="watched-dot">Đã xem</span>' : "") +
+            '</div><div class="chapter-item-title">' + escapeHTML(s.title) + "</div>";
+          btn.addEventListener("click", function () {
+            seekToSlide(idx);
+          });
+          listEl.appendChild(btn);
+        });
+      }
+
+      video.addEventListener("loadedmetadata", function () {
+        const saved = parseFloat(localStorage.getItem(STORAGE_TIME) || "0");
+        if (saved > 5 && saved < video.duration - 10) {
+          video.currentTime = saved;
+        }
+      });
+
+      let lastSave = 0;
+      video.addEventListener("timeupdate", function () {
+        if (video.seeking || Date.now() < suppressTimeSyncUntil) return;
+        const t = video.currentTime;
+        let found = 0;
+        for (let i = 0; i < slides.length; i++) {
+          if (t >= slides[i].start_sec - 0.15) found = i;
+          else break;
+        }
+        if (found !== activeIdx) renderActive(found);
+        if (Math.abs(t - lastSave) > 5) {
+          localStorage.setItem(STORAGE_TIME, String(Math.floor(t)));
+          lastSave = t;
+        }
+      });
+
+      document.getElementById("btn-prev-slide").addEventListener("click", function () {
+        seekToSlide(activeIdx - 1);
+      });
+      document.getElementById("btn-next-slide").addEventListener("click", function () {
+        seekToSlide(activeIdx + 1);
+      });
+      document.getElementById("btn-back-10s").addEventListener("click", function () {
+        video.currentTime = Math.max(0, video.currentTime - 10);
+      });
+      document.getElementById("btn-fwd-10s").addEventListener("click", function () {
+        video.currentTime = Math.min(video.duration || data.duration_sec, video.currentTime + 10);
+      });
+
+      document.querySelectorAll(".speed-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          video.playbackRate = Number(btn.dataset.rate);
+          document.querySelectorAll(".speed-btn").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+
+      searchEl.addEventListener("input", function () {
+        renderList(searchEl.value);
+      });
+
+      document.querySelectorAll(".filter-chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll(".filter-chip").forEach(function (c) {
+            c.classList.toggle("active", c === chip);
+          });
+          renderList(searchEl.value);
+        });
+      });
+
+      const themeBtn = document.getElementById("btn-toggle-theme");
+      if (localStorage.getItem("lhs1_theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "Giao diện Sáng";
+      }
+      themeBtn.addEventListener("click", function () {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          document.documentElement.removeAttribute("data-theme");
+          localStorage.setItem("lhs1_theme", "light");
+          themeBtn.textContent = "Giao diện Tối";
+        } else {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("lhs1_theme", "dark");
+          themeBtn.textContent = "Giao diện Sáng";
+        }
+      });
+
+      renderPartJumps();
+      renderList("");
+      renderActive(0);
+    })();
+  </script>
+</body>
+</html>
