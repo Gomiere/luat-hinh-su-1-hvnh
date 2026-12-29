@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>200 Câu Trắc nghiệm, Đúng/Sai &amp; Thư viện Điều luật Công pháp Quốc tế (LAW28A — HVNH)</title>
+  <meta name="description" content="Hệ thống 200 câu hỏi trọng tâm Công pháp quốc tế (100 câu Trắc nghiệm Lý thuyết + 100 câu Nhận định Đúng/Sai) và Thư viện Điều luật của 15 văn bản quy phạm pháp luật (UNCLOS 1982, Luật Biển VN 2025, CƯV 1961, CƯV 1963, CƯV 1969, ICJ, Hiến chương LHQ, Luật Quốc tịch 2025...)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fbbf24'>⚖</text></svg>" />
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    :root {
+      --cpqt-gold: #d97706;
+      --cpqt-burgundy: #7c2d12;
+      --cpqt-teal: #0f766e;
+      --cpqt-green-bg: #ecfdf5;
+      --cpqt-green-border: #34d399;
+      --cpqt-green-text: #065f46;
+      --cpqt-red-bg: #fef2f2;
+      --cpqt-red-border: #f87171;
+      --cpqt-red-text: #991b1b;
+      --cpqt-blue-bg: #eff6ff;
+      --cpqt-blue-border: #93c5fd;
+      --cpqt-blue-text: #1e40af;
+      --cpqt-amber-bg: #fffbeb;
+      --cpqt-amber-border: #fbbf24;
+      --cpqt-amber-text: #92400e;
+    }
+    [data-theme="dark"] {
+      --cpqt-green-bg: rgba(16, 185, 129, 0.14);
+      --cpqt-green-border: rgba(52, 211, 153, 0.5);
+      --cpqt-green-text: #6ee7b7;
+      --cpqt-red-bg: rgba(239, 68, 68, 0.14);
+      --cpqt-red-border: rgba(248, 113, 113, 0.5);
+      --cpqt-red-text: #fca5a5;
+      --cpqt-blue-bg: rgba(59, 130, 246, 0.14);
+      --cpqt-blue-border: rgba(96, 165, 250, 0.45);
+      --cpqt-blue-text: #93c5fd;
+      --cpqt-amber-bg: rgba(245, 158, 11, 0.14);
+      --cpqt-amber-border: rgba(251, 191, 36, 0.45);
+      --cpqt-amber-text: #fde68a;
+    }
+    .site-header.cpqt-header { border-bottom: 4px solid var(--cpqt-gold); }
+    .cpqt-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(217, 119, 6, 0.22); border: 1px solid #fbbf24;
+      color: #fde68a; padding: 4px 13px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+      text-transform: uppercase; margin-bottom: 8px;
+    }
+    .btn-cpqt-teal { background: #0f766e; color: #fff; border: 1px solid #115e59; }
+    .btn-cpqt-teal:hover { background: #115e59; }
+    .btn-cpqt-gold { background: #d97706; color: #fff; border: 1px solid #b45309; }
+    .btn-cpqt-gold:hover { background: #b45309; }
+
+    /* Stats Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.2rem;
+    }
+    .stat-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-card.highlight-sea { border-left: 4px solid #0284c7; }
+    .stat-card.highlight-dip { border-left: 4px solid #b45309; }
+    .stat-card.highlight-law { border-left: 4px solid #7c2d12; }
+    .stat-card.highlight-score { border-left: 4px solid #059669; }
+    .stat-label { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.03em; }
+    .stat-value { font-size: 1.35rem; font-weight: 800; color: var(--text-primary); margin-top: 2px; }
+    .stat-sub { font-size: 0.78rem; color: var(--text-secondary); margin-top: 2px; }
+
+    /* Filter & Control Bar */
+    .filter-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.15rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .topic-chips {
+      display: flex; flex-wrap: wrap; gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+    .topic-chip {
+      font-size: 0.82rem; font-weight: 700;
+      padding: 0.45rem 0.85rem; border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle); color: var(--text-secondary);
+      cursor: pointer; transition: all 0.14s ease;
+    }
+    .topic-chip:hover { border-color: var(--cpqt-gold); color: var(--text-primary); }
+    .topic-chip.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+    .topic-chip.priority { border-color: rgba(217, 119, 6, 0.55); }
+    .topic-chip.priority.active { background: #7c2d12; border-color: #7c2d12; color: #fff; }
+
+    .filter-row {
+      display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;
+    }
+    .filter-input, .filter-select {
+      padding: 0.5rem 0.75rem; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle); color: var(--text-primary);
+      font-size: 0.86rem; font-family: inherit;
+    }
+    .filter-input { flex: 1 1 240px; min-width: 200px; }
+    .filter-select { flex: 0 1 240px; max-width: 100%; }
+    .action-bar {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      align-items: center; justify-content: space-between;
+      margin-top: 0.85rem; padding-top: 0.75rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .action-bar-group { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+    .small-btn {
+      font-size: 0.8rem; font-weight: 700; padding: 0.38rem 0.75rem;
+      border-radius: var(--radius-sm); border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle); color: var(--text-primary); cursor: pointer;
+    }
+    .small-btn:hover { border-color: var(--cpqt-gold); }
+    .small-btn.active { background: #d97706; color: #fff; border-color: #b45309; }
+    .count-readout { font-size: 0.84rem; font-weight: 700; color: var(--text-secondary); }
+
+    /* Question Cards */
+    .question-list { display: flex; flex-direction: column; gap: 1rem; }
+    .q-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+    .q-card.state-correct { border-left: 5px solid #10b981; }
+    .q-card.state-wrong { border-left: 5px solid #ef4444; }
+    .q-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 0.5rem; margin-bottom: 0.65rem;
+    }
+    .q-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .q-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.76rem; font-weight: 800; padding: 3px 8px;
+      border-radius: 5px; background: #0f172a; color: #fbbf24;
+    }
+    .q-topic-pill {
+      font-size: 0.74rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 999px; background: var(--cpqt-blue-bg);
+      color: var(--cpqt-blue-text); border: 1px solid var(--cpqt-blue-border);
+    }
+    .q-law-pill {
+      font-size: 0.74rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 999px; background: var(--cpqt-amber-bg);
+      color: var(--cpqt-amber-text); border: 1px solid var(--cpqt-amber-border);
+    }
+    .bookmark-btn {
+      font-size: 0.78rem; font-weight: 700; padding: 3px 10px;
+      border-radius: 999px; border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle); color: var(--text-secondary); cursor: pointer;
+    }
+    .bookmark-btn.saved { background: #fef3c7; color: #92400e; border-color: #f59e0b; }
+    [data-theme="dark"] .bookmark-btn.saved { background: rgba(245, 158, 11, 0.25); color: #fde68a; }
+
+    .q-text {
+      font-size: 1rem; font-weight: 700; line-height: 1.55;
+      color: var(--text-primary); margin-bottom: 0.85rem;
+    }
+    .tf-prefix {
+      display: inline-block; font-size: 0.75rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.04em;
+      padding: 2px 7px; border-radius: 4px; margin-right: 6px;
+      background: #7c2d12; color: #fff; vertical-align: middle;
+    }
+
+    /* MCQ Options */
+    .mcq-options { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+    .opt-btn {
+      width: 100%; text-align: left; display: flex; gap: 0.7rem; align-items: flex-start;
+      padding: 0.7rem 0.9rem; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-hairline);
+      background: var(--bg-subtle); color: var(--text-primary);
+      font-size: 0.91rem; line-height: 1.48; cursor: pointer;
+      font-family: inherit; transition: all 0.12s ease;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: #2563eb; background: var(--cpqt-blue-bg); }
+    .opt-letter {
+      width: 26px; height: 26px; border-radius: 6px; flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 0.8rem; background: var(--bg-surface);
+      border: 1px solid var(--border-hairline); color: var(--text-primary);
+    }
+    .opt-btn.opt-correct {
+      background: var(--cpqt-green-bg); border-color: var(--cpqt-green-border);
+      color: var(--cpqt-green-text); font-weight: 600;
+    }
+    .opt-btn.opt-correct .opt-letter { background: #10b981; color: #fff; border-color: #059669; }
+    .opt-btn.opt-wrong {
+      background: var(--cpqt-red-bg); border-color: var(--cpqt-red-border);
+      color: var(--cpqt-red-text);
+    }
+    .opt-btn.opt-wrong .opt-letter { background: #ef4444; color: #fff; border-color: #dc2626; }
+    .opt-btn.opt-selected {
+      background: var(--cpqt-blue-bg); border-color: #2563eb;
+    }
+    .opt-btn.opt-selected .opt-letter { background: #2563eb; color: #fff; border-color: #1d4ed8; }
+
+    /* True / False Buttons */
+    .tf-actions { display: grid; grid-template-columns: repeat(2, minmax(120px, 220px)); gap: 0.75rem; }
+    .tf-btn {
+      padding: 0.65rem 1rem; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-hairline); background: var(--bg-subtle);
+      color: var(--text-primary); font-weight: 800; font-size: 0.92rem;
+      cursor: pointer; font-family: inherit; transition: all 0.12s ease;
+    }
+    .tf-btn:hover:not(:disabled) { border-color: #2563eb; transform: translateY(-1px); }
+    .tf-btn.opt-correct { background: var(--cpqt-green-bg); border-color: var(--cpqt-green-border); color: var(--cpqt-green-text); }
+    .tf-btn.opt-wrong { background: var(--cpqt-red-bg); border-color: var(--cpqt-red-border); color: var(--cpqt-red-text); }
+    .tf-btn.opt-selected { background: var(--cpqt-blue-bg); border-color: #2563eb; color: var(--cpqt-blue-text); }
+
+    /* Explanation Box */
+    .exp-box {
+      margin-top: 0.85rem; padding: 0.85rem 1rem;
+      border-radius: var(--radius-sm);
+      background: var(--cpqt-blue-bg);
+      border: 1px solid var(--cpqt-blue-border);
+      border-left: 4px solid #1d4ed8;
+      font-size: 0.89rem; line-height: 1.58; color: var(--text-primary);
+    }
+    .exp-verdict { font-weight: 800; margin-bottom: 0.35rem; }
+    .exp-verdict.ok { color: var(--cpqt-green-text); }
+    .exp-verdict.bad { color: var(--cpqt-red-text); }
+    .exp-refs {
+      margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center;
+    }
+    .exp-refs-label { font-size: 0.77rem; font-weight: 800; color: var(--text-secondary); text-transform: uppercase; }
+    .statute-link-pill {
+      font-size: 0.78rem; font-weight: 700; padding: 3px 10px;
+      border-radius: 6px; border: 1px solid #2563eb;
+      background: var(--bg-surface); color: var(--cpqt-blue-text);
+      cursor: pointer; font-family: inherit; transition: all 0.12s ease;
+    }
+    .statute-link-pill:hover { background: #1d4ed8; color: #fff; }
+
+    /* Pagination */
+    .pagination-bar {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      align-items: center; gap: 0.4rem; margin-top: 1.35rem;
+    }
+    .page-btn {
+      padding: 0.42rem 0.78rem; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline); background: var(--bg-surface);
+      color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer;
+    }
+    .page-btn.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+    .page-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Statute Library Layout */
+    .statutes-layout {
+      display: grid; grid-template-columns: 320px 1fr; gap: 1.25rem; align-items: start;
+    }
+    @media (max-width: 960px) {
+      .statutes-layout { grid-template-columns: 1fr; }
+    }
+    .laws-sidebar {
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 0.85rem;
+      position: sticky; top: 72px; max-height: calc(100vh - 95px); overflow-y: auto;
+    }
+    @media (max-width: 960px) {
+      .laws-sidebar { position: static; max-height: none; }
+    }
+    .laws-sidebar-title {
+      font-size: 0.84rem; font-weight: 800; text-transform: uppercase;
+      color: var(--text-secondary); margin-bottom: 0.6rem; padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .law-nav-btn {
+      width: 100%; text-align: left; display: flex; gap: 0.55rem; align-items: flex-start;
+      padding: 0.55rem 0.65rem; border-radius: var(--radius-sm);
+      border: 1px solid transparent; background: transparent;
+      color: var(--text-primary); cursor: pointer; margin-bottom: 0.25rem;
+      font-family: inherit; transition: all 0.12s ease;
+    }
+    .law-nav-btn:hover { background: var(--bg-subtle); border-color: var(--border-hairline); }
+    .law-nav-btn.active { background: #1e3a8a; color: #fff; }
+    .law-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem; font-weight: 800; padding: 2px 6px;
+      border-radius: 4px; background: rgba(217, 119, 6, 0.18); color: #b45309;
+      flex-shrink: 0; margin-top: 1px;
+    }
+    .law-nav-btn.active .law-num { background: #fbbf24; color: #0f172a; }
+    .law-nav-text { flex: 1; font-size: 0.82rem; font-weight: 700; line-height: 1.32; }
+    .law-nav-count { font-size: 0.72rem; opacity: 0.8; flex-shrink: 0; }
+
+    .law-header-banner {
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-left: 5px solid #7c2d12; border-radius: var(--radius-md);
+      padding: 1rem 1.2rem; margin-bottom: 1rem;
+    }
+    .law-header-banner h2 { font-size: 1.12rem; margin-bottom: 0.35rem; color: var(--text-primary); }
+    .law-header-banner p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; }
+
+    .article-card {
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 1.05rem 1.2rem;
+      margin-bottom: 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .article-card.flash-highlight {
+      border: 2px solid #d97706; box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.25);
+    }
+    .art-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;
+    }
+    .art-badge {
+      font-size: 0.8rem; font-weight: 800; padding: 3px 10px;
+      border-radius: 6px; background: #1e3a8a; color: #fff;
+    }
+    .art-law-mini { font-size: 0.76rem; font-weight: 700; color: var(--text-muted); }
+    .art-title { font-size: 0.98rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.5rem; }
+    .art-content { font-size: 0.9rem; line-height: 1.62; color: var(--text-primary); margin-bottom: 0.7rem; }
+    .art-note {
+      background: var(--cpqt-red-bg); border: 1px solid var(--cpqt-red-border);
+      border-left: 4px solid #dc2626; border-radius: var(--radius-sm);
+      padding: 0.6rem 0.85rem; font-size: 0.85rem; line-height: 1.5;
+      color: var(--cpqt-red-text); font-weight: 600; margin-bottom: 0.65rem;
+    }
+    .art-footer { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+
+    /* Mock Exam Panel */
+    .exam-setup-card {
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 1.4rem;
+      box-shadow: var(--shadow-sm); margin-bottom: 1.15rem;
+    }
+    .exam-modes-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem; margin-top: 1rem;
+    }
+    .exam-mode-btn {
+      text-align: left; padding: 1rem 1.1rem; border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-hairline); background: var(--bg-subtle);
+      color: var(--text-primary); cursor: pointer; font-family: inherit;
+      transition: all 0.14s ease;
+    }
+    .exam-mode-btn:hover { border-color: #d97706; transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+    .exam-mode-title { font-size: 0.96rem; font-weight: 800; margin-bottom: 0.3rem; }
+    .exam-mode-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.45; }
+
+    .exam-sticky-bar {
+      position: sticky; top: 56px; z-index: 25;
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-bottom: 3px solid #d97706; border-radius: var(--radius-md);
+      padding: 0.75rem 1rem; margin-bottom: 1rem;
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 0.75rem; box-shadow: var(--shadow-md);
+    }
+    .exam-timer {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.05rem; font-weight: 800; padding: 4px 10px;
+      border-radius: 6px; background: #0f172a; color: #fbbf24;
+    }
+    .exam-result-banner {
+      background: var(--cpqt-green-bg); border: 1.5px solid var(--cpqt-green-border);
+      border-radius: var(--radius-md); padding: 1.2rem; margin-bottom: 1rem;
+    }
+    .exam-score-big { font-size: 1.8rem; font-weight: 900; color: var(--cpqt-green-text); }
+
+    /* Quick-View Statute Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem; z-index: 1000;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-dialog {
+      width: 100%; max-width: 720px; max-height: 88vh; overflow-y: auto;
+      background: var(--bg-surface); border: 1px solid var(--border-hairline);
+      border-top: 5px solid #d97706; border-radius: var(--radius-md);
+      padding: 1.3rem 1.4rem; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 1rem; margin-bottom: 0.8rem;
+    }
+    .modal-close {
+      background: var(--bg-subtle); border: 1px solid var(--border-hairline);
+      color: var(--text-primary); border-radius: 8px; padding: 0.35rem 0.75rem;
+      font-weight: 800; cursor: pointer;
+    }
+    .empty-state {
+      text-align: center; padding: 2.2rem 1rem; background: var(--bg-surface);
+      border: 1px dashed var(--border-hairline); border-radius: var(--radius-md);
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header cpqt-header">
+    <div class="header-inner">
+      <div>
+        <div class="cpqt-badge">Học viện Ngân hàng · LAW28A · 200 Câu Hỏi Trọng Tâm &amp; 15 Văn Bản Luật</div>
+        <h1 class="site-title">Ôn tập Công pháp Quốc tế: 200 Câu Trắc nghiệm, Đúng/Sai &amp; Thư viện Điều luật</h1>
+        <p class="site-subtitle">Hỏi thẳng vào trọng tâm Luật Biển quốc tế (UNCLOS 1982, Luật Biển VN 2025), Miễn trừ Ngoại giao – Lãnh sự (CƯV 1961, CƯV 1963, Luật CQĐD 2017), Luật ĐƯQT, ICJ, Hiến chương LHQ, Quốc tịch 2025, Biên giới &amp; CISG 1980</p>
+      </div>
+      <div class="header-controls">
+        <a class="btn btn-cpqt-teal" href="cong-phap-quoc-te.html">▶ Video Bài giảng CPQT (35 Slide)</a>
+        <a class="btn btn-ghost-dark" href="index.html">← Luật Hình sự 1 (Chế độ B)</a>
+        <button type="button" id="btn-toggle-theme" class="btn btn-ghost-dark">Giao diện Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="primary-nav" aria-label="Điều hướng ôn tập Công pháp quốc tế">
+    <div class="nav-inner">
+      <div class="tab-list" role="tablist">
+        <button type="button" id="tab-btn-mcq" class="nav-tab active" role="tab" aria-selected="true" data-tab="mcq">Trắc nghiệm Lý thuyết (100 Câu)</button>
+        <button type="button" id="tab-btn-tf" class="nav-tab" role="tab" aria-selected="false" data-tab="tf">Nhận định Đúng / Sai (100 Câu)</button>
+        <button type="button" id="tab-btn-statutes" class="nav-tab" role="tab" aria-selected="false" data-tab="statutes">Thư viện Điều luật (15 Văn bản)</button>
+        <button type="button" id="tab-btn-exam" class="nav-tab" role="tab" aria-selected="false" data-tab="exam">Thi thử 40 Câu (Chấm điểm)</button>
+      </div>
+      <div id="overall-progress-readout" class="progress-summary">Đã làm 0 / 200 câu</div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <section class="stats-strip" aria-label="Tổng quan ngân hàng câu hỏi">
+      <div class="stat-card highlight-sea">
+        <div class="stat-label">Trọng tâm 1 · Biển &amp; Lãnh hải</div>
+        <div class="stat-value">60 câu</div>
+        <div class="stat-sub">30 Trắc nghiệm + 30 Đúng/Sai · UNCLOS 1982 &amp; Luật Biển VN 2025</div>
+      </div>
+      <div class="stat-card highlight-dip">
+        <div class="stat-label">Trọng tâm 2 · Ngoại giao &amp; Lãnh sự</div>
+        <div class="stat-value">60 câu</div>
+        <div class="stat-sub">30 Trắc nghiệm + 30 Đúng/Sai · CƯV 1961, CƯV 1963 &amp; Luật CQĐD</div>
+      </div>
+      <div class="stat-card highlight-law">
+        <div class="stat-label">Kho điều luật trích dẫn</div>
+        <div class="stat-value" id="stat-articles-count">15 Văn bản</div>
+        <div class="stat-sub">Bấm vào điều luật ở mỗi câu để đọc thẳng nội dung quy định</div>
+      </div>
+      <div class="stat-card highlight-score">
+        <div class="stat-label">Tiến độ tự luyện</div>
+        <div class="stat-value" id="stat-score-value">0 / 200</div>
+        <div class="stat-sub" id="stat-accuracy-sub">Tỷ lệ chính xác: —</div>
+      </div>
+    </section>
+
+    <!-- TAB 1: 100 MCQ -->
+    <section id="panel-mcq" class="view-panel active" role="tabpanel" aria-labelledby="tab-btn-mcq">
+      <div class="filter-panel">
+        <div id="mcq-topic-chips" class="topic-chips"></div>
+        <div class="filter-row">
+          <input type="search" id="mcq-search" class="filter-input" placeholder="Tìm câu hỏi theo từ khóa, khái niệm hoặc số điều (vd: Điều 33, tàu ngầm, persona non grata, Điều 19)..." />
+          <select id="mcq-law-filter" class="filter-select" aria-label="Lọc theo văn bản pháp luật"></select>
+          <select id="mcq-status-filter" class="filter-select" aria-label="Lọc theo trạng thái">
+            <option value="all">Tất cả trạng thái</option>
+            <option value="unanswered">Chưa làm</option>
+            <option value="wrong">Câu làm sai</option>
+            <option value="bookmarked">Đã đánh dấu ⭐</option>
+          </select>
+        </div>
+        <div class="action-bar">
+          <div class="action-bar-group">
+            <button type="button" id="mcq-btn-shuffle" class="small-btn">🔀 Trộn thứ tự</button>
+            <button type="button" id="mcq-btn-reveal" class="small-btn">👁 Hiện tất cả đáp án</button>
+            <button type="button" id="mcq-btn-showall" class="small-btn">📄 Hiện cả danh sách</button>
+            <button type="button" id="mcq-btn-reset" class="small-btn">↺ Làm lại Trắc nghiệm</button>
+          </div>
+          <div id="mcq-count-readout" class="count-readout">Hiển thị 0 câu</div>
+        </div>
+      </div>
+      <div id="mcq-list" class="question-list"></div>
+      <div id="mcq-pagination" class="pagination-bar"></div>
+    </section>
+
+    <!-- TAB 2: 100 TRUE / FALSE -->
+    <section id="panel-tf" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-tf">
+      <div class="filter-panel">
+        <div id="tf-topic-chips" class="topic-chips"></div>
+        <div class="filter-row">
+          <input type="search" id="tf-search" class="filter-input" placeholder="Tìm câu nhận định Đúng/Sai (vd: lãnh hải, hỏa hoạn, túi ngoại giao, Điều 34 ICJ, 05 năm)..." />
+          <select id="tf-law-filter" class="filter-select" aria-label="Lọc theo văn bản pháp luật"></select>
+          <select id="tf-status-filter" class="filter-select" aria-label="Lọc theo trạng thái">
+            <option value="all">Tất cả trạng thái</option>
+            <option value="unanswered">Chưa làm</option>
+            <option value="wrong">Câu làm sai</option>
+            <option value="bookmarked">Đã đánh dấu ⭐</option>
+          </select>
+        </div>
+        <div class="action-bar">
+          <div class="action-bar-group">
+            <button type="button" id="tf-btn-shuffle" class="small-btn">🔀 Trộn thứ tự</button>
+            <button type="button" id="tf-btn-reveal" class="small-btn">👁 Hiện tất cả đáp án</button>
+            <button type="button" id="tf-btn-showall" class="small-btn">📄 Hiện cả danh sách</button>
+            <button type="button" id="tf-btn-reset" class="small-btn">↺ Làm lại Đúng/Sai</button>
+          </div>
+          <div id="tf-count-readout" class="count-readout">Hiển thị 0 câu</div>
+        </div>
+      </div>
+      <div id="tf-list" class="question-list"></div>
+      <div id="tf-pagination" class="pagination-bar"></div>
+    </section>
+
+    <!-- TAB 3: STATUTES LIBRARY (15 LAWS) -->
+    <section id="panel-statutes" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-statutes">
+      <div class="filter-panel">
+        <div class="filter-row">
+          <input type="search" id="statute-search" class="filter-input" placeholder="Tra cứu nhanh trong 15 văn bản luật (vd: Điều 27, Điều 31, Điều 41, Điều 34, Điều 19, Điều 40, đồng thuận)..." />
+          <button type="button" id="statute-clear-btn" class="small-btn">Xem tất cả 15 văn bản</button>
+        </div>
+      </div>
+      <div class="statutes-layout">
+        <aside class="laws-sidebar" aria-label="Danh mục 15 văn bản pháp luật Công pháp quốc tế">
+          <div class="laws-sidebar-title">Danh mục 15 Văn bản Pháp luật</div>
+          <div id="laws-nav-list"></div>
+        </aside>
+        <div>
+          <div id="law-active-banner" class="law-header-banner"></div>
+          <div id="articles-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: MOCK EXAM -->
+    <section id="panel-exam" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-exam">
+      <div id="exam-setup-view" class="exam-setup-card">
+        <h2 style="font-size:1.15rem;margin-bottom:0.35rem;">Chế độ Thi thử &amp; Chấm điểm Thang 10 (Học viện Ngân hàng)</h2>
+        <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.5;">Hệ thống trộn ngẫu nhiên câu hỏi Trắc nghiệm Lý thuyết và Nhận định Đúng/Sai từ ngân hàng 200 câu, bấm giờ tự động và giải thích chi tiết căn cứ điều luật ngay sau khi nộp bài.</p>
+        <div class="exam-modes-grid">
+          <button type="button" class="exam-mode-btn" data-exam-mode="full40">
+            <div class="exam-mode-title">🎯 Đề Tổng hợp chuẩn (40 câu · 30 phút)</div>
+            <div class="exam-mode-desc">20 câu Trắc nghiệm + 20 câu Đúng/Sai, ưu tiên tỷ trọng cao cho Luật Biển và Miễn trừ Ngoại giao – Lãnh sự.</div>
+          </button>
+          <button type="button" class="exam-mode-btn" data-exam-mode="sea30">
+            <div class="exam-mode-title">🌊 Chuyên đề Biển &amp; Lãnh hải (30 câu · 20 phút)</div>
+            <div class="exam-mode-desc">15 Trắc nghiệm + 15 Đúng/Sai chuyên sâu UNCLOS 1982 &amp; Luật Biển Việt Nam (47/VBHN-VPQH 2025).</div>
+          </button>
+          <button type="button" class="exam-mode-btn" data-exam-mode="dip30">
+            <div class="exam-mode-title">🏛️ Chuyên đề Ngoại giao &amp; Lãnh sự (30 câu · 20 phút)</div>
+            <div class="exam-mode-desc">15 Trắc nghiệm + 15 Đúng/Sai chuyên sâu CƯV 1961, CƯV 1963 &amp; Luật CQĐD Việt Nam 2017.</div>
+          </button>
+        </div>
+      </div>
+
+      <div id="exam-active-view" style="display:none;">
+        <div class="exam-sticky-bar">
+          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+            <span id="exam-title-badge" style="font-weight:800;font-size:0.92rem;">Đề thi thử</span>
+            <span id="exam-timer" class="exam-timer">30:00</span>
+            <span id="exam-answered-readout" class="count-readout">Đã chọn 0 / 40</span>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" id="exam-submit-btn" class="btn btn-cpqt-gold">✓ Nộp bài &amp; Chấm điểm</button>
+            <button type="button" id="exam-exit-btn" class="btn">Chọn đề khác</button>
+          </div>
+        </div>
+        <div id="exam-result-area"></div>
+        <div id="exam-questions-list" class="question-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUICK-VIEW STATUTE MODAL -->
+  <div id="statute-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-art-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div id="modal-law-name" class="art-law-mini" style="margin-bottom:4px;"></div>
+          <h3 id="modal-art-title" style="font-size:1.08rem;color:var(--text-primary);"></h3>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close">✕ Đóng</button>
+      </div>
+      <div id="modal-art-content" class="art-content"></div>
+      <div id="modal-art-note" class="art-note"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:0.9rem;">
+        <button type="button" id="modal-open-library-btn" class="btn btn-cpqt-teal">📚 Xem trong Thư viện Điều luật</button>
+        <button type="button" id="modal-close-btn-2" class="btn">Tiếp tục làm bài</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="cpqt_statutes_data.js"></script>
+  <script src="cpqt_quiz_data.js"></script>
+  <script>
+    (function () {
+      const STATUTES = window.CPQT_STATUTES_DATA;
+      const QUIZ = window.CPQT_QUIZ_DATA;
+      if (!STATUTES || !QUIZ) {
+        alert("Không tải được dữ liệu câu hỏi hoặc điều luật Công pháp quốc tế.");
+        return;
+      }
+
+      const STORAGE_KEY = "cpqt_practice_state_v1";
+      const PAGE_SIZE = 15;
+      const LETTERS = ["A", "B", "C", "D"];
+
+      // Index maps
+      const lawById = {};
+      STATUTES.laws.forEach(l => { lawById[l.id] = l; });
+      const articleById = {};
+      STATUTES.articles.forEach(a => { articleById[a.id] = a; });
+      const topicById = {};
+      QUIZ.topics.forEach(t => { topicById[t.id] = t; });
+
+      // Persistent state
+      let savedState = { mcqAnswers: {}, tfAnswers: {}, bookmarks: {} };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          savedState.mcqAnswers = parsed.mcqAnswers || {};
+          savedState.tfAnswers = parsed.tfAnswers || {};
+          savedState.bookmarks = parsed.bookmarks || {};
+        }
+      } catch (e) {}
+
+      function persistState() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(savedState)); } catch (e) {}
+        updateOverallStats();
+      }
+
+      // Theme toggle (shared with site)
+      const themeBtn = document.getElementById("btn-toggle-theme");
+      function applyTheme(t) {
+        document.documentElement.setAttribute("data-theme", t);
+        themeBtn.textContent = t === "dark" ? "Giao diện Sáng" : "Giao diện Tối";
+        try { localStorage.setItem("lhs1_theme", t); } catch (e) {}
+      }
+      try {
+        const initTheme = localStorage.getItem("lhs1_theme") || "light";
+        applyTheme(initTheme);
+      } catch (e) {}
+      themeBtn.addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        applyTheme(cur === "dark" ? "light" : "dark");
+      });
+
+      // Helper HTML escape
+      function esc(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      // Tab switching
+      const tabButtons = document.querySelectorAll(".nav-tab[data-tab]");
+      const panels = {
+        mcq: document.getElementById("panel-mcq"),
+        tf: document.getElementById("panel-tf"),
+        statutes: document.getElementById("panel-statutes"),
+        exam: document.getElementById("panel-exam")
+      };
+
+      function switchTab(tabName) {
+        if (!panels[tabName]) return;
+        tabButtons.forEach(btn => {
+          const active = btn.dataset.tab === tabName;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        Object.keys(panels).forEach(k => {
+          panels[k].classList.toggle("active", k === tabName);
+        });
+        if (history.replaceState) {
+          history.replaceState(null, "", "#" + tabName);
+        }
+      }
+
+      tabButtons.forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+
+      // Overall stats
+      document.getElementById("stat-articles-count").textContent =
+        `${STATUTES.totalLaws} Văn bản · ${STATUTES.totalArticles} Điều`;
+
+      function updateOverallStats() {
+        let answered = 0;
+        let correct = 0;
+        QUIZ.mcq.forEach(q => {
+          if (savedState.mcqAnswers[q.id] !== undefined) {
+            answered++;
+            if (savedState.mcqAnswers[q.id] === q.answer) correct++;
+          }
+        });
+        QUIZ.tf.forEach(q => {
+          if (savedState.tfAnswers[q.id] !== undefined) {
+            answered++;
+            if (savedState.tfAnswers[q.id] === q.answer) correct++;
+          }
+        });
+        const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+        document.getElementById("overall-progress-readout").textContent =
+          answered > 0 ? `Đã làm ${answered} / 200 · Đúng ${pct}%` : "Đã làm 0 / 200 câu";
+        document.getElementById("stat-score-value").textContent = `${answered} / 200`;
+        document.getElementById("stat-accuracy-sub").textContent =
+          answered > 0 ? `Đúng ${correct}/${answered} câu (${pct}%)` : "Tỷ lệ chính xác: —";
+      }
+
+      // Modal Quick-View for Statutes
+      const modal = document.getElementById("statute-modal");
+      let modalCurrentArtId = null;
+
+      function openStatuteModal(artId) {
+        const art = articleById[artId];
+        if (!art) return;
+        modalCurrentArtId = artId;
+        const law = lawById[art.lawId];
+        document.getElementById("modal-law-name").textContent =
+          law ? `[${law.num}] ${law.name}` : art.lawId;
+        document.getElementById("modal-art-title").textContent = `${art.article} — ${art.title}`;
+        document.getElementById("modal-art-content").textContent = art.content;
+        document.getElementById("modal-art-note").innerHTML =
+          `<strong>ĐÁNG CHÚ Ý:</strong> ${esc(art.examNote)}`;
+        modal.classList.add("open");
+      }
+
+      function closeStatuteModal() {
+        modal.classList.remove("open");
+      }
+
+      document.getElementById("modal-close-btn").addEventListener("click", closeStatuteModal);
+      document.getElementById("modal-close-btn-2").addEventListener("click", closeStatuteModal);
+      modal.addEventListener("click", e => { if (e.target === modal) closeStatuteModal(); });
+      document.addEventListener("keydown", e => { if (e.key === "Escape") closeStatuteModal(); });
+
+      document.getElementById("modal-open-library-btn").addEventListener("click", () => {
+        const art = articleById[modalCurrentArtId];
+        closeStatuteModal();
+        if (!art) return;
+        statuteFilterState.lawId = art.lawId;
+        statuteFilterState.query = "";
+        document.getElementById("statute-search").value = "";
+        switchTab("statutes");
+        renderStatutes();
+        setTimeout(() => {
+          const el = document.getElementById("art-card-" + art.id);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+            el.classList.add("flash-highlight");
+            setTimeout(() => el.classList.remove("flash-highlight"), 2400);
+          }
+        }, 80);
+      });
+
+      function renderArticleRefPills(refs) {
+        if (!refs || !refs.length) return "";
+        const pills = refs.map(id => {
+          const a = articleById[id];
+          if (!a) return "";
+          const l = lawById[a.lawId];
+          const label = `${a.article} (${l ? l.shortName : a.lawId})`;
+          return `<button type="button" class="statute-link-pill" data-open-art="${esc(id)}">📖 ${esc(label)}</button>`;
+        }).join("");
+        return `<div class="exp-refs"><span class="exp-refs-label">Tra cứu điều luật:</span>${pills}</div>`;
+      }
+
+      // Build generic controller for MCQ and TF tabs
+      function createPracticeController(kind) {
+        const isMcq = kind === "mcq";
+        const sourceItems = isMcq ? QUIZ.mcq : QUIZ.tf;
+        const answerStore = () => (isMcq ? savedState.mcqAnswers : savedState.tfAnswers);
+
+        const state = {
+          topic: "all",
+          lawId: "all",
+          status: "all",
+          query: "",
+          articleFilter: null,
+          revealAll: false,
+          showAll: false,
+          page: 1,
+          order: sourceItems.map((_, i) => i)
+        };
+
+        const chipsEl = document.getElementById(`${kind}-topic-chips`);
+        const searchEl = document.getElementById(`${kind}-search`);
+        const lawSelectEl = document.getElementById(`${kind}-law-filter`);
+        const statusSelectEl = document.getElementById(`${kind}-status-filter`);
+        const listEl = document.getElementById(`${kind}-list`);
+        const pagEl = document.getElementById(`${kind}-pagination`);
+        const countEl = document.getElementById(`${kind}-count-readout`);
+        const shuffleBtn = document.getElementById(`${kind}-btn-shuffle`);
+        const revealBtn = document.getElementById(`${kind}-btn-reveal`);
+        const showAllBtn = document.getElementById(`${kind}-btn-showall`);
+        const resetBtn = document.getElementById(`${kind}-btn-reset`);
+
+        // Populate law filter dropdown
+        lawSelectEl.innerHTML = `<option value="all">Tất cả 15 văn bản luật</option>` +
+          STATUTES.laws.map(l => `<option value="${esc(l.id)}">${esc(l.num)}. ${esc(l.shortName)}</option>`).join("");
+
+        // Render topic chips
+        function renderChips() {
+          const counts = { all: sourceItems.length };
+          QUIZ.topics.forEach(t => {
+            counts[t.id] = sourceItems.filter(item => item.topic === t.id).length;
+          });
+          let html = `<button type="button" class="topic-chip ${state.topic === "all" && !state.articleFilter ? "active" : ""}" data-topic="all">Tất cả (${counts.all})</button>`;
+          QUIZ.topics.forEach(t => {
+            const isPriority = t.id === "bien" || t.id === "ngoaigiao";
+            const icon = t.id === "bien" ? "🌊 " : t.id === "ngoaigiao" ? "🏛️ " : t.id === "duqt" ? "📜 " : t.id === "nguyentac" ? "⚖️ " : "🛂 ";
+            html += `<button type="button" class="topic-chip ${isPriority ? "priority" : ""} ${state.topic === t.id ? "active" : ""}" data-topic="${esc(t.id)}">${icon}${esc(t.shortName)} (${counts[t.id]})</button>`;
+          });
+          if (state.articleFilter) {
+            const art = articleById[state.articleFilter];
+            html += `<button type="button" class="topic-chip active" data-clear-art="1">✕ Lọc điều: ${esc(art ? art.article : state.articleFilter)}</button>`;
+          }
+          chipsEl.innerHTML = html;
+        }
+
+        chipsEl.addEventListener("click", e => {
+          const btn = e.target.closest("button");
+          if (!btn) return;
+          if (btn.dataset.clearArt) {
+            state.articleFilter = null;
+          } else if (btn.dataset.topic) {
+            state.topic = btn.dataset.topic;
+            state.articleFilter = null;
+          }
+          state.page = 1;
+          render();
+        });
+
+        searchEl.addEventListener("input", () => {
+          state.query = searchEl.value.trim().toLowerCase();
+          state.page = 1;
+          render();
+        });
+        lawSelectEl.addEventListener("change", () => {
+          state.lawId = lawSelectEl.value;
+          state.articleFilter = null;
+          state.page = 1;
+          render();
+        });
+        statusSelectEl.addEventListener("change", () => {
+          state.status = statusSelectEl.value;
+          state.page = 1;
+          render();
+        });
+
+        shuffleBtn.addEventListener("click", () => {
+          for (let i = state.order.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+          }
+          state.page = 1;
+          render();
+        });
+
+        revealBtn.addEventListener("click", () => {
+          state.revealAll = !state.revealAll;
+          revealBtn.classList.toggle("active", state.revealAll);
+          revealBtn.textContent = state.revealAll ? "🙈 Ẩn đáp án câu chưa làm" : "👁 Hiện tất cả đáp án";
+          render();
+        });
+
+        showAllBtn.addEventListener("click", () => {
+          state.showAll = !state.showAll;
+          showAllBtn.classList.toggle("active", state.showAll);
+          showAllBtn.textContent = state.showAll ? "📑 Phân trang 15 câu" : "📄 Hiện cả danh sách";
+          state.page = 1;
+          render();
+        });
+
+        resetBtn.addEventListener("click", () => {
+          if (!confirm(`Xóa toàn bộ câu đã chọn trong phần ${isMcq ? "Trắc nghiệm" : "Đúng/Sai"} để làm lại từ đầu?`)) return;
+          if (isMcq) savedState.mcqAnswers = {};
+          else savedState.tfAnswers = {};
+          persistState();
+          render();
+        });
+
+        function getFiltered() {
+          const ans = answerStore();
+          return state.order.map(idx => sourceItems[idx]).filter(item => {
+            if (state.topic !== "all" && item.topic !== state.topic) return false;
+            if (state.lawId !== "all" && item.lawId !== state.lawId) return false;
+            if (state.articleFilter && (!item.articleRefs || !item.articleRefs.includes(state.articleFilter))) return false;
+            if (state.status === "unanswered" && ans[item.id] !== undefined) return false;
+            if (state.status === "wrong" && (ans[item.id] === undefined || ans[item.id] === item.answer)) return false;
+            if (state.status === "bookmarked" && !savedState.bookmarks[item.id]) return false;
+            if (state.query) {
+              const textBlob = [
+                item.id,
+                isMcq ? item.question : item.statement,
+                isMcq ? item.options.join(" ") : "",
+                item.explanation,
+                lawById[item.lawId] ? lawById[item.lawId].name : "",
+                ...(item.articleRefs || []).map(rid => articleById[rid] ? `${articleById[rid].article} ${articleById[rid].title}` : "")
+              ].join(" ").toLowerCase();
+              if (!textBlob.includes(state.query)) return false;
+            }
+            return true;
+          });
+        }
+
+        function render() {
+          renderChips();
+          const items = getFiltered();
+          const ans = answerStore();
+          const total = items.length;
+          const totalPages = state.showAll ? 1 : Math.max(1, Math.ceil(total / PAGE_SIZE));
+          if (state.page > totalPages) state.page = totalPages;
+
+          const start = state.showAll ? 0 : (state.page - 1) * PAGE_SIZE;
+          const end = state.showAll ? total : Math.min(total, start + PAGE_SIZE);
+          const slice = items.slice(start, end);
+
+          const answeredInFilter = items.filter(i => ans[i.id] !== undefined).length;
+          const correctInFilter = items.filter(i => ans[i.id] === i.answer).length;
+          countEl.textContent = `Hiển thị ${total > 0 ? start + 1 : 0}–${end} / ${total} câu · Đúng ${correctInFilter}/${answeredInFilter}`;
+
+          if (!slice.length) {
+            listEl.innerHTML = `<div class="empty-state"><strong>Không tìm thấy câu hỏi phù hợp.</strong><br/>Hãy xóa bớt từ khóa tìm kiếm hoặc chuyển bộ lọc về "Tất cả".</div>`;
+            pagEl.innerHTML = "";
+            return;
+          }
+
+          listEl.innerHTML = slice.map((item, localIdx) => {
+            const numDisplay = start + localIdx + 1;
+            const userVal = ans[item.id];
+            const hasAnswered = userVal !== undefined;
+            const isCorrect = hasAnswered && userVal === item.answer;
+            const showExp = hasAnswered || state.revealAll;
+            const isSaved = !!savedState.bookmarks[item.id];
+            const law = lawById[item.lawId];
+            const topic = topicById[item.topic];
+
+            let bodyHtml = "";
+            if (isMcq) {
+              bodyHtml = `<div class="q-text">Câu ${numDisplay}. ${esc(item.question)}</div><div class="mcq-options">` +
+                item.options.map((opt, idx) => {
+                  let cls = "opt-btn";
+                  if (showExp) {
+                    if (idx === item.answer) cls += " opt-correct";
+                    else if (hasAnswered && idx === userVal) cls += " opt-wrong";
+                  }
+                  return `<button type="button" class="${cls}" data-qid="${esc(item.id)}" data-choice="${idx}">
+                    <span class="opt-letter">${LETTERS[idx]}</span>
+                    <span>${esc(opt)}</span>
+                  </button>`;
+                }).join("") + `</div>`;
+            } else {
+              const trueCls = "tf-btn" + (showExp ? (item.answer === true ? " opt-correct" : (hasAnswered && userVal === true ? " opt-wrong" : "")) : "");
+              const falseCls = "tf-btn" + (showExp ? (item.answer === false ? " opt-correct" : (hasAnswered && userVal === false ? " opt-wrong" : "")) : "");
+              bodyHtml = `<div class="q-text"><span class="tf-prefix">Nhận định ${numDisplay}</span>${esc(item.statement)}</div>
+                <div class="tf-actions">
+                  <button type="button" class="${trueCls}" data-qid="${esc(item.id)}" data-choice="true">✓ ĐÚNG</button>
+                  <button type="button" class="${falseCls}" data-qid="${esc(item.id)}" data-choice="false">✗ SAI</button>
+                </div>`;
+            }
+
+            let expHtml = "";
+            if (showExp) {
+              const verdictText = hasAnswered
+                ? (isCorrect ? "✓ Chính xác!" : (isMcq ? `✗ Chưa đúng — Đáp án đúng là ${LETTERS[item.answer]}.` : `✗ Chưa đúng — Nhận định này là ${item.answer ? "ĐÚNG" : "SAI"}.`))
+                : (isMcq ? `Đáp án đúng: ${LETTERS[item.answer]}` : `Đáp án đúng: ${item.answer ? "ĐÚNG" : "SAI"}`);
+              const verdictCls = hasAnswered ? (isCorrect ? "exp-verdict ok" : "exp-verdict bad") : "exp-verdict ok";
+              expHtml = `<div class="exp-box">
+                <div class="${verdictCls}">${verdictText}</div>
+                <div>${esc(item.explanation)}</div>
+                ${renderArticleRefPills(item.articleRefs)}
+              </div>`;
+            }
+
+            const cardCls = "q-card" + (hasAnswered ? (isCorrect ? " state-correct" : " state-wrong") : "");
+            return `<article class="${cardCls}" id="card-${esc(item.id)}">
+              <div class="q-header">
+                <div class="q-tags">
+                  <span class="q-id">${esc(item.id)}</span>
+                  <span class="q-topic-pill">${esc(topic ? topic.shortName : item.topic)}</span>
+                  <span class="q-law-pill">${esc(law ? law.shortName : item.lawId)}</span>
+                </div>
+                <button type="button" class="bookmark-btn ${isSaved ? "saved" : ""}" data-bookmark="${esc(item.id)}">${isSaved ? "★ Đã lưu" : "☆ Lưu ôn lại"}</button>
+              </div>
+              ${bodyHtml}
+              ${expHtml}
+            </article>`;
+          }).join("");
+
+          // Pagination
+          if (state.showAll || totalPages <= 1) {
+            pagEl.innerHTML = "";
+          } else {
+            let pHtml = `<button type="button" class="page-btn" data-page="${state.page - 1}" ${state.page <= 1 ? "disabled" : ""}>← Trước</button>`;
+            for (let p = 1; p <= totalPages; p++) {
+              pHtml += `<button type="button" class="page-btn ${p === state.page ? "active" : ""}" data-page="${p}">${p}</button>`;
+            }
+            pHtml += `<button type="button" class="page-btn" data-page="${state.page + 1}" ${state.page >= totalPages ? "disabled" : ""}>Tiếp →</button>`;
+            pagEl.innerHTML = pHtml;
+          }
+        }
+
+        listEl.addEventListener("click", e => {
+          const artBtn = e.target.closest("[data-open-art]");
+          if (artBtn) {
+            openStatuteModal(artBtn.dataset.openArt);
+            return;
+          }
+          const bmBtn = e.target.closest("[data-bookmark]");
+          if (bmBtn) {
+            const qid = bmBtn.dataset.bookmark;
+            if (savedState.bookmarks[qid]) delete savedState.bookmarks[qid];
+            else savedState.bookmarks[qid] = true;
+            persistState();
+            render();
+            return;
+          }
+          const choiceBtn = e.target.closest("[data-choice]");
+          if (choiceBtn) {
+            const qid = choiceBtn.dataset.qid;
+            const rawChoice = choiceBtn.dataset.choice;
+            const val = isMcq ? parseInt(rawChoice, 10) : (rawChoice === "true");
+            answerStore()[qid] = val;
+            persistState();
+            render();
+          }
+        });
+
+        pagEl.addEventListener("click", e => {
+          const btn = e.target.closest("[data-page]");
+          if (!btn || btn.disabled) return;
+          state.page = parseInt(btn.dataset.page, 10);
+          render();
+          window.scrollTo({ top: 180, behavior: "smooth" });
+        });
+
+        return {
+          render,
+          filterByArticle(artId) {
+            state.topic = "all";
+            state.lawId = "all";
+            state.status = "all";
+            state.query = "";
+            state.articleFilter = artId;
+            state.page = 1;
+            searchEl.value = "";
+            lawSelectEl.value = "all";
+            statusSelectEl.value = "all";
+            render();
+          }
+        };
+      }
+
+      const mcqCtrl = createPracticeController("mcq");
+      const tfCtrl = createPracticeController("tf");
+
+      // ==================== TAB 3: STATUTES LIBRARY ====================
+      const statuteFilterState = { lawId: "all", query: "" };
+      const lawsNavEl = document.getElementById("laws-nav-list");
+      const lawBannerEl = document.getElementById("law-active-banner");
+      const articlesListEl = document.getElementById("articles-list");
+      const statuteSearchEl = document.getElementById("statute-search");
+
+      function renderStatutes() {
+        const q = statuteFilterState.query;
+        // Sidebar nav
+        let navHtml = `<button type="button" class="law-nav-btn ${statuteFilterState.lawId === "all" ? "active" : ""}" data-law="all">
+          <span class="law-num">ALL</span>
+          <span class="law-nav-text">Tất cả 15 văn bản pháp luật</span>
+          <span class="law-nav-count">${STATUTES.articles.length}</span>
+        </button>`;
+        STATUTES.laws.forEach(law => {
+          const cnt = STATUTES.articles.filter(a => a.lawId === law.id).length;
+          navHtml += `<button type="button" class="law-nav-btn ${statuteFilterState.lawId === law.id ? "active" : ""}" data-law="${esc(law.id)}">
+            <span class="law-num">${esc(law.num)}</span>
+            <span class="law-nav-text">${esc(law.shortName)}</span>
+            <span class="law-nav-count">${cnt}</span>
+          </button>`;
+        });
+        lawsNavEl.innerHTML = navHtml;
+
+        // Active law banner
+        if (statuteFilterState.lawId === "all") {
+          lawBannerEl.innerHTML = `<h2>Thư viện Điều luật Công pháp Quốc tế (15 Văn bản · ${STATUTES.articles.length} Điều khoản trọng tâm)</h2>
+            <p>Tổng hợp đầy đủ các điều khoản xuất hiện trong ngân hàng 200 câu hỏi lý thuyết trắc nghiệm và nhận định Đúng/Sai. Bấm vào tên văn bản bên trái để lọc nhanh từng công ước/đạo luật.</p>`;
+        } else {
+          const law = lawById[statuteFilterState.lawId];
+          lawBannerEl.innerHTML = `<h2>[${esc(law.num)}] ${esc(law.name)}</h2>
+            <p>${esc(law.summary)}</p>`;
+        }
+
+        // Filtered articles
+        const filtered = STATUTES.articles.filter(a => {
+          if (statuteFilterState.lawId !== "all" && a.lawId !== statuteFilterState.lawId) return false;
+          if (q) {
+            const law = lawById[a.lawId];
+            const blob = `${a.article} ${a.title} ${a.content} ${a.examNote} ${law ? law.name + " " + law.shortName : ""}`.toLowerCase();
+            if (!blob.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (!filtered.length) {
+          articlesListEl.innerHTML = `<div class="empty-state">Không tìm thấy điều luật nào khớp với từ khóa "${esc(statuteSearchEl.value)}".</div>`;
+          return;
+        }
+
+        articlesListEl.innerHTML = filtered.map(a => {
+          const law = lawById[a.lawId];
+          const mcqIds = (a.questionIds || []).filter(id => id.startsWith("MCQ-"));
+          const tfIds = (a.questionIds || []).filter(id => id.startsWith("TF-"));
+          return `<article class="article-card" id="art-card-${esc(a.id)}">
+            <div class="art-top">
+              <span class="art-badge">${esc(a.article)}</span>
+              <span class="art-law-mini">[${esc(law.num)}] ${esc(law.name)}</span>
+            </div>
+            <h3 class="art-title">${esc(a.title)}</h3>
+            <div class="art-content">${esc(a.content)}</div>
+            <div class="art-note"><strong>ĐÁNG CHÚ Ý:</strong> ${esc(a.examNote)}</div>
+            <div class="art-footer">
+              ${mcqIds.length ? `<button type="button" class="small-btn" data-jump-kind="mcq" data-jump-art="${esc(a.id)}">📝 Luyện ${mcqIds.length} câu Trắc nghiệm</button>` : ""}
+              ${tfIds.length ? `<button type="button" class="small-btn" data-jump-kind="tf" data-jump-art="${esc(a.id)}">✓✗ Luyện ${tfIds.length} câu Đúng/Sai</button>` : ""}
+            </div>
+          </article>`;
+        }).join("");
+      }
+
+      lawsNavEl.addEventListener("click", e => {
+        const btn = e.target.closest("[data-law]");
+        if (!btn) return;
+        statuteFilterState.lawId = btn.dataset.law;
+        renderStatutes();
+      });
+
+      statuteSearchEl.addEventListener("input", () => {
+        statuteFilterState.query = statuteSearchEl.value.trim().toLowerCase();
+        renderStatutes();
+      });
+
+      document.getElementById("statute-clear-btn").addEventListener("click", () => {
+        statuteFilterState.lawId = "all";
+        statuteFilterState.query = "";
+        statuteSearchEl.value = "";
+        renderStatutes();
+      });
+
+      articlesListEl.addEventListener("click", e => {
+        const btn = e.target.closest("[data-jump-art]");
+        if (!btn) return;
+        const kind = btn.dataset.jumpKind;
+        const artId = btn.dataset.jumpArt;
+        if (kind === "mcq") {
+          mcqCtrl.filterByArticle(artId);
+          switchTab("mcq");
+        } else {
+          tfCtrl.filterByArticle(artId);
+          switchTab("tf");
+        }
+        window.scrollTo({ top: 140, behavior: "smooth" });
+      });
+
+      // ==================== TAB 4: MOCK EXAM ====================
+      const examSetupView = document.getElementById("exam-setup-view");
+      const examActiveView = document.getElementById("exam-active-view");
+      const examListEl = document.getElementById("exam-questions-list");
+      const examResultEl = document.getElementById("exam-result-area");
+      const examTimerEl = document.getElementById("exam-timer");
+      const examTitleEl = document.getElementById("exam-title-badge");
+      const examAnsweredEl = document.getElementById("exam-answered-readout");
+      const examSubmitBtn = document.getElementById("exam-submit-btn");
+      const examExitBtn = document.getElementById("exam-exit-btn");
+
+      let examState = { items: [], answers: {}, submitted: false, timerId: null, remainSec: 1800, title: "" };
+
+      function pickRandom(arr, n) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy.slice(0, Math.min(n, copy.length));
+      }
+
+      function formatMMSS(sec) {
+        const s = Math.max(0, sec);
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+      }
+
+      function startExam(mode) {
+        if (examState.timerId) clearInterval(examState.timerId);
+        let mcqs = [];
+        let tfs = [];
+        let mins = 30;
+        let title = "";
+
+        if (mode === "sea30") {
+          mcqs = pickRandom(QUIZ.mcq.filter(q => q.topic === "bien"), 15);
+          tfs = pickRandom(QUIZ.tf.filter(q => q.topic === "bien"), 15);
+          mins = 20;
+          title = "Chuyên đề Biển & Lãnh hải (30 câu)";
+        } else if (mode === "dip30") {
+          mcqs = pickRandom(QUIZ.mcq.filter(q => q.topic === "ngoaigiao"), 15);
+          tfs = pickRandom(QUIZ.tf.filter(q => q.topic === "ngoaigiao"), 15);
+          mins = 20;
+          title = "Chuyên đề Ngoại giao & Lãnh sự (30 câu)";
+        } else {
+          // 40-question weighted mock exam: 12 Sea + 12 Dip + 16 Other
+          mcqs = [
+            ...pickRandom(QUIZ.mcq.filter(q => q.topic === "bien"), 6),
+            ...pickRandom(QUIZ.mcq.filter(q => q.topic === "ngoaigiao"), 6),
+            ...pickRandom(QUIZ.mcq.filter(q => q.topic !== "bien" && q.topic !== "ngoaigiao"), 8)
+          ];
+          tfs = [
+            ...pickRandom(QUIZ.tf.filter(q => q.topic === "bien"), 6),
+            ...pickRandom(QUIZ.tf.filter(q => q.topic === "ngoaigiao"), 6),
+            ...pickRandom(QUIZ.tf.filter(q => q.topic !== "bien" && q.topic !== "ngoaigiao"), 8)
+          ];
+          mins = 30;
+          title = "Đề Thi thử Tổng hợp Công pháp QT (40 câu)";
+        }
+
+        const combined = [
+          ...mcqs.map(q => ({ kind: "mcq", data: q })),
+          ...tfs.map(q => ({ kind: "tf", data: q }))
+        ];
+
+        examState = {
+          items: combined,
+          answers: {},
+          submitted: false,
+          remainSec: mins * 60,
+          title,
+          timerId: null
+        };
+
+        examTitleEl.textContent = title;
+        examTimerEl.textContent = formatMMSS(examState.remainSec);
+        examResultEl.innerHTML = "";
+        examSubmitBtn.style.display = "";
+        examSetupView.style.display = "none";
+        examActiveView.style.display = "block";
+
+        examState.timerId = setInterval(() => {
+          examState.remainSec--;
+          examTimerEl.textContent = formatMMSS(examState.remainSec);
+          if (examState.remainSec <= 0) {
+            submitExam();
+          }
+        }, 1000);
+
+        renderExam();
+      }
+
+      function submitExam() {
+        if (examState.submitted) return;
+        examState.submitted = true;
+        if (examState.timerId) {
+          clearInterval(examState.timerId);
+          examState.timerId = null;
+        }
+        examSubmitBtn.style.display = "none";
+
+        let correct = 0;
+        const byTopic = {};
+        examState.items.forEach((entry, i) => {
+          const t = entry.data.topic;
+          if (!byTopic[t]) byTopic[t] = { ok: 0, total: 0 };
+          byTopic[t].total++;
+          if (examState.answers[i] === entry.data.answer) {
+            correct++;
+            byTopic[t].ok++;
+          }
+        });
+        const total = examState.items.length;
+        const score10 = ((correct / total) * 10).toFixed(2);
+        const breakdown = Object.keys(byTopic).map(t => {
+          const name = topicById[t] ? topicById[t].shortName : t;
+          return `<span class="q-topic-pill">${esc(name)}: ${byTopic[t].ok}/${byTopic[t].total}</span>`;
+        }).join(" ");
+
+        examResultEl.innerHTML = `<div class="exam-result-banner">
+          <div class="exam-score-big">${score10} / 10 điểm (${correct}/${total} câu đúng)</div>
+          <div style="margin-top:0.45rem;display:flex;flex-wrap:wrap;gap:0.45rem;">${breakdown}</div>
+          <p style="margin-top:0.55rem;font-size:0.86rem;color:var(--text-primary);">Xem lại giải thích chi tiết và bấm vào các thẻ điều luật màu xanh bên dưới để đối chiếu văn bản quy phạm pháp luật.</p>
+        </div>`;
+        renderExam();
+        window.scrollTo({ top: 140, behavior: "smooth" });
+      }
+
+      function renderExam() {
+        const answeredCount = Object.keys(examState.answers).length;
+        examAnsweredEl.textContent = `Đã chọn ${answeredCount} / ${examState.items.length}`;
+
+        examListEl.innerHTML = examState.items.map((entry, idx) => {
+          const isMcq = entry.kind === "mcq";
+          const item = entry.data;
+          const userVal = examState.answers[idx];
+          const hasAns = userVal !== undefined;
+          const isOk = hasAns && userVal === item.answer;
+          const law = lawById[item.lawId];
+          const topic = topicById[item.topic];
+
+          let bodyHtml = "";
+          if (isMcq) {
+            bodyHtml = `<div class="q-text">Câu ${idx + 1}. ${esc(item.question)}</div><div class="mcq-options">` +
+              item.options.map((opt, optIdx) => {
+                let cls = "opt-btn";
+                if (examState.submitted) {
+                  if (optIdx === item.answer) cls += " opt-correct";
+                  else if (hasAns && optIdx === userVal) cls += " opt-wrong";
+                } else if (hasAns && optIdx === userVal) {
+                  cls += " opt-selected";
+                }
+                return `<button type="button" class="${cls}" data-exam-idx="${idx}" data-exam-choice="${optIdx}" ${examState.submitted ? "disabled" : ""}>
+                  <span class="opt-letter">${LETTERS[optIdx]}</span>
+                  <span>${esc(opt)}</span>
+                </button>`;
+              }).join("") + `</div>`;
+          } else {
+            let tCls = "tf-btn";
+            let fCls = "tf-btn";
+            if (examState.submitted) {
+              if (item.answer === true) tCls += " opt-correct";
+              else if (hasAns && userVal === true) tCls += " opt-wrong";
+              if (item.answer === false) fCls += " opt-correct";
+              else if (hasAns && userVal === false) fCls += " opt-wrong";
+            } else {
+              if (hasAns && userVal === true) tCls += " opt-selected";
+              if (hasAns && userVal === false) fCls += " opt-selected";
+            }
+            bodyHtml = `<div class="q-text"><span class="tf-prefix">Đúng / Sai · Câu ${idx + 1}</span>${esc(item.statement)}</div>
+              <div class="tf-actions">
+                <button type="button" class="${tCls}" data-exam-idx="${idx}" data-exam-choice="true" ${examState.submitted ? "disabled" : ""}>✓ ĐÚNG</button>
+                <button type="button" class="${fCls}" data-exam-idx="${idx}" data-exam-choice="false" ${examState.submitted ? "disabled" : ""}>✗ SAI</button>
+              </div>`;
+          }
+
+          let expHtml = "";
+          if (examState.submitted) {
+            const verdict = isOk ? "✓ Chính xác!" : (hasAns ? "✗ Chưa đúng" : "○ Chưa chọn đáp án");
+            expHtml = `<div class="exp-box">
+              <div class="exp-verdict ${isOk ? "ok" : "bad"}">${verdict}</div>
+              <div>${esc(item.explanation)}</div>
+              ${renderArticleRefPills(item.articleRefs)}
+            </div>`;
+          }
+
+          const cardCls = "q-card" + (examState.submitted ? (isOk ? " state-correct" : " state-wrong") : "");
+          return `<article class="${cardCls}">
+            <div class="q-header">
+              <div class="q-tags">
+                <span class="q-id">${esc(item.id)}</span>
+                <span class="q-topic-pill">${esc(topic ? topic.shortName : item.topic)}</span>
+                <span class="q-law-pill">${esc(law ? law.shortName : item.lawId)}</span>
+              </div>
+            </div>
+            ${bodyHtml}
+            ${expHtml}
+          </article>`;
+        }).join("");
+      }
+
+      document.querySelectorAll("[data-exam-mode]").forEach(btn => {
+        btn.addEventListener("click", () => startExam(btn.dataset.examMode));
+      });
+      examSubmitBtn.addEventListener("click", submitExam);
+      examExitBtn.addEventListener("click", () => {
+        if (examState.timerId) clearInterval(examState.timerId);
+        examActiveView.style.display = "none";
+        examSetupView.style.display = "block";
+      });
+      examListEl.addEventListener("click", e => {
+        const artBtn = e.target.closest("[data-open-art]");
+        if (artBtn) {
+          openStatuteModal(artBtn.dataset.openArt);
+          return;
+        }
+        const btn = e.target.closest("[data-exam-choice]");
+        if (!btn || examState.submitted) return;
+        const idx = parseInt(btn.dataset.examIdx, 10);
+        const entry = examState.items[idx];
+        examState.answers[idx] = entry.kind === "mcq"
+          ? parseInt(btn.dataset.examChoice, 10)
+          : (btn.dataset.examChoice === "true");
+        renderExam();
+      });
+
+      // Initial render + hash routing
+      mcqCtrl.render();
+      tfCtrl.render();
+      renderStatutes();
+      updateOverallStats();
+
+      const initHash = (window.location.hash || "").replace("#", "");
+      if (panels[initHash]) {
+        switchTab(initHash);
+      }
+    })();
+  </script>
+</body>
+</html>
