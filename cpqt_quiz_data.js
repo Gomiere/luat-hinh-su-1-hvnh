@@ -2502,7 +2502,7 @@ window.CPQT_QUIZ_DATA = {
       "lawId": "cuv-1969",
       "statement": "Công ước Viên năm 1969 về Luật Điều ước quốc tế điều chỉnh cả các điều ước quốc tế được ký kết giữa quốc gia với tổ chức quốc tế và các thỏa thuận bằng lời nói.",
       "answer": false,
-      "explanation": "SAI. Theo Điều 1 và Điểm a Khoản 1 Điều 2 CƯV 1969, phạm vi áp dụng của CƯV 1969 chỉ điều chỉnh các điều ước quốc tế BẰNG VĂN BẢN được ký kết GIỮA CÁC QUỐC GIA (điều ước với tổ chức quốc tế do Công ước Viên năm 1986 điều chỉnh).",
+      "explanation": "SAI. Theo Điều 1 và Điểm a Khoản 1 Điều 2 CƯV 1969, phạm vi áp dụng của CƯV 1969 chỉ điều chỉnh các điều ước quốc tế BẰNG VĂN BẢN được ký kết GIỮA CÁC QUỐC GIA (không điều chỉnh thỏa thuận bằng lời nói hay điều ước có chủ thể là tổ chức quốc tế).",
       "articleRefs": [
         "vclt-2"
       ]

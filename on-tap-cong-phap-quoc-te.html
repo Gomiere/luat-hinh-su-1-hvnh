@@ -314,18 +314,56 @@
       border-radius: var(--radius-md); padding: 1.05rem 1.2rem;
       margin-bottom: 0.9rem; box-shadow: var(--shadow-sm);
     }
+    .article-card.is-critical {
+      border-left: 5px solid #dc2626;
+    }
+    .article-card.is-important {
+      border-left: 5px solid #d97706;
+    }
     .article-card.flash-highlight {
       border: 2px solid #d97706; box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.25);
     }
     .art-top {
       display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;
+      align-items: center; gap: 0.5rem; margin-bottom: 0.55rem;
     }
+    .art-badges-left { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
     .art-badge {
       font-size: 0.8rem; font-weight: 800; padding: 3px 10px;
       border-radius: 6px; background: #1e3a8a; color: #fff;
     }
-    .art-law-mini { font-size: 0.76rem; font-weight: 700; color: var(--text-muted); }
+    .priority-badge {
+      font-size: 0.72rem; font-weight: 800; padding: 3px 8px;
+      border-radius: 999px; letter-spacing: 0.02em; text-transform: uppercase;
+    }
+    .priority-badge.critical {
+      background: #dc2626; color: #fff;
+    }
+    .priority-badge.important {
+      background: #fef3c7; color: #92400e; border: 1px solid #f59e0b;
+    }
+    [data-theme="dark"] .priority-badge.important {
+      background: rgba(245, 158, 11, 0.22); color: #fde68a;
+    }
+    .priority-badge.core {
+      background: var(--bg-subtle); color: var(--text-secondary); border: 1px solid var(--border-hairline);
+    }
+    .group-badge {
+      font-size: 0.73rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 999px; background: var(--cpqt-blue-bg);
+      color: var(--cpqt-blue-text); border: 1px solid var(--cpqt-blue-border);
+    }
+    .page-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.73rem; font-weight: 800; padding: 2px 7px;
+      border-radius: 5px; background: #0f766e; color: #fff;
+      display: inline-block;
+    }
+    .law-page-mini {
+      display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.69rem; font-weight: 700; opacity: 0.78; margin-top: 2px;
+    }
+    .art-law-mini { font-size: 0.76rem; font-weight: 700; color: var(--text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .art-title { font-size: 0.98rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.5rem; }
     .art-content { font-size: 0.9rem; line-height: 1.62; color: var(--text-primary); margin-bottom: 0.7rem; }
     .art-note {
@@ -515,14 +553,17 @@
     <!-- TAB 3: STATUTES LIBRARY (15 LAWS) -->
     <section id="panel-statutes" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-statutes">
       <div class="filter-panel">
+        <div id="statute-priority-chips" class="topic-chips"></div>
+        <div id="statute-group-chips" class="topic-chips"></div>
         <div class="filter-row">
-          <input type="search" id="statute-search" class="filter-input" placeholder="Tra cứu nhanh trong 15 văn bản luật (vd: Điều 27, Điều 31, Điều 41, Điều 34, Điều 19, Điều 40, đồng thuận)..." />
-          <button type="button" id="statute-clear-btn" class="small-btn">Xem tất cả 15 văn bản</button>
+          <input type="search" id="statute-search" class="filter-input" placeholder="Tra cứu nhanh trong 15 văn bản tập luật (vd: Điều 7, gia nhập, bảo lưu, Điều 33, Điều 41, Điều 19, Agrément)..." />
+          <button type="button" id="statute-clear-btn" class="small-btn">↺ Xem tất cả 15 văn bản</button>
+          <span id="statute-count-readout" class="count-readout"></span>
         </div>
       </div>
       <div class="statutes-layout">
-        <aside class="laws-sidebar" aria-label="Danh mục 15 văn bản pháp luật Công pháp quốc tế">
-          <div class="laws-sidebar-title">Danh mục 15 Văn bản Pháp luật</div>
+        <aside class="laws-sidebar" aria-label="Mục lục 15 văn bản pháp luật theo tập luật phòng thi">
+          <div class="laws-sidebar-title">Mục lục 15 Văn bản (Kèm số trang)</div>
           <div id="laws-nav-list"></div>
         </aside>
         <div>
@@ -719,8 +760,9 @@
         if (!art) return;
         modalCurrentArtId = artId;
         const law = lawById[art.lawId];
-        document.getElementById("modal-law-name").textContent =
-          law ? `[${law.num}] ${law.name}` : art.lawId;
+        document.getElementById("modal-law-name").innerHTML = law
+          ? `<span class="page-tag">📘 ${esc(law.page)}</span> <span>[${esc(law.num)}] ${esc(law.name)}</span>`
+          : esc(art.lawId);
         document.getElementById("modal-art-title").textContent = `${art.article} — ${art.title}`;
         document.getElementById("modal-art-content").textContent = art.content;
         document.getElementById("modal-art-note").innerHTML =
@@ -742,6 +784,8 @@
         closeStatuteModal();
         if (!art) return;
         statuteFilterState.lawId = art.lawId;
+        statuteFilterState.priority = "all";
+        statuteFilterState.group = "all";
         statuteFilterState.query = "";
         document.getElementById("statute-search").value = "";
         switchTab("statutes");
@@ -1059,25 +1103,57 @@
       const tfCtrl = createPracticeController("tf");
 
       // ==================== TAB 3: STATUTES LIBRARY ====================
-      const statuteFilterState = { lawId: "all", query: "" };
+      const statuteFilterState = { lawId: "all", priority: "all", group: "all", query: "" };
       const lawsNavEl = document.getElementById("laws-nav-list");
       const lawBannerEl = document.getElementById("law-active-banner");
       const articlesListEl = document.getElementById("articles-list");
       const statuteSearchEl = document.getElementById("statute-search");
+      const statutePriorityEl = document.getElementById("statute-priority-chips");
+      const statuteGroupEl = document.getElementById("statute-group-chips");
+      const statuteCountEl = document.getElementById("statute-count-readout");
+
+      const groupLabelById = {};
+      (STATUTES.articleGroups || []).forEach(g => { groupLabelById[g.id] = g.label; });
+
+      const PRIORITY_META = {
+        critical: { label: "🔥 SIÊU TRỌNG TÂM", cls: "critical", cardCls: "is-critical" },
+        important: { label: "⭐ QUAN TRỌNG", cls: "important", cardCls: "is-important" },
+        core: { label: "📘 NỀN TẢNG", cls: "core", cardCls: "" }
+      };
 
       function renderStatutes() {
         const q = statuteFilterState.query;
-        // Sidebar nav
+
+        // Priority filter chips
+        const critCnt = STATUTES.articles.filter(a => a.priority === "critical").length;
+        const impCnt = STATUTES.articles.filter(a => a.priority === "important").length;
+        const coreCnt = STATUTES.articles.filter(a => a.priority === "core").length;
+        statutePriorityEl.innerHTML = [
+          `<button type="button" class="topic-chip ${statuteFilterState.priority === "all" ? "active" : ""}" data-prio="all">Tất cả mức độ (${STATUTES.articles.length})</button>`,
+          `<button type="button" class="topic-chip priority ${statuteFilterState.priority === "critical" ? "active" : ""}" data-prio="critical">🔥 Siêu trọng tâm — Tủ thi (${critCnt})</button>`,
+          `<button type="button" class="topic-chip priority ${statuteFilterState.priority === "important" ? "active" : ""}" data-prio="important">⭐ Quan trọng (${impCnt})</button>`,
+          `<button type="button" class="topic-chip ${statuteFilterState.priority === "core" ? "active" : ""}" data-prio="core">📘 Nền tảng (${coreCnt})</button>`
+        ].join("");
+
+        // Thematic group chips
+        let grpHtml = `<button type="button" class="topic-chip ${statuteFilterState.group === "all" ? "active" : ""}" data-grp="all">Tất cả chủ đề</button>`;
+        (STATUTES.articleGroups || []).forEach(g => {
+          const gCnt = STATUTES.articles.filter(a => a.group === g.id).length;
+          grpHtml += `<button type="button" class="topic-chip ${statuteFilterState.group === g.id ? "active" : ""}" data-grp="${esc(g.id)}">${esc(g.label)} (${gCnt})</button>`;
+        });
+        statuteGroupEl.innerHTML = grpHtml;
+
+        // Sidebar nav (matching exact booklet TOC + page numbers)
         let navHtml = `<button type="button" class="law-nav-btn ${statuteFilterState.lawId === "all" ? "active" : ""}" data-law="all">
           <span class="law-num">ALL</span>
-          <span class="law-nav-text">Tất cả 15 văn bản pháp luật</span>
+          <span class="law-nav-text">Tất cả 15 văn bản tập luật<span class="law-page-mini">Trang 10 → Trang 206</span></span>
           <span class="law-nav-count">${STATUTES.articles.length}</span>
         </button>`;
         STATUTES.laws.forEach(law => {
           const cnt = STATUTES.articles.filter(a => a.lawId === law.id).length;
           navHtml += `<button type="button" class="law-nav-btn ${statuteFilterState.lawId === law.id ? "active" : ""}" data-law="${esc(law.id)}">
             <span class="law-num">${esc(law.num)}</span>
-            <span class="law-nav-text">${esc(law.shortName)}</span>
+            <span class="law-nav-text">${esc(law.shortName)}<span class="law-page-mini">${esc(law.page || "")}</span></span>
             <span class="law-nav-count">${cnt}</span>
           </button>`;
         });
@@ -1085,38 +1161,52 @@
 
         // Active law banner
         if (statuteFilterState.lawId === "all") {
-          lawBannerEl.innerHTML = `<h2>Thư viện Điều luật Công pháp Quốc tế (15 Văn bản · ${STATUTES.articles.length} Điều khoản trọng tâm)</h2>
-            <p>Tổng hợp đầy đủ các điều khoản xuất hiện trong ngân hàng 200 câu hỏi lý thuyết trắc nghiệm và nhận định Đúng/Sai. Bấm vào tên văn bản bên trái để lọc nhanh từng công ước/đạo luật.</p>`;
+          lawBannerEl.innerHTML = `<h2>Thư viện 15 Văn bản Tập luật Phòng thi (${STATUTES.articles.length} Điều khoản trọng tâm)</h2>
+            <p>Bám sát 100% Mục lục 15 văn bản bạn chụp (Trang 10 → Trang 206), không pha văn bản ngoài. Dùng bộ lọc <strong>🔥 Siêu trọng tâm</strong>, <strong>📌 Khái niệm</strong> hoặc <strong>✍️ Trình tự ký kết, Gia nhập &amp; Công nhận</strong> phía trên để vạch nhanh điều luật cần nhớ.</p>`;
         } else {
           const law = lawById[statuteFilterState.lawId];
-          lawBannerEl.innerHTML = `<h2>[${esc(law.num)}] ${esc(law.name)}</h2>
+          lawBannerEl.innerHTML = `<h2><span class="page-tag" style="vertical-align:middle;margin-right:6px;">📘 ${esc(law.page || "")}</span> [${esc(law.num)}] ${esc(law.name)}</h2>
             <p>${esc(law.summary)}</p>`;
         }
 
         // Filtered articles
         const filtered = STATUTES.articles.filter(a => {
           if (statuteFilterState.lawId !== "all" && a.lawId !== statuteFilterState.lawId) return false;
+          if (statuteFilterState.priority !== "all" && a.priority !== statuteFilterState.priority) return false;
+          if (statuteFilterState.group !== "all" && a.group !== statuteFilterState.group) return false;
           if (q) {
             const law = lawById[a.lawId];
-            const blob = `${a.article} ${a.title} ${a.content} ${a.examNote} ${law ? law.name + " " + law.shortName : ""}`.toLowerCase();
+            const gLabel = groupLabelById[a.group] || "";
+            const blob = `${a.article} ${a.title} ${a.content} ${a.examNote} ${gLabel} ${law ? law.name + " " + law.shortName + " " + (law.page || "") : ""}`.toLowerCase();
             if (!blob.includes(q)) return false;
           }
           return true;
         });
 
+        statuteCountEl.textContent = `Đang hiện ${filtered.length} / ${STATUTES.articles.length} điều`;
+
         if (!filtered.length) {
-          articlesListEl.innerHTML = `<div class="empty-state">Không tìm thấy điều luật nào khớp với từ khóa "${esc(statuteSearchEl.value)}".</div>`;
+          articlesListEl.innerHTML = `<div class="empty-state">Không tìm thấy điều luật nào khớp bộ lọc hiện tại.<br/>Bấm <strong>↺ Xem tất cả 15 văn bản</strong> để đặt lại bộ lọc.</div>`;
           return;
         }
 
         articlesListEl.innerHTML = filtered.map(a => {
           const law = lawById[a.lawId];
+          const pMeta = PRIORITY_META[a.priority] || PRIORITY_META.core;
+          const gLabel = groupLabelById[a.group] || "";
           const mcqIds = (a.questionIds || []).filter(id => id.startsWith("MCQ-"));
           const tfIds = (a.questionIds || []).filter(id => id.startsWith("TF-"));
-          return `<article class="article-card" id="art-card-${esc(a.id)}">
+          return `<article class="article-card ${pMeta.cardCls}" id="art-card-${esc(a.id)}">
             <div class="art-top">
-              <span class="art-badge">${esc(a.article)}</span>
-              <span class="art-law-mini">[${esc(law.num)}] ${esc(law.name)}</span>
+              <div class="art-badges-left">
+                <span class="art-badge">${esc(a.article)}</span>
+                <span class="priority-badge ${pMeta.cls}">${pMeta.label}</span>
+                ${gLabel ? `<span class="group-badge">${esc(gLabel)}</span>` : ""}
+              </div>
+              <span class="art-law-mini">
+                <span class="page-tag">📘 ${esc(law.page || "")}</span>
+                <span>[${esc(law.num)}] ${esc(law.shortName)}</span>
+              </span>
             </div>
             <h3 class="art-title">${esc(a.title)}</h3>
             <div class="art-content">${esc(a.content)}</div>
@@ -1128,6 +1218,20 @@
           </article>`;
         }).join("");
       }
+
+      statutePriorityEl.addEventListener("click", e => {
+        const btn = e.target.closest("[data-prio]");
+        if (!btn) return;
+        statuteFilterState.priority = btn.dataset.prio;
+        renderStatutes();
+      });
+
+      statuteGroupEl.addEventListener("click", e => {
+        const btn = e.target.closest("[data-grp]");
+        if (!btn) return;
+        statuteFilterState.group = btn.dataset.grp;
+        renderStatutes();
+      });
 
       lawsNavEl.addEventListener("click", e => {
         const btn = e.target.closest("[data-law]");
@@ -1143,6 +1247,8 @@
 
       document.getElementById("statute-clear-btn").addEventListener("click", () => {
         statuteFilterState.lawId = "all";
+        statuteFilterState.priority = "all";
+        statuteFilterState.group = "all";
         statuteFilterState.query = "";
         statuteSearchEl.value = "";
         renderStatutes();
