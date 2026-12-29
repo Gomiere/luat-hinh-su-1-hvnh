@@ -310,16 +310,45 @@
     .law-header-banner p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; }
 
     .article-card {
+      position: relative; overflow: hidden;
       background: var(--bg-surface); border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-md); padding: 1.05rem 1.2rem;
+      border-radius: var(--radius-md); padding: 1.05rem 1.2rem 1.05rem 1.4rem;
       margin-bottom: 0.9rem; box-shadow: var(--shadow-sm);
     }
-    .article-card.is-critical {
-      border-left: 5px solid #dc2626;
+    .etype-left-bar {
+      position: absolute; top: 0; left: 0; bottom: 0; width: 7px;
+      display: flex; flex-direction: column;
     }
-    .article-card.is-important {
-      border-left: 5px solid #d97706;
+    .etype-left-bar span { flex: 1; display: block; }
+    .etype-left-bar .seg-tf { background: #0284c7; }
+    .etype-left-bar .seg-theory { background: #facc15; }
+    .etype-left-bar .seg-case { background: #dc2626; }
+    .etype-boxes {
+      display: inline-flex; flex-wrap: wrap; gap: 5px; align-items: center;
     }
+    .etype-box {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 0.74rem; font-weight: 800; padding: 3px 9px;
+      border-radius: 6px; letter-spacing: 0.01em;
+    }
+    .etype-box.tf {
+      background: #0284c7; color: #ffffff; border: 1px solid #0369a1;
+    }
+    .etype-box.theory {
+      background: #facc15; color: #422006; border: 1px solid #ca8a04;
+    }
+    .etype-box.case {
+      background: #dc2626; color: #ffffff; border: 1px solid #b91c1c;
+    }
+    .etype-chip-tf { border-color: #0284c7 !important; color: #0369a1 !important; }
+    [data-theme="dark"] .etype-chip-tf { color: #38bdf8 !important; }
+    .etype-chip-tf.active { background: #0284c7 !important; color: #ffffff !important; border-color: #0369a1 !important; }
+    .etype-chip-theory { border-color: #ca8a04 !important; color: #854d0e !important; }
+    [data-theme="dark"] .etype-chip-theory { color: #facc15 !important; }
+    .etype-chip-theory.active { background: #facc15 !important; color: #422006 !important; border-color: #ca8a04 !important; }
+    .etype-chip-case { border-color: #dc2626 !important; color: #b91c1c !important; }
+    [data-theme="dark"] .etype-chip-case { color: #f87171 !important; }
+    .etype-chip-case.active { background: #dc2626 !important; color: #ffffff !important; border-color: #b91c1c !important; }
     .article-card.flash-highlight {
       border: 2px solid #d97706; box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.25);
     }
@@ -553,6 +582,7 @@
     <!-- TAB 3: STATUTES LIBRARY (15 LAWS) -->
     <section id="panel-statutes" class="view-panel" role="tabpanel" aria-labelledby="tab-btn-statutes">
       <div class="filter-panel">
+        <div id="statute-etype-chips" class="topic-chips"></div>
         <div id="statute-priority-chips" class="topic-chips"></div>
         <div id="statute-group-chips" class="topic-chips"></div>
         <div class="filter-row">
@@ -755,14 +785,24 @@
       const modal = document.getElementById("statute-modal");
       let modalCurrentArtId = null;
 
+      function renderExamTypeBoxes(etypes) {
+        const list = etypes || [];
+        const map = {
+          tf: '<span class="etype-box tf">Đúng / Sai</span>',
+          theory: '<span class="etype-box theory">Lý thuyết</span>',
+          case: '<span class="etype-box case">Tình huống</span>'
+        };
+        return `<span class="etype-boxes">${list.map(t => map[t] || "").join("")}</span>`;
+      }
+
       function openStatuteModal(artId) {
         const art = articleById[artId];
         if (!art) return;
         modalCurrentArtId = artId;
         const law = lawById[art.lawId];
-        document.getElementById("modal-law-name").innerHTML = law
-          ? `<span class="page-tag">📘 ${esc(law.page)}</span> <span>[${esc(law.num)}] ${esc(law.name)}</span>`
-          : esc(art.lawId);
+        document.getElementById("modal-law-name").innerHTML = (law
+          ? `<span class="page-tag">📘 ${esc(law.page)}</span> <span>[${esc(law.num)}] ${esc(law.name)}</span> `
+          : esc(art.lawId) + " ") + renderExamTypeBoxes(art.examTypes);
         document.getElementById("modal-art-title").textContent = `${art.article} — ${art.title}`;
         document.getElementById("modal-art-content").textContent = art.content;
         document.getElementById("modal-art-note").innerHTML =
@@ -784,6 +824,7 @@
         closeStatuteModal();
         if (!art) return;
         statuteFilterState.lawId = art.lawId;
+        statuteFilterState.etype = "all";
         statuteFilterState.priority = "all";
         statuteFilterState.group = "all";
         statuteFilterState.query = "";
@@ -1103,11 +1144,12 @@
       const tfCtrl = createPracticeController("tf");
 
       // ==================== TAB 3: STATUTES LIBRARY ====================
-      const statuteFilterState = { lawId: "all", priority: "all", group: "all", query: "" };
+      const statuteFilterState = { lawId: "all", etype: "all", priority: "all", group: "all", query: "" };
       const lawsNavEl = document.getElementById("laws-nav-list");
       const lawBannerEl = document.getElementById("law-active-banner");
       const articlesListEl = document.getElementById("articles-list");
       const statuteSearchEl = document.getElementById("statute-search");
+      const statuteEtypeEl = document.getElementById("statute-etype-chips");
       const statutePriorityEl = document.getElementById("statute-priority-chips");
       const statuteGroupEl = document.getElementById("statute-group-chips");
       const statuteCountEl = document.getElementById("statute-count-readout");
@@ -1123,6 +1165,19 @@
 
       function renderStatutes() {
         const q = statuteFilterState.query;
+
+        // 3-Color Exam Format filter chips (Blue=Đúng/Sai, Yellow=Lý thuyết, Red=Tình huống)
+        const tfCnt = STATUTES.articles.filter(a => (a.examTypes || []).includes("tf")).length;
+        const thCnt = STATUTES.articles.filter(a => (a.examTypes || []).includes("theory")).length;
+        const csCnt = STATUTES.articles.filter(a => (a.examTypes || []).includes("case")).length;
+        const all3Cnt = STATUTES.articles.filter(a => (a.examTypes || []).length === 3).length;
+        statuteEtypeEl.innerHTML = [
+          `<button type="button" class="topic-chip ${statuteFilterState.etype === "all" ? "active" : ""}" data-etype="all">Tất cả dạng bài (${STATUTES.articles.length})</button>`,
+          `<button type="button" class="topic-chip etype-chip-tf ${statuteFilterState.etype === "tf" ? "active" : ""}" data-etype="tf">🟦 Đúng / Sai (${tfCnt})</button>`,
+          `<button type="button" class="topic-chip etype-chip-theory ${statuteFilterState.etype === "theory" ? "active" : ""}" data-etype="theory">🟨 Lý thuyết (${thCnt})</button>`,
+          `<button type="button" class="topic-chip etype-chip-case ${statuteFilterState.etype === "case" ? "active" : ""}" data-etype="case">🟥 Tình huống (${csCnt})</button>`,
+          `<button type="button" class="topic-chip priority ${statuteFilterState.etype === "all3" ? "active" : ""}" data-etype="all3">🟦🟨🟥 Có cả 3 màu (${all3Cnt})</button>`
+        ].join("");
 
         // Priority filter chips
         const critCnt = STATUTES.articles.filter(a => a.priority === "critical").length;
@@ -1161,8 +1216,8 @@
 
         // Active law banner
         if (statuteFilterState.lawId === "all") {
-          lawBannerEl.innerHTML = `<h2>Thư viện 15 Văn bản Tập luật Phòng thi (${STATUTES.articles.length} Điều khoản trọng tâm)</h2>
-            <p>Bám sát 100% Mục lục 15 văn bản bạn chụp (Trang 10 → Trang 206), không pha văn bản ngoài. Dùng bộ lọc <strong>🔥 Siêu trọng tâm</strong>, <strong>📌 Khái niệm</strong> hoặc <strong>✍️ Trình tự ký kết, Gia nhập &amp; Công nhận</strong> phía trên để vạch nhanh điều luật cần nhớ.</p>`;
+          lawBannerEl.innerHTML = `<h2>Thư viện 15 Văn bản Tập luật Phòng thi (${STATUTES.articles.length} Điều khoản)</h2>
+            <p>Quy ước màu trên từng điều luật: <span class="etype-box tf">Đúng / Sai</span> · <span class="etype-box theory">Lý thuyết</span> · <span class="etype-box case">Tình huống</span> (một điều luật có thể mang 1, 2 hoặc cả 3 màu tùy dạng bài xuất hiện).</p>`;
         } else {
           const law = lawById[statuteFilterState.lawId];
           lawBannerEl.innerHTML = `<h2><span class="page-tag" style="vertical-align:middle;margin-right:6px;">📘 ${esc(law.page || "")}</span> [${esc(law.num)}] ${esc(law.name)}</h2>
@@ -1172,6 +1227,9 @@
         // Filtered articles
         const filtered = STATUTES.articles.filter(a => {
           if (statuteFilterState.lawId !== "all" && a.lawId !== statuteFilterState.lawId) return false;
+          const et = a.examTypes || [];
+          if (statuteFilterState.etype === "all3" && et.length < 3) return false;
+          else if (statuteFilterState.etype !== "all" && statuteFilterState.etype !== "all3" && !et.includes(statuteFilterState.etype)) return false;
           if (statuteFilterState.priority !== "all" && a.priority !== statuteFilterState.priority) return false;
           if (statuteFilterState.group !== "all" && a.group !== statuteFilterState.group) return false;
           if (q) {
@@ -1194,12 +1252,16 @@
           const law = lawById[a.lawId];
           const pMeta = PRIORITY_META[a.priority] || PRIORITY_META.core;
           const gLabel = groupLabelById[a.group] || "";
+          const et = a.examTypes || ["theory"];
+          const leftBar = `<div class="etype-left-bar" aria-hidden="true">${et.map(t => `<span class="seg-${t}"></span>`).join("")}</div>`;
           const mcqIds = (a.questionIds || []).filter(id => id.startsWith("MCQ-"));
           const tfIds = (a.questionIds || []).filter(id => id.startsWith("TF-"));
           return `<article class="article-card ${pMeta.cardCls}" id="art-card-${esc(a.id)}">
+            ${leftBar}
             <div class="art-top">
               <div class="art-badges-left">
                 <span class="art-badge">${esc(a.article)}</span>
+                ${renderExamTypeBoxes(et)}
                 <span class="priority-badge ${pMeta.cls}">${pMeta.label}</span>
                 ${gLabel ? `<span class="group-badge">${esc(gLabel)}</span>` : ""}
               </div>
@@ -1218,6 +1280,13 @@
           </article>`;
         }).join("");
       }
+
+      statuteEtypeEl.addEventListener("click", e => {
+        const btn = e.target.closest("[data-etype]");
+        if (!btn) return;
+        statuteFilterState.etype = btn.dataset.etype;
+        renderStatutes();
+      });
 
       statutePriorityEl.addEventListener("click", e => {
         const btn = e.target.closest("[data-prio]");
@@ -1247,6 +1316,7 @@
 
       document.getElementById("statute-clear-btn").addEventListener("click", () => {
         statuteFilterState.lawId = "all";
+        statuteFilterState.etype = "all";
         statuteFilterState.priority = "all";
         statuteFilterState.group = "all";
         statuteFilterState.query = "";

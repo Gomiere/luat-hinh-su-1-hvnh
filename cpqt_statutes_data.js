@@ -196,6 +196,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-001",
         "TF-004",
         "TF-011"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -210,6 +215,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-006",
         "TF-003"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -223,6 +232,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Áp dụng cho bờ biển bằng phẳng, không khúc khuỷu, không có chuỗi đảo ven bờ; phản ánh sát địa hình tự nhiên.",
       "questionIds": [
         "MCQ-001"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -239,6 +252,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-003",
         "TF-002",
         "TF-020"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -256,6 +273,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-007",
         "TF-001",
         "TF-002"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -267,7 +289,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Phân định ranh giới lãnh hải giữa hai quốc gia có bờ biển đối diện hoặc tiếp liền",
       "content": "Khi hai quốc gia có bờ biển đối diện nhau hoặc tiếp liền nhau, không quốc gia nào được quyền mở rộng lãnh hải ra quá đường trung tuyến mà mọi điểm trên đó cách đều các điểm gần nhất của các đường cơ sở dùng để tính chiều rộng lãnh hải của mỗi quốc gia, trừ khi hai nước có thỏa thuận khác hoặc có danh nghĩa lịch sử/hoàn cảnh đặc biệt.",
       "examNote": "Phân biệt nguyên tắc phân định: Lãnh hải (Điều 15) dùng đường TRUNG TUYẾN/CÁCH ĐỀU; còn EEZ (Điều 74) và Thềm lục địa (Điều 83) phân định bằng thỏa thuận nhằm đạt giải pháp CÔNG BẰNG.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "unclos-17",
@@ -282,6 +308,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-007",
         "TF-004",
         "TF-021"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -296,6 +327,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-008",
         "TF-028"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -309,6 +345,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Điểm g Khoản 2 Điều 19 thường kết hợp với Điều 27 trong tình huống tàu thương mại buôn lậu hàng cấm/ma túy qua lãnh hải.",
       "questionIds": [
         "MCQ-009"
+      ],
+      "examTypes": [
+        "theory",
+        "case"
       ]
     },
     {
@@ -323,6 +363,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-010",
         "TF-005"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -337,6 +382,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-011",
         "TF-006"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -351,6 +401,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-011",
         "TF-006"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -368,6 +423,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-014",
         "TF-009",
         "TF-010"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -382,6 +442,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-029",
         "TF-030"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -393,7 +458,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Khái niệm tàu chiến",
       "content": "Tàu chiến là mọi tàu thuộc lực lượng vũ trang của một quốc gia, mang dấu hiệu bên ngoài đặc trưng của tàu chiến mang quốc tịch nước đó, do một sĩ quan hải quân phục vụ Nhà nước chỉ huy (tên có trong danh bạ sĩ quan hoặc tài liệu tương đương) và có thủy thủ đoàn tuân theo kỷ luật quân sự.",
       "examNote": "Đủ 4 dấu hiệu nhận diện tàu chiến để phân biệt với tàu thương mại và tàu công vụ khi áp dụng quyền miễn trừ Điều 32.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "unclos-30-32",
@@ -408,6 +476,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-015",
         "TF-007",
         "TF-008"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -425,6 +498,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-011",
         "TF-012",
         "TF-013"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -442,6 +520,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-014",
         "TF-019",
         "TF-029"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -455,6 +538,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Trong EEZ, tàu nước ngoài hưởng quyền TỰ DO HÀNG HẢI (rộng hơn quyền đi qua không gây hại trong lãnh hải).",
       "questionIds": [
         "MCQ-019"
+      ],
+      "examTypes": [
+        "theory",
+        "case"
       ]
     },
     {
@@ -466,7 +553,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Đảo nhân tạo, thiết bị và công trình trong EEZ",
       "content": "Quốc gia ven biển có đặc quyền xây dựng, cho phép và quy định việc xây dựng, khai thác các đảo nhân tạo, thiết bị và công trình trong EEZ; có thể lập vùng an toàn hợp lý xung quanh tối đa không quá 500 mét (Khoản 5). Đảo nhân tạo, thiết bị và công trình KHÔNG CÓ QUY CHẾ CỦA ĐẢO, không có lãnh hải riêng và sự hiện diện của chúng không ảnh hưởng đến việc hoạch định ranh giới lãnh hải, EEZ hay thềm lục địa (Khoản 8).",
       "examNote": "Hay bẫy Đúng/Sai: Đảo nhân tạo KHÔNG có lãnh hải 12 hải lý, chỉ có vùng an toàn tối đa 500 m.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "unclos-73",
@@ -481,6 +572,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-020",
         "TF-015",
         "TF-016"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -498,6 +594,10 @@ window.CPQT_STATUTES_DATA = {
         "TF-017",
         "TF-018",
         "TF-019"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -514,6 +614,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-030",
         "TF-021",
         "TF-025"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -525,7 +630,12 @@ window.CPQT_STATUTES_DATA = {
       "title": "Định nghĩa cướp biển và quyền tài phán phổ quát trên biển cả",
       "content": "Mọi quốc gia có nghĩa vụ hợp tác trấn áp cướp biển trên biển cả (Điều 100). Cướp biển là hành vi bạo lực, bắt giữ hay cướp bóc bất hợp pháp vì mục đích tư nhân do thủy thủ đoàn/hành khách tàu tư nhân thực hiện nhằm vào tàu/máy bay khác trên biển cả hoặc nơi không thuộc quyền tài phán của quốc gia nào (Điều 101). Mọi quốc gia đều có quyền bắt giữ tàu cướp biển và tòa án nước bắt giữ có quyền xét xử, quyết định hình phạt (Điều 105).",
       "examNote": "Cướp biển xảy ra TRONG lãnh hải của quốc gia ven biển không gọi là cướp biển theo Điều 101 (mà gọi là cướp có vũ trang trên biển thuộc tài phán quốc gia ven biển).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
+      ]
     },
     {
       "id": "unclos-111",
@@ -539,6 +649,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-024",
         "TF-024"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -554,6 +669,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-025",
         "TF-022",
         "TF-023"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -565,7 +684,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "4 cơ quan giải quyết tranh chấp biển và quy định cấm bảo lưu UNCLOS",
       "content": "Theo Điều 287, quốc gia thành viên có thể tuyên bố lựa chọn 1 trong 4 cơ quan giải quyết tranh chấp: (1) Tòa án Quốc tế về Luật Biển (ITLOS); (2) Tòa án Công lý Quốc tế (ICJ); (3) Tòa trọng tài Phụ lục VII (mặc định nếu các bên không chọn cùng cơ quan); (4) Tòa trọng tài đặc biệt Phụ lục VIII. Theo Điều 309, Công ước KHÔNG CHO PHÉP BẢO LƯU hay ngoại lệ nào trừ khi điều khoản khác của Công ước cho phép rõ ràng.",
       "examNote": "Nhớ móc nối với Điều 19 CƯV 1969: UNCLOS 1982 là ví dụ kinh điển của điều ước quốc tế CẤM BẢO LƯU (Điều 309).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "lbn-8-10",
@@ -581,6 +704,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-007",
         "MCQ-027",
         "TF-001"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -600,6 +728,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-026",
         "TF-027",
         "TF-093"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -614,6 +747,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-016",
         "TF-013"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -630,6 +768,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-021",
         "TF-014",
         "TF-029"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -644,6 +787,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-025",
         "TF-023"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -659,6 +806,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-010",
         "MCQ-027",
         "TF-005"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -677,6 +829,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-009",
         "TF-024",
         "TF-030"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -693,6 +850,10 @@ window.CPQT_STATUTES_DATA = {
         "TF-080",
         "TF-082",
         "TF-083"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -704,7 +865,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Điều kiện và trình tự kết nạp, đình chỉ, khai trừ thành viên Liên hợp quốc",
       "content": "Điều 4: Mọi quốc gia yêu chuộng hòa bình chấp nhận nghĩa vụ Hiến chương và có khả năng, ý muốn thực hiện nghĩa vụ đó đều có thể gia nhập LHQ; việc kết nạp do ĐẠI HỘI ĐỒNG quyết định (theo đa số 2/3) trên cơ sở KIẾN NGHỊ của HỘI ĐỒNG BẢO AN. Điều 5: Thành viên bị HĐBA áp dụng biện pháp phòng ngừa/cưỡng chế có thể bị ĐHĐ đình chỉ quyền thành viên theo kiến nghị của HĐBA. Điều 6: Thành viên liên tục vi phạm nguyên tắc Hiến chương có thể bị ĐHĐ khai trừ theo kiến nghị của HĐBA.",
       "examNote": "Trình tự gia nhập/kết nạp LHQ bắt buộc qua 2 bước: (1) Kiến nghị của HĐBA (chịu quyền phủ quyết P5) -> (2) Nghị quyết thông qua bằng 2/3 phiếu của Đại hội đồng.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "unc-7-24-27",
@@ -718,6 +883,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-075",
         "TF-081"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -729,7 +898,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Các biện pháp hòa bình giải quyết tranh chấp quốc tế",
       "content": "Các bên trong mọi tranh chấp có khả năng đe dọa hòa bình và an ninh quốc tế trước hết phải tìm cách giải quyết bằng đàm phán, điều tra, trung gian, hòa giải, trọng tài, giải quyết bằng tòa án, sử dụng các tổ chức hoặc hiệp định khu vực, hoặc các biện pháp hòa bình khác do chính mình lựa chọn.",
       "examNote": "Các quốc gia tự do lựa chọn biện pháp hòa bình phù hợp; nhóm biện pháp ngoại giao (đàm phán, điều tra, trung gian, hòa giải) vs nhóm biện pháp tài phán (trọng tài, tòa án).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "unc-42-51",
@@ -745,6 +917,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-074",
         "TF-080",
         "TF-082"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -760,6 +937,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-077",
         "TF-074",
         "TF-075"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -771,7 +952,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Đăng ký và công bố điều ước quốc tế tại Ban Thư ký Liên hợp quốc",
       "content": "Mọi điều ước quốc tế do thành viên LHQ ký kết sau khi Hiến chương có hiệu lực phải được đăng ký sớm nhất tại Ban Thư ký LHQ và được Ban Thư ký công bố. Nếu không đăng ký, các bên không được viện dẫn điều ước đó trước bất kỳ cơ quan nào của Liên hợp quốc (kể cả Tòa ICJ).",
       "examNote": "Không đăng ký tại Ban Thư ký LHQ không làm ĐƯQT vô hiệu, nhưng tước quyền viện dẫn ĐƯQT đó trước các cơ quan LHQ và ICJ.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "unc-103",
@@ -784,6 +969,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Điều 103 đồng thời là một ngoại lệ lớn của nguyên tắc Pacta sunt servanda đối với các điều ước trái Hiến chương LHQ.",
       "questionIds": [
         "MCQ-076"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -798,6 +987,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-097",
         "TF-097"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -812,6 +1006,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-098",
         "TF-098"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -823,7 +1022,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Vấn đề CISG điều chỉnh và không điều chỉnh",
       "content": "CISG chỉ điều chỉnh việc ký kết hợp đồng mua bán và quyền, nghĩa vụ phát sinh từ hợp đồng giữa người bán và người mua. CISG KHÔNG liên quan đến: (a) tính hiệu lực của hợp đồng/điều khoản; (b) hậu quả của hợp đồng đối với quyền sở hữu hàng hóa đã bán.",
       "examNote": "Tranh chấp về điều kiện có hiệu lực của hợp đồng hoặc thời điểm chuyển quyền sở hữu áp dụng luật quốc gia dẫn chiếu, không áp dụng CISG.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "cisg-6-11-25",
@@ -839,6 +1041,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-100",
         "TF-099",
         "TF-100"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -850,7 +1057,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Trình tự giao kết hợp đồng: Chào hàng và Chấp nhận chào hàng",
       "content": "Điều 14: Đề nghị ký kết hợp đồng gửi cho một hay nhiều người xác định được coi là chào hàng nếu đủ rõ ràng (nêu rõ hàng hóa, ấn định hoặc cho phép xác định số lượng và giá cả) và thể hiện ý chí chịu ràng buộc của người chào hàng. Điều 18: Tuyên bố hoặc hành vi khác của bên được chào hàng biểu lộ sự đồng ý là chấp nhận chào hàng; SỰ IM LẶNG HOẶC KHÔNG HÀNH ĐỘNG tự bản thân nó không cấu thành chấp nhận chào hàng.",
       "examNote": "Mẹo nhớ Điều 18: Im lặng không mặc nhiên là đồng ý ký kết hợp đồng theo CISG 1980.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "vclt-2",
@@ -863,6 +1073,9 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "PHẦN KHÁI NIỆM TRỌNG TÂM: Nắm chắc 4 dấu hiệu của ĐƯQT (thỏa thuận + bằng văn bản + giữa các quốc gia + do LQT điều chỉnh, không phụ thuộc tên gọi).",
       "questionIds": [
         "TF-064"
+      ],
+      "examTypes": [
+        "tf"
       ]
     },
     {
@@ -874,7 +1087,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Năng lực ký kết điều ước quốc tế của quốc gia",
       "content": "Mọi quốc gia đều có năng lực ký kết điều ước quốc tế.",
       "examNote": "Khẳng định năng lực ký kết ĐƯQT là thuộc tính đương nhiên gắn liền với chủ quyền quốc gia.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "vclt-7",
@@ -889,6 +1105,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-061",
         "MCQ-062",
         "TF-061"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -900,7 +1121,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Trình tự thông qua và xác thực văn bản điều ước quốc tế",
       "content": "Điều 9 (Thông qua văn bản): Việc thông qua văn bản điều ước thực hiện bằng sự đồng ý của tất cả các nước tham gia soạn thảo; riêng tại hội nghị quốc tế thì thông qua theo đa số 2/3 số nước có mặt và bỏ phiếu (trừ khi hội nghị quyết định quy tắc khác). Điều 10 (Xác thực văn bản): Văn bản điều ước trở thành chính thức và dứt khoát theo thủ tục quy định trong điều ước, hoặc bằng việc ký, ký ad referendum hoặc ký tắt của đại diện các nước tham gia.",
       "examNote": "Phân biệt rõ giai đoạn: Đàm phán -> Thông qua văn bản (Đ9) -> Xác thực văn bản (Đ10: ký tắt/ký ad referendum) -> Biểu thị đồng ý chịu ràng buộc (Đ11–15).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vclt-11-12-14",
@@ -914,6 +1139,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-063",
         "TF-062"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -925,7 +1154,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Nghĩa vụ trước khi ĐƯQT có hiệu lực và thời điểm phát sinh hiệu lực",
       "content": "Điều 18: Quốc gia đã ký điều ước (chờ phê chuẩn) hoặc đã biểu thị đồng ý chịu ràng buộc (chờ điều ước có hiệu lực) có nghĩa vụ không tiến hành các hành vi làm triệt tiêu đối tượng và mục đích của điều ước. Điều 24: Điều ước có hiệu lực theo cách thức và vào ngày do chính điều ước quy định hoặc các nước đàm phán thỏa thuận (nếu không quy định thì có hiệu lực khi tất cả các nước đàm phán đã biểu thị sự đồng ý chịu ràng buộc).",
       "examNote": "Dù chưa phê chuẩn, quốc gia đã ký ĐƯQT vẫn phải tôn trọng nghĩa vụ thiện chí theo Điều 18 cho đến khi tuyên bố rõ ý định không trở thành thành viên.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vclt-19",
@@ -939,6 +1172,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-064",
         "TF-063"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -954,6 +1192,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-067",
         "TF-065",
         "TF-084"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -965,7 +1207,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Các căn cứ làm điều ước quốc tế VÔ HIỆU (Ngoại lệ của Pacta sunt servanda)",
       "content": "Điều 46: Vi phạm hiển nhiên một quy định có tầm quan trọng cơ bản của nội luật về thẩm quyền ký kết ĐƯQT (ngoại lệ hẹp duy nhất của Điều 27). Điều 48: Nhầm lẫn về một sự kiện/tình thế là cơ sở chủ yếu của sự đồng ý. Điều 49: Lừa dối. Điều 50: Mua chuộc đại diện quốc gia. Điều 51: Cưỡng bức đại diện quốc gia (vô hiệu tuyệt đối). Điều 52: Cưỡng bức quốc gia bằng đe dọa hoặc sử dụng vũ lực trái Hiến chương LHQ (vô hiệu tuyệt đối).",
       "examNote": "Nhớ phân biệt: Đ46, 48, 49, 50 = vô hiệu tương đối (nước bị hại có quyền viện dẫn); Đ51, 52, 53 = vô hiệu tuyệt đối.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vclt-53-64",
@@ -979,6 +1225,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-065",
         "TF-066"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -993,6 +1243,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-066",
         "TF-067"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1004,7 +1259,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Giải thích các khái niệm trong quan hệ ngoại giao",
       "content": "Phân biệt chính xác 4 nhóm thành viên cơ quan đại diện ngoại giao: (1) Viên chức ngoại giao (người đứng đầu CQĐD và nhân viên ngoại giao có chức vụ ngoại giao); (2) Nhân viên hành chính và kỹ thuật; (3) Nhân viên phục vụ (làm công việc phục vụ nội bộ cơ quan); (4) Người giúp việc riêng (phục vụ cá nhân thành viên CQĐD, không phải công chức nước cử). Ngoài ra định nghĩa 'Trụ sở cơ quan đại diện' gồm nhà/phần nhà và đất trực thuộc (kể cả nhà ở của người đứng đầu CQĐD).",
       "examNote": "Phân loại đúng nhóm chức danh tại Điều 1 là chìa khóa để xác định đúng mức độ hưởng miễn trừ tại Điều 37.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "vcdr-2-4-14",
@@ -1015,7 +1273,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Thiết lập quan hệ ngoại giao, chấp thuận bổ nhiệm (Agrément) và 3 cấp đại diện",
       "content": "Điều 2: Việc thiết lập quan hệ ngoại giao và cơ quan đại diện thường trực được tiến hành trên cơ sở THỎA THUẬN giữa hai quốc gia. Điều 4: Trước khi bổ nhiệm người đứng đầu CQĐD, nước cử phải bảo đảm nhận được SỰ CHẤP THUẬN (Agrément) của nước tiếp nhận; nước tiếp nhận không có nghĩa vụ giải thích lý do nếu từ chối. Điều 14 chia người đứng đầu CQĐD thành 3 cấp: (1) Đại sứ/Đại sứ Tòa thánh; (2) Công sứ/Khâm sứ; (3) Đại biện (do Bộ trưởng Ngoại giao cử).",
       "examNote": "Trình tự bổ nhiệm Đại sứ: Xin chấp thuận Agrément (Điều 4) -> Bổ nhiệm chính thức -> Nhập cảnh (hưởng miễn trừ ngay theo Đ39) -> Trình Quốc thư (Điều 13).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vcdr-3",
@@ -1030,6 +1292,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-054",
         "TF-055",
         "TF-056"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1047,6 +1313,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-046",
         "TF-047",
         "TF-049"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1060,6 +1331,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "So sánh với Điều 29 CƯV 1963: Trưởng cơ quan lãnh sự chỉ treo quốc kỳ, quốc huy trên phương tiện giao thông khi dùng cho CÔNG VỤ.",
       "questionIds": [
         "MCQ-052"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1077,6 +1352,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-046",
         "TF-031",
         "TF-057"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1091,6 +1371,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-047",
         "TF-050"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1105,6 +1390,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-043",
         "TF-040"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1121,6 +1411,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-034",
         "TF-035",
         "TF-049"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1135,6 +1430,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-046",
         "TF-033"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1155,6 +1455,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-038",
         "TF-049",
         "TF-052"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1172,6 +1477,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-034",
         "TF-044",
         "TF-045"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1186,6 +1496,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-039",
         "TF-039"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1203,6 +1518,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-048",
         "TF-042",
         "TF-051"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1219,6 +1539,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-053",
         "TF-043",
         "TF-058"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1232,6 +1557,10 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Miễn trừ xét xử không có nghĩa là được phép vi phạm pháp luật; nước sở tại xử lý bằng tuyên bố persona non grata (Điều 9) hoặc đề nghị nước cử từ bỏ miễn trừ (Điều 32).",
       "questionIds": [
         "MCQ-055"
+      ],
+      "examTypes": [
+        "theory",
+        "case"
       ]
     },
     {
@@ -1243,7 +1572,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Khái niệm, 4 cấp Trưởng cơ quan lãnh sự và Giấy chấp nhận lãnh sự (Exequatur)",
       "content": "Điều 1 định nghĩa cơ quan lãnh sự, khu vực lãnh sự, viên chức lãnh sự, nhân viên lãnh sự và nhân viên phục vụ. Điều 9 chia Trưởng cơ quan lãnh sự thành 4 cấp: (1) Tổng Lãnh sự; (2) Lãnh sự; (3) Phó Lãnh sự; (4) Đại lý lãnh sự. Điều 11–12: Nước cử cấp Giấy ủy nhiệm lãnh sự, và Trưởng cơ quan lãnh sự chỉ được chính thức thừa nhận thực hiện chức năng sau khi nhận được GIẤY CHẤP NHẬN LÃNH SỰ (Exequatur) của nước tiếp nhận (nước tiếp nhận có quyền từ chối không cần giải thích).",
       "examNote": "Đối chiếu trình tự cử: Ngoại giao dùng Agrément (Đ4) + Quốc thư (Đ13 CƯV 1961); Lãnh sự dùng Giấy ủy nhiệm (Đ11) + Exequatur (Đ12 CƯV 1963).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vccr-5",
@@ -1257,6 +1590,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-060",
         "TF-055"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1272,6 +1610,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-045",
         "TF-046",
         "TF-048"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1283,7 +1626,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Quyền sử dụng quốc kỳ và quốc huy của cơ quan lãnh sự",
       "content": "Cơ quan lãnh sự được treo quốc kỳ và quốc huy tại trụ sở cơ quan lãnh sự, nhà ở của người đứng đầu cơ quan lãnh sự và trên phương tiện giao thông của người đó KHI DÙNG VÀO VIỆC CÔNG.",
       "examNote": "Hẹp hơn Điều 20 CƯV 1961 (Trưởng CQĐDNG treo trên phương tiện giao thông của mình nói chung, còn Trưởng CQLS chỉ treo khi dùng cho công vụ).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "vccr-31",
@@ -1300,6 +1647,11 @@ window.CPQT_STATUTES_DATA = {
         "TF-031",
         "TF-032",
         "TF-054"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1315,6 +1667,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-043",
         "TF-040",
         "TF-041"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1326,7 +1683,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Liên hệ và tiếp xúc với công dân nước cử bị bắt giữ, tạm giam",
       "content": "Viên chức lãnh sự có quyền tự do liên hệ, thăm hỏi công dân nước cử đang bị bắt giữ, tạm giam hoặc chấp hành án phạt tù và thu xếp đại diện pháp lý cho họ. Nếu công dân yêu cầu, cơ quan có thẩm quyền nước tiếp nhận phải thông báo ngay cho cơ quan lãnh sự nước cử và thông báo cho đương sự biết quyền này của họ.",
       "examNote": "Cơ sở pháp lý cốt lõi của quyền bảo hộ lãnh sự đối với công dân bị bắt ở nước ngoài.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory",
+        "case"
+      ]
     },
     {
       "id": "vccr-41",
@@ -1341,6 +1702,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-034",
         "TF-035",
         "TF-036"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1355,6 +1721,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-050",
         "TF-036"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1370,6 +1741,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-036",
         "MCQ-049",
         "TF-053"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1385,6 +1761,11 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-051",
         "MCQ-056",
         "TF-032"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1402,6 +1783,10 @@ window.CPQT_STATUTES_DATA = {
         "TF-068",
         "TF-071",
         "TF-084"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1413,7 +1798,10 @@ window.CPQT_STATUTES_DATA = {
       "title": "Trình tự đàm phán, kiểm tra, thẩm định và quyết định ký ĐƯQT của Việt Nam",
       "content": "Trình tự ký kết ĐƯQT gồm: (1) Cơ quan đề xuất (TANDTC, VKSNDTC, Kiểm toán NN, Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ) xây dựng hồ sơ đề xuất đàm phán; (2) Lấy ý kiến Bộ Ngoại giao kiểm tra ĐƯQT (Điều 18) và Bộ Tư pháp thẩm định tính hợp hiến, hợp pháp, tương thích pháp luật trong nước (Điều 20); (3) Trình Chính phủ kiến nghị Chủ tịch nước quyết định ký (nếu nhân danh Nhà nước) hoặc Chính phủ quyết định ký (nếu nhân danh Chính phủ); (4) Ủy quyền đàm phán, ký ĐƯQT (Điều 21–24).",
       "examNote": "Nhớ đúng vai trò 2 Bộ chủ chốt trong quy trình ký kết: Bộ Ngoại giao = KIỂM TRA (Điều 18); Bộ Tư pháp = THẨM ĐỊNH (Điều 20).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "theory"
+      ]
     },
     {
       "id": "lduqt-28-29",
@@ -1428,6 +1816,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-069",
         "MCQ-070",
         "TF-069"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1442,6 +1834,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-070",
         "TF-070"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1453,7 +1849,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Trình tự, thẩm quyền gia nhập ĐƯQT và bảo lưu ĐƯQT của Việt Nam",
       "content": "Điều 41–44 (GIA NHẬP ĐƯQT): Cơ quan đề xuất lập hồ sơ lấy ý kiến kiểm tra của Bộ Ngoại giao và thẩm định của Bộ Tư pháp -> trình Chính phủ -> thẩm quyền quyết định gia nhập phân định tương ứng với phê chuẩn/phê duyệt: QUỐC HỘI quyết định gia nhập ĐƯQT thuộc K1 Điều 29; CHỦ TỊCH NƯỚC quyết định gia nhập ĐƯQT nhân danh Nhà nước khác; CHÍNH PHỦ quyết định gia nhập ĐƯQT nhân danh Chính phủ không thuộc thẩm quyền QH/CTN. Điều 47–51: Việc đưa ra, chấp nhận hoặc phản đối bảo lưu thuộc thẩm quyền của cơ quan có thẩm quyền phê chuẩn, phê duyệt hoặc quyết định gia nhập ĐƯQT đó.",
       "examNote": "Quy tắc vàng dễ nhớ về trình tự Việt Nam: Thẩm quyền GIA NHẬP và BẢO LƯU chạy song song với thẩm quyền PHÊ CHUẨN (QH / CTN) và PHÊ DUYỆT (Chính phủ).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "lttqt-2-3",
@@ -1467,6 +1867,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-071",
         "TF-071"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1481,6 +1885,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-072",
         "TF-072"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1495,6 +1903,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-082",
         "TF-078"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1509,6 +1921,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-078",
         "TF-073"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1523,6 +1940,11 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-080",
         "TF-077"
+      ],
+      "examTypes": [
+        "tf",
+        "theory",
+        "case"
       ]
     },
     {
@@ -1537,6 +1959,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-079",
         "TF-079"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1554,6 +1980,10 @@ window.CPQT_STATUTES_DATA = {
         "TF-074",
         "TF-075",
         "TF-076"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1567,6 +1997,9 @@ window.CPQT_STATUTES_DATA = {
       "examNote": "Ngoại lệ của bất kỳ nguyên tắc nào KHÔNG loại bỏ nguyên tắc đó khỏi hệ thống, mà chỉ giới hạn phạm vi áp dụng trong trường hợp luật định để bảo vệ sự thống nhất của cả 7 nguyên tắc.",
       "questionIds": [
         "MCQ-083"
+      ],
+      "examTypes": [
+        "theory"
       ]
     },
     {
@@ -1581,6 +2014,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-084",
         "TF-083"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1592,7 +2029,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Khái niệm quốc tịch Việt Nam, người không quốc tịch và người Việt Nam định cư ở nước ngoài",
       "content": "Điều 1: Quốc tịch Việt Nam thể hiện mối quan hệ gắn bó của cá nhân với Nhà nước CHXHCN Việt Nam, làm phát sinh quyền, nghĩa vụ của công dân Việt Nam đối với Nhà nước và quyền, trách nhiệm của Nhà nước đối với công dân Việt Nam. Điều 3 giải thích: người nước ngoài cư trú ở VN (công dân nước ngoài và người không quốc tịch thường trú/tạm trú tại VN); người không quốc tịch (người không có quốc tịch VN và cũng không có quốc tịch nước ngoài); người Việt Nam định cư ở nước ngoài (công dân VN và người gốc VN cư trú, sinh sống lâu dài ở nước ngoài).",
       "examNote": "Phân biệt rõ 'Người Việt Nam định cư ở nước ngoài' gồm cả công dân VN (còn quốc tịch VN) và người gốc VN (đã thôi/mất quốc tịch VN nhưng có huyết thống VN).",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "lqt-4-5",
@@ -1606,6 +2047,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-088",
         "TF-088"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1620,6 +2065,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-092",
         "TF-091"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1637,6 +2086,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-089",
         "TF-087",
         "TF-088"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1652,6 +2105,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-091",
         "TF-090",
         "TF-092"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1667,6 +2124,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-090",
         "TF-089",
         "TF-090"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1682,6 +2143,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-057",
         "MCQ-058",
         "TF-059"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1696,6 +2161,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-059",
         "TF-060"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1710,6 +2179,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-093",
         "TF-094"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1729,6 +2202,10 @@ window.CPQT_STATUTES_DATA = {
         "TF-093",
         "TF-094",
         "TF-095"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1744,6 +2221,10 @@ window.CPQT_STATUTES_DATA = {
         "MCQ-095",
         "MCQ-096",
         "TF-096"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1758,6 +2239,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-085",
         "TF-085"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     },
     {
@@ -1769,7 +2254,11 @@ window.CPQT_STATUTES_DATA = {
       "title": "Thành viên và trình tự kết nạp thành viên mới của ASEAN",
       "content": "Điều 4 liệt kê các quốc gia thành viên ASEAN. Điều 6 quy định 4 tiêu chí kết nạp thành viên mới: (a) có vị trí địa lý được thừa nhận nằm ở khu vực Đông Nam Á; (b) được TẤT CẢ các quốc gia thành viên ASEAN công nhận; (c) đồng ý chịu sự ràng buộc và tuân thủ Hiến chương ASEAN; (d) có khả năng và sẵn sàng thực hiện nghĩa vụ thành viên. Việc kết nạp được quyết định trên cơ sở ĐỒNG THUẬN tại Hội nghị Cấp cao ASEAN và có hiệu lực khi nước gia nhập ký Văn kiện gia nhập Hiến chương.",
       "examNote": "Tiêu chí nổi bật của Điều 6 Hiến chương ASEAN: phải được TẤT CẢ các nước thành viên ASEAN công nhận và quyết định bằng ĐỒNG THUẬN tại Cấp cao ASEAN.",
-      "questionIds": []
+      "questionIds": [],
+      "examTypes": [
+        "tf",
+        "theory"
+      ]
     },
     {
       "id": "asean-7-14-20",
@@ -1783,6 +2272,10 @@ window.CPQT_STATUTES_DATA = {
       "questionIds": [
         "MCQ-086",
         "TF-086"
+      ],
+      "examTypes": [
+        "tf",
+        "theory"
       ]
     }
   ]
